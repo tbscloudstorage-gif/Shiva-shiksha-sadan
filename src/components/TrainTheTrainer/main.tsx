@@ -55,23 +55,22 @@ const engagementImages = [
 
 const trainers = [
   {
-    name: "Training with Dr. Deny's P. Leighton",
+    name: "Training with Dr. Denys P. Leighton",
     description:
-      "The Communication Enrichment Programme was a specialised Teachers' Programme led by Dr. Deny's P. Leighton, the Dean of India's School of Language and Literature, and his team. This initiative was dedicated to enhancing the communication skills of our educators. By equipping teachers with improved communication techniques, it fosters a more engaging and interactive learning environment for our students. The programme was poised to enhance teaching effectiveness, boost student confidence and provide a comprehensive education that extends beyond knowledge transfer.",
+      "The Communication Enrichment Programme was a specialised Teachers' Programme led by Dr. Denys P. Leighton, the Dean of India's School of Language and Literature, and his team. This initiative was dedicated to enhancing the communication skills of our educators. By equipping teachers with improved communication techniques, it fosters a more engaging and interactive learning environment for our students. The programme was poised to enhance teaching effectiveness, boost student confidence and provide a comprehensive education that extends beyond knowledge transfer.",
     images: ["td-1.png", "td-2.png", "td-3.png"],
   },
   {
     name: "Training with Mr. Mukesh Kumar",
-    description:
-      "An informative session unlocking teachers' potential and beyond the curriculum with Mr. Mukesh Kumar.",
+    description: "An informative session on unlocking teachers' potential and going beyond the curriculum, led by Mr. Mukesh Kumar.",
     bullets: [
       "An overview of Sundar School, empowering citizens to track mobile connections.",
-      "Cyber safety tips, including insights to browsing and email security.",
+      "Cyber safety tips, including insights into browsing and email security.",
       "Introduction to WhatsApp tools and websites.",
       "A glimpse into managing Google timelines and online privacy.",
       "On-the-spot group activities, creating blogs on various topics.",
       "Impressive reviews of Digital Diaries.",
-      "Learning to stay YouTube videos at specific points to make impactful presentations.",
+      "Learning to pause YouTube videos at specific points to make impactful presentations.",
     ],
     images: [
       "tm-1.png",
@@ -85,7 +84,7 @@ const trainers = [
   {
     name: "Training with Mr. Rajesh Aggarwal",
     description:
-      "A Hindi-learning session was led by the recognised motivational leader and Personal Branding Coach, Mr. Rajesh Aggarwal. He inspired and motivated the teachers through methodological learning. His sessions covered communication, confidence building and effective teaching practices. The programme encouraged teachers to bring innovative approaches to their classrooms and make learning more engaging for students.",
+      "A Hindi learning session was led by the recognised motivational leader and personal branding coach, Mr. Rajesh Aggarwal. He inspired and motivated the teachers through methodical learning. His sessions covered communication, confidence building and effective teaching practices. The programme encouraged teachers to bring innovative approaches to their classrooms and make learning more engaging for students.",
     images: [
       "tr-1.png",
       "tr-2.png",
@@ -159,7 +158,7 @@ const TrainTheTrainers = () => {
 
         {/* In House Training */}
         <section className="ttt-section">
-          <h4 className="it-section-title text-center mb-5">In House Training</h4>
+          <h4 className="it-section-title text-center mb-5">In-House Training</h4>
           <p className="ttt-section-intro ">
             Our educators explored the Corrective-Pedagogical
             approach through specialised training sessions.
@@ -179,11 +178,7 @@ const TrainTheTrainers = () => {
         <section className="ttt-section ttt-engage-section">
           <h4  className="it-section-title text-center">Time to Engage</h4>
           <p className="ttt-section-intro">
-            Teachers participated in interactive language enrichment
-            sessions, fostering English language confidence and
-            communication skills. Activities such as group discussions,
-            presentations, role plays and collaborative exercises
-            helped make learning active, engaging and meaningful.
+          Teachers participated in interactive language enrichment sessions, building confidence in English and strengthening communication skills. Activities such as group discussions, presentations, role-plays and collaborative exercises helped make learning active, engaging and meaningful.
           </p>
 
           <PhotoGallery

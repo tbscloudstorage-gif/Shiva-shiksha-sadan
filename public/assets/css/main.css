@@ -12581,10 +12581,12 @@ font-size: 15px;
   .life-shiva-hospital-gallery img {
     height: 155px;
   }
-
+.life-shiva-events-grid {
+    margin-bottom: 77px !important;
+}
   .life-shiva-gallery-strip img:last-child,
   .life-shiva-hospital-gallery img:last-child {
-    grid-column: span 2;
+    grid-column: span ;
   }
 
   .life-shiva-hospital-image {

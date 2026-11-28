@@ -12,7 +12,7 @@ const clubs = [
   {
     title: "The Heritage Club (The S.St Club)",
     description:
-      "The Heritage Club inspires students to appreciate and preserve cultural and natural heritage while fostering awareness, creativity, independence and self-expression.",
+      "Inspires students to appreciate and preserve cultural and natural heritage while fostering awareness, creativity, independence and self-expression.",
     image: "/assets/img/about/heitage.png",
   },
   {
@@ -30,7 +30,7 @@ const clubs = [
   {
     title: "Bharat Vani (The Hindi Club)",
     description:
-      "Promotes love for Hindi language and literature through poetry, storytelling, recitation, creative writing and cultural activities.",
+      "Promotes a love for the Hindi language and literature through poetry, storytelling, recitation, creative writing and cultural activities.",
     image: "/assets/img/about/hindi-club.png",
   },
   {
@@ -53,8 +53,7 @@ const clubs = [
   },
   {
     title: "English Language Enrichment",
-    description:
-      "Students learn English through engaging sessions led by a foreign teacher, improving pronunciation, fluency, vocabulary and confidence in everyday communication.",
+    description: "Students learn English through engaging sessions led by a native English-speaking teacher, improving pronunciation, fluency, vocabulary and confidence in everyday communication.",
     image: "/assets/img/about/english-club-las.png",
   },
 ];
@@ -188,7 +187,7 @@ const LifeAtShiva = () => {
       </section>
 
       {/* SHIVA HOSPITAL */}
-      <section className="life-shiva-hospital" id="hospital">
+      <section className="life-shiva-hospital" id="hospital" style={{paddingTop:"0px"}}>
         <div className="life-shiva-container">
           <div className="life-shiva-hospital-grid">
             <div className="life-shiva-hospital-image">
@@ -201,11 +200,11 @@ const LifeAtShiva = () => {
 
             <div className="life-shiva-hospital-content">
               <span className="life-shiva-eyebrow">
-                CARE & WELL-BEING
+                Shiva Hospital
               </span>
               <h4 className="it-section-title">
-                Shiva Hospital
-                <span> Caring Beyond Classrooms</span>
+                Caring for Every Student,
+                <span>  Every Day</span>
               </h4>
               <p>
                 The well-being of students is an important part of
@@ -301,7 +300,7 @@ const LifeAtShiva = () => {
             </h4>
             <p>
               From music and dance to art, craft and cultural
-              performances, students get opportunities to discover
+              performances, students gain opportunities to discover
               their creative side and express themselves with
               confidence.
             </p>

@@ -34,7 +34,7 @@ const selPractices = [
   },
   {
     icon: <FaLeaf />,
-    title: "Pranayam",
+    title: "Pranayama",
     description:
       "Simple breathing practices encourage mindfulness, emotional balance and better concentration.",
   },
@@ -78,7 +78,7 @@ const communityActivities = [
     className: "hospital-card",
   },
   {
-    title: "Hanuman janmutsav",
+    title: "Hanuman Janmotsav",
     category: "Tradition & Togetherness",
     image: "/assets/img/about/hanuman.jpg",
     description:"Hanuman Janmotsav celebrates the strength, courage and devotion of Lord Hanuman, inspiring students to embrace faith, humility, discipline and selfless service in their lives.",
@@ -88,8 +88,7 @@ className: "yagna-card",
     title: "Community Connect",
     category: "Cultural Awareness",
     image: "/assets/img/about/jain.jpg",
-    description:
-      "Encourages students to appreciate Indian traditions, preserve cultural heritage, embrace shared values and strengthen community bonds.",
+    description:"Community Connect encourages students to appreciate Indian traditions, preserve cultural heritage, embrace shared values and strengthen community bonds.",
     className: "temple-card",
   },
   {
@@ -97,7 +96,7 @@ className: "yagna-card",
     category: "Mind & Body Wellness",
     image: "/assets/img/about/yoga.JPG",
     description:
-      " yoga classes encourage healthy routines, mindfulness, physical awareness and emotional well-being in a supportive environment.",
+      " Yoga classes encourage healthy routines, mindfulness, physical awareness and emotional well-being in a supportive environment.",
     className: "yoga-card",
   },
  
@@ -333,7 +332,7 @@ At Shiva Shiksha Sadan, shared experiences encourage students to express themsel
                 <div className="vcc-anniversary-image">
                   <img
                     src="/assets/img/about/temple.JPG"
-                    alt="Kalash Yatra celebrating the 52nd Anniversary of Shiva Shiksha Sadan"
+                    alt="Kalash Yatra celebrating the 52nd anniversary of Shiva Shiksha Sadan"
                   />
 
                 
@@ -475,7 +474,7 @@ At Shiva Shiksha Sadan, shared experiences encourage students to express themsel
 
               <p>
                 Through moral education, cultural participation and
-                community connection, students get opportunities to
+                community connection, students gain opportunities to
                 strengthen essential social and emotional competencies.
               </p>
             </div>
