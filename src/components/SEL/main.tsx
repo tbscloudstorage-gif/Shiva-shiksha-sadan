@@ -40,7 +40,7 @@ const selPractices = [
   },
   {
     icon: <FaHands />,
-    title: "Touching Elders' Feet",
+    title: "Touching Elder's Feet",
     description:
       "A traditional gesture of respect that nurtures gratitude, humility and appreciation for elders.",
   },
