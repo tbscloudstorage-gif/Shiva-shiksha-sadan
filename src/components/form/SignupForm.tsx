@@ -76,7 +76,7 @@ export default function SignupForm() {
                   }}>Our Educational Highlights:
                   </h6>
                   <ul>
-                    <li className='mt-3 mb-2'>50 Years of Educational Excellence (Since 1974).</li>
+                    <li className='mt-3 mb-2'>50+ Years of Educational Excellence (Since 1974).</li>
                     <li className='mt-3 mb-2'>Jolly Phonics and Jolly Grammar (UK).</li>
                     <li className='mt-3 mb-2'>CPA-Based Numeracy Learning (Singapore).</li>
                     <li className='mt-3 mb-2'>Fitzroy Readers (Australia).</li>

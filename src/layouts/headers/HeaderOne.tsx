@@ -61,7 +61,7 @@ export default function HeaderOne() {
 
                         <a
                           className="border-line"
-                          href="https://www.google.com/maps/dir/?api=1&destination=Shiva+Shiksha+Sadan%2C+Dev+Nagar%2C+Sonipat%2C+Haryana&waypoints=Street+No+8%2C+Dev+Nagar%2C+Sonipat%2C+Haryana&travelmode=driving"
+                      href="https://www.google.com/maps/dir/?api=1&destination=Shiva%20Shiksha%20Sadan%20School%20Rd%2C%20Sonipat%2C%20Haryana%20131001"
                         >
                           Get Direction 
                         </a>

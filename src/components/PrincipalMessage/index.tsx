@@ -48,7 +48,7 @@ export default function AboutEight() {
                   <div className="col-lg-6 col-md-6">
                     <div className="it-about-thumb style-2 z-index-1">
                       <img
-                        src="assets/img/about/principals.png"
+                        src="assets/img/about/principalss.png"
                         alt="Principal of Shiva Shiksha Sadan"
                       />
                     </div>
@@ -82,10 +82,8 @@ export default function AboutEight() {
                 <div className="it-about-text">
 
                   <p className="mb-25">
-                    <strong>
-                      Ms. Veenu Sharma, Principal of Shiva Shiksha Sadan
-                    </strong>
-                    , believes that education is the foundation for
+                  
+                    I believe that education is the foundation for
                     shaping confident, compassionate, and responsible
                     individuals. At Shiva Shiksha Sadan, our focus is
                     on creating a nurturing and engaging learning
@@ -113,8 +111,12 @@ export default function AboutEight() {
                     is to ensure that every student grows into
                     a capable, confident, and compassionate
                     individual, ready to make a meaningful
-                    contribution to society.
+                    contribution to society. <br/>
+                     <strong >
+                      Mrs. Veenu Sharma <br/> Principal of Shiva Shiksha Sadan
+                    </strong>
                   </p>
+                   
 
                 </div>
 

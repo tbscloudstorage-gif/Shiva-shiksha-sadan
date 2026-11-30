@@ -10446,9 +10446,12 @@ input[type=radio] {
   color: var(--it-common-black);
   font-family: var(--it-ff-jost);
 }
+.it-event-item.mb-35 {
+    height: 507px;
+}
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-header-menu > nav > ul > li > a {
-    font-size: 15px;
+    font-size: 16px;
   }
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {

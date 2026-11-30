@@ -10,7 +10,7 @@ export default function index() {
         <HeaderOne/>            
          <BreadcrumbBlogSidebar title="Code of Conduct" subtitle2="Code of Conduct" style_3={true} />
         <MainPage   pdfUrl="/assets/code-of-conduct.pdf"
-  coverImage="/assets/img/academics.JPG"
+  coverImage="/assets/img/about/coc.JPG"
   title="code-of-conduct"  />
         <FooterThree/>
         {/* gg */}

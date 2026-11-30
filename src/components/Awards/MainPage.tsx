@@ -10,6 +10,21 @@ const images = [
     title: "Best Early Curriculum Award",
     subtitle : "Awarded to the School by Bharat Vikas Parishad, Received by Junior School Head Ms. Archana Kamra"
   },
+   {
+    url: "/assets/img/about/cambrige.jpeg",
+    title: "Cambridge Recognition Award",
+    subtitle : "Honoured by Cambridge in South Asia in 2025 for outstanding academic excellence and future readiness."
+  },
+   {
+    url: "/assets/img/about/pricipal-image.JPG",
+    title: "Principal of the Year 2025",
+    subtitle : "Mrs. Alka Vij, Principal of Shiva Shiksha Sadan, Sonipat, received the Principal of the Year 2025 award at the National Education Conclave in New Delhi."
+  },
+   {
+    url: "/assets/img/about/shavitry.jpeg",
+    title: "Best Educational Excellence Award",
+    subtitle : "Principal Alka Vij received the Best Educational Excellence Award at Maharashtra Sadan, Delhi, on 4 September 2023."
+  },
   {
     url: "/assets/img/about/aw-3.png",
     title: "Education Icon of the Year",

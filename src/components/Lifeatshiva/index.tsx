@@ -8,7 +8,7 @@ export default function index() {
   return (
     <div>
         <HeaderOne/>            
-            <Breadcrumb title="Life at Shiva" subtitle="Life at Shiva" breadcrumb_img="/assets/img/about/life-at-shiva.jpg" />
+            <Breadcrumb title="Life at Shiva" subtitle="Life at Shiva" breadcrumb_img="/assets/img/breadcrumb/life-at-shiva-brd.png" />
         
        <Main/>
         <FooterThree/>

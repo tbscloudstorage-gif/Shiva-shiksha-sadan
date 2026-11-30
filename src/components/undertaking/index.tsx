@@ -10,7 +10,7 @@ export default function index() {
         <HeaderOne/>            
          <BreadcrumbBlogSidebar title="Undertaking" subtitle2="Undertaking" style_3={true} />
         <MainPage   pdfUrl="/assets/undertaking.pdf"
-  coverImage="/assets/img/academics.JPG"
+  coverImage="/assets/img/about/undettaking.jpg"
   title="Undertaking"  />
         <FooterThree/>
         {/* gg */}

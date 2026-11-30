@@ -50,7 +50,7 @@ export default function CampusThree() {
                 <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva">Healthcare
                 </Link></h4>
                 <div className="it-campus-thumb">
-                  <img src="assets/img/gallery/hospital.JPG" alt="" />
+                  <img src="assets/img/about/hospital.JPG" alt="" />
                 </div>
                 <div className="it-campus-arrow">
                   <Link to="/life-at-shiva">
@@ -67,7 +67,7 @@ export default function CampusThree() {
                 <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva">Learning
                 </Link></h4>
                 <div className="it-campus-thumb">
-                  <img src="assets/img/about/interactive-class.JPG" alt="" />
+                  <img src="assets/img/about/learning.JPG" alt="" />
                 </div>
                 <div className="it-campus-arrow">
                   <Link to="/life-at-shiva">

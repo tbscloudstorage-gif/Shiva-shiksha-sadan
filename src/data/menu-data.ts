@@ -78,6 +78,7 @@ const menu_data: DataType[] = [
       { link: "/our-faculty", title: "Our Faculty" },
       { link: "/awards-&-honors", title: "Awards & Honors" },
       { link: "/our-alumni", title: "Our Alumni" },
+         { link: "/life-at-shiva", title: "Life at Shiva" },
       { link: "/tedx", title: "TEDx" },
 
 
@@ -194,11 +195,11 @@ const menu_data: DataType[] = [
     sub_menus: [
       { link: "/academics", title: "Academics" },
       { link: "/school-rules", title: "School Rules" },
-        { link: "/life-at-shiva", title: "Life at Shiva" },
+     
 
       // { link: "/List-of-books-stationery", title: "List of Books & Stationery" },
       // { link: "/assessment-promotion", title: "Assessment & Promotion" },
-      { link: "/results", title: "Results" },
+      // { link: "/results", title: "Results" },
       // { link: "/academic-calendar", title: "Academic Calendar" },
       // { link: "/school-council", title: "Student Council" },
 

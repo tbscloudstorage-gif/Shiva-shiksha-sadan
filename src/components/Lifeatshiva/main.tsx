@@ -10,7 +10,7 @@ const clubs = [
     image: "/assets/img/about/english-club-las.png",
   },
   {
-    title: "The Heritage Club (The S.St Club)",
+    title: "The Heritage Club (The Social Science Club)",
     description:
       "Inspires students to appreciate and preserve cultural and natural heritage while fostering awareness, creativity, independence and self-expression.",
     image: "/assets/img/about/heitage.png",
@@ -52,9 +52,9 @@ const clubs = [
     image: "/assets/img/about/impasto.png",
   },
   {
-    title: "English Language Enrichment",
-    description: "Students learn English through engaging sessions led by a native English-speaking teacher, improving pronunciation, fluency, vocabulary and confidence in everyday communication.",
-    image: "/assets/img/about/english-club-las.png",
+    title: "Global English Learning with States English",
+    description: "Students build fluency and confidence in spoken English through daily live sessions with certified native English teachers from five countries.",
+    image: "assets/img/about/interactive-class.JPG",
   },
 ];
 
@@ -192,7 +192,7 @@ const LifeAtShiva = () => {
           <div className="life-shiva-hospital-grid">
             <div className="life-shiva-hospital-image">
               <img
-                src="assets/img/about/hospital.JPG"
+                src="assets/img/about/hospital-block.png"
                 alt="Shiva Hospital"
                 loading="lazy"
               />
@@ -222,7 +222,7 @@ const LifeAtShiva = () => {
           </div>
 
           <div className="life-shiva-hospital-gallery">
-            {["hospital-1.JPG", "hospital-2.JPG", "hospital-3.JPG"].map(
+            {["hospital-1.JPG", "hospital-2.JPG", "hospital.JPG"].map(
               (image) => (
                 <img
                   key={image}
