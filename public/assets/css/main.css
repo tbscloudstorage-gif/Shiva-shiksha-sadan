@@ -9019,7 +9019,7 @@ input[type=radio] {
   width: 100%;
   z-index: -1;
 }
-.it-footer-border::before {
+/* .it-footer-border::before {
   content: "";
   position: absolute;
   top: 0;
@@ -9027,20 +9027,27 @@ input[type=radio] {
   height: 100%;
   width: 1px;
   background-color: rgba(108, 117, 125, 0.15);
-}
+} */
 @media only screen and (min-width: 1600px) and (max-width: 1800px) {
-  .it-footer-border::before {
+  /* .it-footer-border::before {
     left: 31%;
-  }
+  } */
 }
 @media only screen and (min-width: 1400px) and (max-width: 1599px) {
-  .it-footer-border::before {
+  /* .it-footer-border::before {
     left: 28.5%;
+  } */
+    a{
+    font-size: 15px;
   }
+   
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px), only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
   .it-footer-border::before {
     display: none;
+  }
+  a{
+    font-size: 15px;
   }
 }
 .it-footer-border::after {
@@ -12588,7 +12595,6 @@ font-size: 15px;
   .life-shiva-hospital-gallery img:last-child {
     grid-column: span ;
   }
-
   .life-shiva-hospital-image {
     height: 300px;
   }
