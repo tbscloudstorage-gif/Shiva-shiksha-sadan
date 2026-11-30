@@ -9037,20 +9037,15 @@ input[type=radio] {
   /* .it-footer-border::before {
     left: 28.5%;
   } */
-    a{
-    font-size: 15px;
-  }
    
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px), only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
   .it-footer-border::before {
     display: none;
   }
-  a{
-    font-size: 15px;
-  }
+  
 }
-.it-footer-border::after {
+/* .it-footer-border::after {
   content: "";
   position: absolute;
   top: 0;
@@ -9058,7 +9053,7 @@ input[type=radio] {
   height: 100%;
   width: 1px;
   background-color: rgba(108, 117, 125, 0.15);
-}
+} */
 @media only screen and (min-width: 1600px) and (max-width: 1800px) {
   .it-footer-border::after {
     left: 49.5%;
@@ -9075,7 +9070,7 @@ input[type=radio] {
   width: 100%;
   display: block;
 }
-.it-footer-border span::after {
+/* .it-footer-border span::after {
   content: "";
   position: absolute;
   top: 0;
@@ -9083,7 +9078,7 @@ input[type=radio] {
   height: 100%;
   width: 1px;
   background-color: rgba(108, 117, 125, 0.15);
-}
+} */
 @media only screen and (min-width: 1600px) and (max-width: 1800px) {
   .it-footer-border span::after {
     right: 27.5%;
@@ -10453,7 +10448,7 @@ input[type=radio] {
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-header-menu > nav > ul > li > a {
-    font-size: 17px;
+    font-size: 15px;
   }
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
