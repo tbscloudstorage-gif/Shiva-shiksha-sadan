@@ -37,7 +37,7 @@ export default function TeamSeven() {
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Saanvi_99.2%.jpg" alt="" />
+                  <img src="assets/img/campus/Saanvi-10.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Saanvi</Link></h4>
@@ -49,7 +49,7 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Chirag_98.6%.jpg" alt="" />
+                  <img src="assets/img/campus/Chirag.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Chirag
@@ -63,7 +63,7 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Angel_98.2%.jpg" alt="" />
+                  <img src="assets/img/campus/Angel.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Angel</Link></h4>
@@ -75,7 +75,7 @@ export default function TeamSeven() {
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Swasti_97.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Swasti.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Swasti
@@ -88,7 +88,7 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Kartik_97.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Kartik.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Kartik</Link></h4>
@@ -100,7 +100,7 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Reet_97.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Reet.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Reet</Link></h4>
@@ -113,7 +113,7 @@ export default function TeamSeven() {
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Tishika_97.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Tishika.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">    Tishika
@@ -126,7 +126,7 @@ export default function TeamSeven() {
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Deeksha_97%.jpg" alt="" />
+                  <img src="assets/img/campus/Deeksha.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">      Deeksha
@@ -140,7 +140,7 @@ export default function TeamSeven() {
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Mantavya_96.6%.jpg" alt="" />
+                  <img src="assets/img/campus/Mantavya.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">   Mantavya
@@ -154,7 +154,7 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Shreya_96.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Shreya-10.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Shreya</Link></h4>
@@ -167,7 +167,7 @@ export default function TeamSeven() {
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Pulkesh_96.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Pulkesh.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">       Pulkesh
@@ -181,7 +181,7 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Avni_96.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Avni.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Avni</Link></h4>
@@ -194,7 +194,7 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Palak_96.4%.jpg" alt="" />
+                  <img src="assets/img/campus/Palak.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">  Palak
@@ -208,7 +208,7 @@ export default function TeamSeven() {
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Harshit_Sharma_96.2%.jpg" alt="" />
+                  <img src="assets/img/campus/Harshit_Sharma.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">     Harshit
@@ -221,7 +221,7 @@ export default function TeamSeven() {
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/campus/Saumya_96.2%.jpg" alt="" />
+                  <img src="assets/img/campus/Saumya.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">     Saumya
