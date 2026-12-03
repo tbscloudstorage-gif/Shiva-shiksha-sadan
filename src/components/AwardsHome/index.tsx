@@ -127,9 +127,9 @@ export default function AwardsSlider() {
                     </div>
 
                     <div className="awards-caption">
-                      <span className="awards-number">
+                      {/* <span className="awards-number">
                         {String(index + 1).padStart(2, "0")}.
-                      </span>
+                      </span> */}
 
                       <h3 className="awards-title">
                         {award.title}

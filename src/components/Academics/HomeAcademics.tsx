@@ -7,7 +7,7 @@ export default function HeroFive() {
    {/* <!-- hero-area-start --> */}
    <section className="it-hero-area it-hero-style-2  z-index-1" style={{backgroundImage: `url(http://localhost:5173/assets/img/shape/gallary-bg-4-1.png)`}}>
       <img className="it-hero-shape-5" src="assets/img/shape/hero-5-1.png" alt="" />
-      <img className="it-hero-shape-6 d-none d-lg-block" src="assets/img/shape/hero-5-2.png" alt="" />
+      {/* <img className="it-hero-shape-6 d-none d-lg-block" src="assets/img/shape/hero-5-2.png" alt="" /> */}
       <img className="it-hero-shape-7 d-none d-xxl-block" src="assets/img/shape/hero-5-3.png" alt="" />
       <div className="container">
          <div className="row align-items-center">
@@ -187,7 +187,7 @@ Strong Focus on Co-curricular and Sports Activities                     </span>
         </div>
       </section>
        {/* <!-- language-area-start --> */}
-      <section className="it-language-area p-relative pt-130 pb-130">
+      <section className="it-language-area p-relative pb-130">
         <img className="it-language-shape-2" src="assets/img/shape/language-5-2.png" alt="" />
         <img className="it-language-shape-3" src="assets/img/shape/about-1-1.png" alt="" />
         <img className="it-language-shape-4" data-parallax='{"x": 200, "smoothness": 30}' src="assets/img/shape/language-5-3.png" alt="" />
@@ -215,9 +215,9 @@ Strong Focus on Co-curricular and Sports Activities                     </span>
             <img className="it-language-shape-1" src="assets/img/shape/language-5-1.png" alt="" />
             <div className="row align-items-center">
               <div className="col-lg-6">
-                <h4 className="it-section-title text-white">Comprehensive Primary & Secondary Education</h4>
+                <h4 className="it-section-title text-white">A Strong Foundation for Every Stage of Learning</h4>
                 <div className="it-about-text">
-                  <p className="mb-35">We focus on building a strong foundation in core subjects while encouraging critical thinking, creativity, and leadership. Our modern teaching methodologies and interactive classrooms make learning highly engaging and effective for students across all grade levels.</p>
+                  <p className="mb-35">At Shiva Shiksha Sadan, students build a strong foundation in core subjects while learning to ask questions, solve problems, and express their ideas with confidence. From primary through senior secondary, interactive lessons, practical activities, and regular feedback help students apply what they learn and prepare for the next stage of their education.</p>
                 </div>
                 <div className="it-about-list-box">
                   <ul>
@@ -226,14 +226,14 @@ Strong Focus on Co-curricular and Sports Activities                     </span>
                         <svg width="30" height="24" viewBox="0 0 30 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                           <path fillRule="evenodd" clipRule="evenodd" d="M8.56793 23.8839C8.37951 23.8839 8.22245 23.7608 8.15964 23.6069C8.12828 23.5453 5.42699 16.7109 1.24953 14.1249C0.432876 13.6324 -0.195186 13.109 0.056039 11.9391C0.307264 10.8 1.09256 10.1535 2.50593 9.84567C5.01862 9.32229 7.71982 13.1397 8.72499 14.7098C12.2428 9.69181 19.2785 1.81065 29.5179 0.887097C30.0119 0.830341 30.1945 1.548 29.7378 1.74909C29.5807 1.81065 14.9439 8.36808 9.00757 23.6377C8.91341 23.7915 8.75635 23.8839 8.56793 23.8839Z" fill="#F8C62F" />
                         </svg>
-Interactive smart classrooms                      </span>
+Interactive learning in smart classrooms                     </span>
                     </li>
                     <li>
                       <span>
                         <svg width="30" height="24" viewBox="0 0 30 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                           <path fillRule="evenodd" clipRule="evenodd" d="M8.56793 23.8839C8.37951 23.8839 8.22245 23.7608 8.15964 23.6069C8.12828 23.5453 5.42699 16.7109 1.24953 14.1249C0.432876 13.6324 -0.195186 13.109 0.056039 11.9391C0.307264 10.8 1.09256 10.1535 2.50593 9.84567C5.01862 9.32229 7.71982 13.1397 8.72499 14.7098C12.2428 9.69181 19.2785 1.81065 29.5179 0.887097C30.0119 0.830341 30.1945 1.548 29.7378 1.74909C29.5807 1.81065 14.9439 8.36808 9.00757 23.6377C8.91341 23.7915 8.75635 23.8839 8.56793 23.8839Z" fill="#F8C62F" />
                         </svg>
-Well-equipped science and computer labs                      </span>
+Hands-on activities in science and computer labs                     </span>
                     </li>
                     <li>
                       <span>
@@ -253,7 +253,7 @@ Continuous assessments and personalized feedback                      </span>
               </div>
               <div className="col-lg-6">
                 <div className="it-language-thumb border-radius-30">
-                  <img src="assets/img/about/interactive-class.JPG" alt="" />
+                  <img src="assets/img/faculty/academic-banner.JPG" alt="" />
                 </div>
               </div>
             </div>

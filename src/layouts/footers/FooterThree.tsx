@@ -20,7 +20,7 @@ export default function FooterThree() {
                     <div className="it-footer-widget-menu">
                       <ul>
                         <li><a href="/about-school">About School</a></li>
-                        <li><a href="/principal-message">Principal's Message
+                        <li><a href="/principal-message" style={{textWrap : "nowrap"}}>Principal's Message
 
                         </a></li>
                         <li><a href="/our-philosophy">Our Philosophy</a></li>
@@ -122,7 +122,7 @@ export default function FooterThree() {
                         <li><a href="/code-of-conduct">Code of Conduct</a></li>
                         <li><a href="/undertaking">Undertaking</a></li>
 
-                        <li><a href="/guidelines-for-parents"> Guidelines For Parents </a></li>
+                        <li><a href="/guidelines-for-parents" style={{textWrap : "nowrap"}}> Guidelines For Parents </a></li>
                       </ul>
                     </div>
                     <h4 className="it-footer-widget-title " style={{ marginTop: "30px" }}>Follow Us on</h4>

@@ -63,7 +63,7 @@ export default function HeaderOne() {
                           className="border-line"
                       href="https://www.google.com/maps/dir/?api=1&destination=Shiva%20Shiksha%20Sadan%20School%20Rd%2C%20Sonipat%2C%20Haryana%20131001"
                         >
-                          Get Direction 
+                         Get Directions 
                         </a>
                       </div>
                     </li>

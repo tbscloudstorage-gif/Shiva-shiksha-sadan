@@ -206,7 +206,7 @@ const TrainTheTrainers = () => {
 
             <PhotoGallery
               images={trainer.images}
-              className={`ttt-trainer-gallery trainer-gallery-${index + 1}`}
+              className={`ttt-trainer-gallery  trainer-gallery-${index + 1}`}  
             />
           </section>
         ))}

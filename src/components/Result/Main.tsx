@@ -31,13 +31,13 @@ export default function TeamSeven() {
             </div>
           </div>
           <div className="row">
-            <h5 className="it-section-title " style={{ marginTop: "20px", marginBottom: "50px" }}>Class X  Toppers</h5>
+            <h5 className="it-section-title " style={{ marginTop: "20px", marginBottom: "50px" }}>CLASS X BOARD RESULT (2025-26)</h5>
 
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/11.png" alt="" />
+                  <img src="assets/img/campus/Saanvi_99.2%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Saanvi</Link></h4>
@@ -49,7 +49,7 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/15.png" alt="" />
+                  <img src="assets/img/campus/Chirag_98.6%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Chirag
@@ -63,7 +63,7 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/7.png" alt="" />
+                  <img src="assets/img/campus/Angel_98.2%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Angel</Link></h4>
@@ -71,41 +71,11 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/8.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Reet
-                  </Link></h4>
-                  <span>
-                    97.4%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/10.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Tishika
-                  </Link></h4>
-                  <span>97.4%
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/14.png" alt="" />
+                  <img src="assets/img/campus/Swasti_97.4%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Swasti
@@ -114,11 +84,11 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/12.png" alt="" />
+                  <img src="assets/img/campus/Kartik_97.4%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Kartik</Link></h4>
@@ -126,32 +96,164 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".5s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Reet_97.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Reet</Link></h4>
+                  <span>
+                    97.4%</span>
+                </div>
+              </div>
+            </div>
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/13.png" alt="" />
+                  <img src="assets/img/campus/Tishika_97.4%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Deeksha
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">    Tishika
                   </Link></h4>
-                  <span>97%</span>
+                  <span>97.4%</span>
                 </div>
               </div>
             </div>
-          </div>
-          <div className="row">
+<div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".3s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Deeksha_97%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Deeksha
+
+                  </Link></h4>
+                  <span> 97%</span>
+                </div>
+              </div>
+            </div>
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/1.png" alt="" />
+                  <img src="assets/img/campus/Mantavya_96.6%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Avni
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Mantavya
 
                   </Link></h4>
-                  <span> 96.8%</span>
+                  <span> 96.6%</span>
+                </div>
+              </div>
+            </div>
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Shreya_96.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Shreya</Link></h4>
+                  <span> 96.4%</span>
+                </div>
+              </div>
+            </div>
+
+  <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".3s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Pulkesh_96.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Pulkesh
+
+                  </Link></h4>
+                  <span> 96.4%</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".5s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Avni_96.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Avni</Link></h4>
+                  <span>
+                    96.4%</span>
+                </div>
+              </div>
+            </div>     
+    <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Palak_96.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">  Palak
+
+                  </Link></h4>
+                  <span>96.4%</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Harshit_Sharma_96.2%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">     Harshit
+                  </Link></h4>
+                  <span>96.2%</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Saumya_96.2%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">     Saumya
+                  </Link></h4>
+                  <span>96.2%</span>
+                </div>
+              </div>
+            </div>
+              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".5s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Divya_95.8%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Divya</Link></h4>
+                  <span>
+                    95.8%</span>
+                </div>
+              </div>
+            </div>   
+ <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".3s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Garima_95.6%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Garima
+                  </Link></h4>
+                  <span>95.6%
+                  </span>
                 </div>
               </div>
             </div>
@@ -160,54 +262,106 @@ export default function TeamSeven() {
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/16.png" alt="" />
+                  <img src="assets/img/campus/Divya_95.4%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Mantavya
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Divya
 
                   </Link></h4>
-                  <span>96.6%</span>
+                  <span>95.4%</span>
                 </div>
               </div>
             </div>
-
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/6.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Shreya</Link></h4>
-                  <span>
-                    96.4%</span>
-                </div>
-              </div>
-            </div>            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/17.png" alt="" />
+                  <img src="assets/img/campus/Bhavika_95.2%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Pulkesh
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Bhavika
                   </Link></h4>
-                  <span>96.4%</span>
+                  <span>
+                    95.2%</span>
                 </div>
               </div>
             </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Yuvraj_95.2%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Yuvraj
+
+                  </Link></h4>
+                  <span>95.2%</span>
+                </div>
+              </div>
+            </div>
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Unnati_95.2%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Unnati
+                  </Link></h4>
+                  <span>95.2%</span>
+                </div>
+              </div>
+            </div>
+ <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Chhavi_95%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Chhavi
+                  </Link></h4>
+                  <span>95%</span>
+                </div>
+              </div>
+            </div>
+
+<div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".3s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/Swasti_97.4%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Swasti
+                  </Link></h4>
+                  <span>97.4%</span>
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+
+
+
+            
           </div>
+         
+         
           <div className="row">
-            <h5 className="it-section-title " style={{ marginTop: "20px", marginBottom: "50px" }}>CBSE CLASS XII BOARD RESULT (2025-26) <br/>
- (COMMERCE STREAM)
-              
+            <h5 className="it-section-title " style={{ marginTop: "20px", marginBottom: "50px" }}>CBSE CLASS XII BOARD RESULT (2025-26) <br />
+           
             </h5>
 
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/shreya.png" alt="" />
+                  <img src="assets/img/campus/SHREYA_GOYAL_98.2%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Shreya Goyal</Link></h4>
@@ -219,22 +373,35 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/icha.png" alt="" />
+                  <img src="assets/img/campus/VAISHNAVI_VERMA_96.8%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Ichcha
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Vaishnavi Verma 
                   </Link></h4>
-                  <span>96.2%
+                  <span>96.8%
                   </span>
                 </div>
               </div>
             </div>
-           
+            
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/kanha.png" alt="" />
+                  <img src="assets/img/campus/ICHCHA_96.2%.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Ichcha</Link></h4>
+                  <span>96.2%</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/kanha.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Kanha Chugh</Link></h4>
@@ -242,358 +409,49 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+          
+
+          </div>
+          <div className="row">
+
+  <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/vanshika.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Vanshika
-                  </Link></h4>
-                  <span>94.6%
-                  </span>
-                </div>
-              </div>
-            </div>
-           
-          </div>
-          <div className="row">
-             
-            
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/vinti.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Vinti
-                  </Link></h4>
-                  <span>94.4%</span>
-                </div>
-              </div>
-            </div>
-           
-           <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/priyanshi.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Priyanshi
-
-                  </Link></h4>
-                  <span> 93.4%</span>
-                </div>
-              </div>
-            </div>
-             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mahak.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mahak</Link></h4>
-                  <span>
-                    92%</span>
-                </div>
-              </div>
-            </div> 
-             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-                data-wow-delay=".7s">
-                <div className="it-team-3-item text-center mb-35">
-                  <div className="it-team-3-thumb">
-                    <img src="assets/img/Alumni/kritagya.png" alt="" />
-                  </div>
-                  <div className="it-team-3-content">
-                    <h4 className="it-team-3-title"><Link className="border-line" to="#">   Kritagya
-
-                    </Link></h4>
-                    <span>91%</span>
-                  </div>
-                </div>
-              </div>
-          </div>
-          <div className="row">
-           
-
-           
-
-                      
-            
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-                data-wow-delay=".7s">
-                <div className="it-team-3-item text-center mb-35">
-                  <div className="it-team-3-thumb">
-                    <img src="assets/img/Alumni/naitik.png" alt="" />
-                  </div>
-                  <div className="it-team-3-content">
-                    <h4 className="it-team-3-title"><Link className="border-line" to="#">   Naitik Singla
-
-                    </Link></h4>
-                    <span>91%</span>
-                  </div>
-                </div>
-              </div>
-           
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mehul Singla 
-                  </Link></h4>
-                  <span>
-                    89.2%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Nishant Malik 
-                  </Link></h4>
-                  <span>
-                    89%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Hitesh Chanda 
-                  </Link></h4>
-                  <span>
-                    88.6%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-           <div className="row">
-           
-
-           
-
-                      
-            
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-                data-wow-delay=".7s">
-                <div className="it-team-3-item text-center mb-35">
-                  <div className="it-team-3-thumb">
-                    <img src="assets/img/Alumni/naitik.png" alt="" />
-                  </div>
-                  <div className="it-team-3-content">
-                    <h4 className="it-team-3-title"><Link className="border-line" to="#">   Avni Garg 
-
-                    </Link></h4>
-                    <span>88%</span>
-                  </div>
-                </div>
-              </div>
-           
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mansi
-                  </Link></h4>
-                  <span>
-                    87.6%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Jagriti
-                  </Link></h4>
-                  <span>
-                    87.2%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Jigar 
-                  </Link></h4>
-                  <span>
-                    86.8%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="row">
-           
-
-           
-
-                      
-            
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-                data-wow-delay=".7s">
-                <div className="it-team-3-item text-center mb-35">
-                  <div className="it-team-3-thumb">
-                    <img src="assets/img/Alumni/naitik.png" alt="" />
-                  </div>
-                  <div className="it-team-3-content">
-                    <h4 className="it-team-3-title"><Link className="border-line" to="#">   Naman 
-
-                    </Link></h4>
-                    <span>86%</span>
-                  </div>
-                </div>
-              </div>
-           
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Harshida
-                  </Link></h4>
-                  <span>
-                    86%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
+                  <img src="assets/img/campus/MAYANK_95%.JPG" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Mayank
                   </Link></h4>
-                  <span>
-                    85.4%</span>
+                  <span>95%
+                  </span>
                 </div>
               </div>
             </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Anshika
-                  </Link></h4>
-                  <span>
-                    84.8%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-<div className="row">
-           
-
-           
-
-                      
-            
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-                data-wow-delay=".7s">
-                <div className="it-team-3-item text-center mb-35">
-                  <div className="it-team-3-thumb">
-                    <img src="assets/img/Alumni/naitik.png" alt="" />
-                  </div>
-                  <div className="it-team-3-content">
-                    <h4 className="it-team-3-title"><Link className="border-line" to="#">  Somya Singla 
-
-                    </Link></h4>
-                    <span>84.6%</span>
-                  </div>
-                </div>
-              </div>
-           
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
+              data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
+                  <img src="assets/img/campus/vanshika.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#"> Samaksh
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Vanshika
                   </Link></h4>
-                  <span>
-                    84.2%</span>
+                  <span>94.6%</span>
                 </div>
               </div>
             </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Nikhil Mittal 
-                  </Link></h4>
-                  <span>
-                    83.4%</span>
-                </div>
-              </div>
-            </div>
-                <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mayank.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#"> Vridhi
-                  </Link></h4>
-                  <span>
-                    80.6%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-           <div className="row">
-            <h5 className="it-section-title " style={{ marginTop: "20px", marginBottom: "50px" }}>CBSE CLASS XII BOARD RESULT (2025-26) <br/>
- (SCIENCE STREAM)
-              
-            </h5>
 
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/shreya.png" alt="" />
+                  <img src="assets/img/campus/vinti.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Vaishnavi Verma</Link></h4>
-                  <span>95.6%</span>
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">     Vinti
+                  </Link></h4>
+                  <span> 94.6%</span>
                 </div>
               </div>
             </div>
@@ -601,82 +459,63 @@ export default function TeamSeven() {
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/icha.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Hemant
-                  </Link></h4>
-                  <span>94.2%
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/vaishanvi.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Saanvi
-                  </Link></h4>
-                  <span>94%
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".7s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/kanha.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mayank</Link></h4>
-                  <span>94%</span>
-                </div>
-              </div>
-            </div>
-           
-          </div>
-          <div className="row">
-             
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/vanshika.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Tanishk
-                  </Link></h4>
-                  <span>92%
-                  </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/vinti.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Aryan
-                  </Link></h4>
-                  <span>91.6%</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".7s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/hemant.png" alt="" />
+                  <img src="assets/img/campus/HEMANT_94.2%.JPG" alt="" />
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Hemant</Link></h4>
-                  <span> 94.2%</span>
+                  <span>
+                    94.2%</span>
+                </div>
+              </div>
+            </div>
+           
+          </div>
+          <div className="row">
+
+
+
+
+
+ <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/SAANVI_94%.JPG" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Saanvi
+
+                  </Link></h4>
+                  <span>94%</span>
+                </div>
+              </div>
+            </div>
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/priyanshi.png" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">  Priyanshi
+
+                  </Link></h4>
+                  <span>93.4%</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/TANISHK_92.8%.JPG" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Tanishk 
+                  </Link></h4>
+                  <span>
+                    92.8%</span>
                 </div>
               </div>
             </div>
@@ -684,77 +523,75 @@ export default function TeamSeven() {
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/Saanvi-2.png" alt="" />
+                  <img src="assets/img/campus/MAHAK_92%.jpg" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Saanvi
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mahak
                   </Link></h4>
-                  <span>94%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/priyanshi.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Priyanshi
-
-                  </Link></h4>
-                  <span> 93.4%</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".7s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/tanisk.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Tanishk
-
-                  </Link></h4>
-                  <span>92.8%</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/mahak.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Mahak</Link></h4>
                   <span>
                     92%</span>
                 </div>
               </div>
-            </div>            
+            </div>
+           
+          </div>
+          <div className="row">
+
+
+ <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/ARYAN_91.6%.JPG" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Aryan
+                  </Link></h4>
+                  <span>
+                    91.6%</span>
+                </div>
+              </div>
+            </div>
+
+
+
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".7s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/campus/kritagya.png" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">   Kritagya 
+
+                  </Link></h4>
+                  <span>91%</span>
+                </div>
+              </div>
+            </div>
+              
+
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/Alumni/aryan.png" alt="" />
+                  <img src="assets/img/campus/naitik.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Aryan
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Naitik 
                   </Link></h4>
-                  <span>91.6%</span>
+                  <span>
+                    91%</span>
                 </div>
               </div>
-              
-              
             </div>
-          
+           
           </div>
+         
+         
+
+
+        
         </div>
       </div>
       {/* <!-- team-area-end --> */}

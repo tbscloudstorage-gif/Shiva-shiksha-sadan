@@ -10,19 +10,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 export default function HeroThree() {
   const slides = [
-    {
-      desktop: "assets/img/slider/slider-11.JPG",
-      mobile: "assets/img/hero/mobile-banner-1.png",
-      title: (
-        <>
-          Shaping Young Minds <br />
-          with Five Decades of Educational{" "}
-          <span className="z-index-1">Excellence</span>
-        </>
-      ),
-      description:
-        "At Shiva Shiksha Sadan, we foster a supportive learning environment where every child is encouraged to explore, learn, grow with confidence, and develop the knowledge and values needed for a successful future.",
-    },
+  
     {
       desktop: "assets/img/slider/slider-1-4.jpg",
       mobile: "assets/img/hero/banner-2-mobile.png",
@@ -61,6 +49,19 @@ export default function HeroThree() {
       ),
       description:
         "At Shiva Shiksha Sadan, we inspire curiosity, encourage creativity, and foster a love for learning through a balanced approach to academics, personal growth, and character development.",
+    },
+      {
+      desktop: "assets/img/slider/slider-11.JPG",
+      mobile: "assets/img/hero/mobile-banner-1.png",
+      title: (
+        <>
+          Shaping Young Minds <br />
+          with Five Decades of Educational{" "}
+          <span className="z-index-1">Excellence</span>
+        </>
+      ),
+      description:
+        "At Shiva Shiksha Sadan, we foster a supportive learning environment where every child is encouraged to explore, learn, grow with confidence, and develop the knowledge and values needed for a successful future.",
     },
   ];
 

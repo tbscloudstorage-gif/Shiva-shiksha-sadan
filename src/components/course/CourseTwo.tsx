@@ -341,7 +341,7 @@ From Class VIII onwards, students use R.D. Sharma's mathematics books to strengt
                             <div className="it-course-meta d-flex justify-content-between">
                               <span>
 
-                                Using the Concrete–Pictorial–Abstract approach to make mathematical concepts easier through hands-on and visual learning.
+                                Pre-primary children build early numeracy skills through hands-on activities, pictures, and symbols using Singapore’s Concrete–Pictorial–Abstract (CPA) approach.
                               </span>
 
 

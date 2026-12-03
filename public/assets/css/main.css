@@ -11910,11 +11910,11 @@ border: 1px solid #1c1651}
 }
 
 .ttt-trainer-gallery .ttt-gallery-item {
-  height: 210px;
+  height: 370px;
 }
 
 .trainer-gallery-2 .ttt-gallery-item {
-  height: 200px;
+  height: 293px;
 }
 
 .trainer-gallery-3 .ttt-gallery-item {
@@ -13322,12 +13322,12 @@ font-size: 15px;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-hero-3-title {
-    font-size: 50px;
+    font-size: 42px;
   }
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
   .it-hero-3-title {
-    font-size: 45px;
+    font-size: 34px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
@@ -13515,20 +13515,20 @@ font-size: 15px;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-hero-3-content {
-    padding-top: 250px;
+    padding-top: 210px;
     padding-bottom: 220px;
   }
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
   .it-hero-3-content {
-    padding-top: 240px;
-    padding-bottom: 220px;
+    padding-top: 230px;
+    padding-bottom: 210px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .it-hero-3-content {
-    padding-top: 240px;
-    padding-bottom: 240px;
+    padding-top: 230px;
+    padding-bottom: 210px;
   }
 }
 @media (max-width: 767px) {
@@ -22400,12 +22400,12 @@ font-size: 15px;
   animation: ittranslateX2 5s forwards infinite alternate;
 }
 .it-newsletter-2-title {
-  font-size: 36px;
+  font-size: 30px;
   font-family: var(--it-ff-heading);
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-newsletter-2-title {
-    font-size: 32px;
+    font-size: 30px;
   }
   .it-newsletter-2-title br {
     display: none;

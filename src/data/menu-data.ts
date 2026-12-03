@@ -199,7 +199,7 @@ const menu_data: DataType[] = [
 
       // { link: "/List-of-books-stationery", title: "List of Books & Stationery" },
       // { link: "/assessment-promotion", title: "Assessment & Promotion" },
-      // { link: "/results", title: "Results" },
+      { link: "/results", title: "Results" },
       // { link: "/academic-calendar", title: "Academic Calendar" },
       // { link: "/school-council", title: "Student Council" },
 

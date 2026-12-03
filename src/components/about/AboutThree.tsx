@@ -10,12 +10,12 @@ export default function AboutThree() {
         {/* <img className="it-about-2-shape-3" src="assets/img/shape/about-3-3.png" alt="" /> */}
         <img className="it-about-2-shape-4" src="assets/img/shape/about-3-4.png" alt="" />
         <div className="container">
-          <div className="row align-items-center">
+          <div className="row align-items-center  " style={{marginTop:"50px"}}>
             <div className="col-xl-6 col-lg-6 wow itfadeLeft" data-wow-duration=".9s"
               data-wow-delay=".5s">
               <div className="it-about-2-left p-relative">
                 <div className="it-about-2-thumb border-radius-20">
-                  <img src="assets/img/about/about-2-1.jpg" alt="" />
+                  <img src="assets/img/campus/academic-foundation.png" alt="" style={{width:"426px"}} />
                 </div>
                 <div className="it-about-2-thumb-sm thumb-overlay border-radius-20 z-index-1">
                   {/* <img src="assets/img/about/about-2-2.jpg" alt="" /> */}
@@ -26,7 +26,7 @@ export default function AboutThree() {
                       </svg>
                     </a> */}
                 </div>
-                <div className="it-about-experience-box d-flex align-items-center">
+                {/* <div className="it-about-experience-box d-flex align-items-center">
                   <div className="it-about-experience-icon mr-20">
                     <span>
                       <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -44,7 +44,7 @@ export default function AboutThree() {
                     <h5>50+</h5>
                     <span>Years of  Excellence</span>
                   </div>
-                </div>
+                </div> */}
                 <img className="it-about-2-shape-1 d-none d-xl-block" src="assets/img/shape/about-3-1.png" alt="" />
                 <img className="it-about-2-shape-2 d-none d-xl-block" src="assets/img/shape/about-3-2.png" alt="" />
               </div>
