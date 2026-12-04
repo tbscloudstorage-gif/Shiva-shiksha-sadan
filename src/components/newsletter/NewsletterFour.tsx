@@ -24,7 +24,7 @@ export default function NewsletterFour() {
                   </p>
                   <div className="it-newsletter-input-box">
                     <form className="input-wrap p-relative" > 
-                      <input type="email" placeholder="Enter your Email Address" />
+                      <input type="email" placeholder="Enter your email address" />
                       <button type="submit" className="it-btn-yellow theme-bg">
                         <span>
                           <span className="text-1">subscribe</span>

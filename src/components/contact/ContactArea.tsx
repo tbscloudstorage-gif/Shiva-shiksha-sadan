@@ -25,7 +25,8 @@ export default function ContactArea() {
                         </svg>
                       </span>
                       <a href="https://maps.app.goo.gl/Jxu6ANAFyfqWEuTz8">
-                        Dev Nagar , Sonipat -131001, Haryana 
+                        Dev Nagar, Sonipat, Haryana (131001), India
+ 
 India
                       </a>
                     </li>
@@ -39,7 +40,7 @@ India
                       </span>
                       <a href="tel:0130-2242451
 ">
-0130- 2242451 / 2253385
+0130-2242451 / 2253385
                       </a>
                     </li>
                     <li>
@@ -50,7 +51,7 @@ India
                           <path d="M8.155 9.79932C7.51711 9.79932 7 10.3164 7 10.9543C7 11.5922 7.51711 12.1093 8.155 12.1093H20.475C21.1129 12.1093 21.63 11.5922 21.63 10.9543C21.63 10.3164 21.1129 9.79932 20.475 9.79932H8.155Z" fill="#1F2432" />
                         </svg>
                       </span>
-                      <a href="mailto:info@shivashikshasadan.com</li>">info@shivashikshasadan.com </a>
+                      <a href="mailto:info@shivashikshasadan.com">info@shivashikshasadan.com </a>
                     </li>
                   </ul>
                 </div>

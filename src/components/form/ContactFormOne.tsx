@@ -46,20 +46,21 @@ export default function ContactFormOne() {
           <div className="row">
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
-                <label>First Name</label>
-                <input type="text" placeholder="Name"   />
+                <label> Name</label>
+                <input  required type="text" placeholder="Name"   />
               </div>
             </div>
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
-                <label>Email</label>
-                <input type="email" placeholder="Email" />
+                <label>Email Address</label>
+                <input required type="email" placeholder="abc@gmail.com
+" />
               </div>
             </div>
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
                 <label>Phone</label>
-                <input type="text" placeholder="Phone" />
+                <input  required type="text" placeholder="Phone" />
               </div>
             </div>
             <div className="col-md-6">
@@ -70,15 +71,16 @@ export default function ContactFormOne() {
                     className=""
                     options={[
                       { value: "01", text: "Subject" },
-                      { value: "02", text: "Admission Enquiry " },
-                      { value: "03", text: "Fee & Payment Enquiry" },
-                      { value: "04", text: "Academic Information" },
-                      { value: "05", text: "School Visit" },
-                      { value: "06", text: "Transport Enquiry" },
-                      { value: "07", text: "Activities & Sports" },
-                      { value: "08", text: "Career & Teaching Opportunities" },
-                      { value: "09", text: "General Enquiry" },
-                      { value: "10", text: "Other" },
+                      { value: "02", text: " Enquiry " },
+                      { value: "03", text: "Admissions" },
+                      { value: "04", text: "Campus Visit" },
+                      { value: "05", text: "Meeting Appointment" },
+                      { value: "06", text: "Fees and Payments" },
+                      { value: "07", text: "Certificates and Document verification" },
+                      { value: "08", text: "Feedback or Complaint" },
+                      { value: "09", text: "Work with Us" },
+                      { value: "10", text: "Alumni" },
+                       { value: "10", text: "Others" },
                     ]}
                     defaultCurrent={0}
                     onChange={selectHandler}
@@ -92,7 +94,7 @@ export default function ContactFormOne() {
           <div className="col-12">
             <div className="it-signup-input mb-40">
               <label>Message</label>
-              <textarea placeholder="Message"></textarea>
+              <textarea  placeholder="Message"></textarea>
             </div>
           </div>
           <div className="col-12">

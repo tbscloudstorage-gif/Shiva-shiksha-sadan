@@ -13,7 +13,7 @@ export default function Contactus() {
       <HeaderOne
        />
       <main>
-        <Breadcrumb title="Contact us" subtitle="Contact us" breadcrumb_img="/assets/img/breadcrumb/contact.jpg" />
+        <Breadcrumb title="Contact Us" subtitle="Contact Us" breadcrumb_img="/assets/img/breadcrumb/contact.jpg" />
         <ContactArea />
         <NewsletterThree style_2={true} />
       </main>

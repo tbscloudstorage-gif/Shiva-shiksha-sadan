@@ -50,8 +50,8 @@ export default function AwardsSlider() {
   };
 
   return (
-    <section className="container awards-section">
-      <div className="awards-container">
+    <section className="container awards-section  ">
+      <div className="awards-container pt-130 pb-5 sm:pb-130 mb-2 sm:mb-120">
         <div className="awards-row">
 
           {/* Left Content */}

@@ -125,7 +125,7 @@ export default function FooterThree() {
                         <li><a href="/guidelines-for-parents" style={{textWrap : "nowrap"}}> Guidelines For Parents </a></li>
                       </ul>
                     </div>
-                    <h4 className="it-footer-widget-title " style={{ marginTop: "30px" }}>Follow Us on</h4>
+                    <h4 className="it-footer-widget-title " style={{ marginTop: "30px" }}>Follow Us On</h4>
                     <div className="it-footer-widget-menu">
                       <ul className="d-flex ">
                         <li className="itoffcanvas__info-icon" >
@@ -173,7 +173,7 @@ export default function FooterThree() {
               <div className="row align-items-center">
                 <div className="col-12">
                   <div className="it-copyright-left style-2 text-center">
-                    <p className="mb-0">Copyright © {new Date().getFullYear()} <a href="#" className="text-white">Shiva Shiksha Sadan</a> All rights reserved</p>
+                    <p className="mb-0">© Shiva Shiksha Sadan. All rights reserved.</p>
                   </div>
                 </div>
               </div>
@@ -181,7 +181,7 @@ export default function FooterThree() {
           </div>
           {/* <!-- Sticky WhatsApp Button Start --> */}
           <a
-            href="https://wa.me/919253590701?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Shiva Shiksha Sadan."
+            href="https://wa.me/919253590701" 
             className="whatsapp-sticky-btn"
             target="_blank"
             rel="noopener noreferrer"

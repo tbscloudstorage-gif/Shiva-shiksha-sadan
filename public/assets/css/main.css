@@ -1746,7 +1746,7 @@ input[type=color] {
 }
 
 .scroll-top.open {
-  bottom: 80px;
+  bottom: 95px;
 }
 
 /*---------------------------------------*/
@@ -16159,7 +16159,7 @@ font-size: 15px;
   padding-left: 47px;
   position: relative;
   font-size: 24px;
-  line-height: 1;
+  line-height: 1.5;
   color: var(--it-common-black);
   font-family: var(--it-ff-spartan-semibold);
 }
@@ -23070,7 +23070,7 @@ font-size: 15px;
 .it-slider-active .swiper-slide-active .it-slider-content-text p, .it-slider-active .swiper-slide-active .it-slider-title, .it-slider-active .swiper-slide-active .it-slider-btn {
   display: inline-block;
   animation-fill-mode: both;
-  animation-name: fadeInUp;
+  /* animation-name: fadeInUp; */
 }
 .it-slider-wrap .swiper-slide.swiper-slide-active .it-slider-bg img {
   -webkit-transform: scale(1);
@@ -23096,6 +23096,25 @@ font-size: 15px;
   top: 32%;
   right: 9%;
   z-index: 2;
+}
+.it-course-style-2 .tab-pane > .row > div {
+  display: flex;
+}
+
+.it-course-style-2 .it-course-item {
+  flex: 1;
+  min-width: 0;
+}
+.it-course-style-2 .it-course-meta {
+  max-height: 90px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  overflow-wrap: anywhere;
+}
+
+.it-course-style-2 .it-course-meta > span {
+  min-width: 0;
 }
 @media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
   .it-slider-arrow-wrap {

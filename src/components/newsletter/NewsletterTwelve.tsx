@@ -19,7 +19,7 @@ export default function NewsletterTwelve() {
               <div className="col-lg-6">
                 <div className="it-newsletter-input-box">
                   <form className="input-wrap p-relative" > 
-                    <input type="email" placeholder="Enter your Email Address" />
+                    <input type="email" placeholder="Enter your email address" />
                     <button type="submit">
                       <span>
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">

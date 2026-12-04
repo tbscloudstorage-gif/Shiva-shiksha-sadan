@@ -9,7 +9,7 @@ import BackToTop from "@/components/common/BackToTop";
 // import CourseThree from "@/components/course/CourseThree";
 import CtaThree from "@/components/cta/CtaThree";
 import CampusThree from "@/components/campus/CampusThree";
-import FeaturesThree from "@/components/features/FeaturesThree";
+import FacebookSection from "@/components/facebookSection/main";
 import HeroThree from "@/components/hero/HeroThree";
 import NewsletterThree from "@/components/newsletter/NewsletterThree";
 // import TuitionThree from "@/components/tuition/TuitionThree";
@@ -31,7 +31,7 @@ export default function University() {
         <AboutThree />
         <CourseTwo />
                
-        <FeaturesThree />
+        
 
         <AwardsHome />
         {/* <FeaturesTwelve/>
@@ -45,10 +45,10 @@ export default function University() {
 
         <TestimonialEight/>
         {/* <TestimonialThree /> */}
-        <BrandThree />
-        
         <BlogThree />
         <FaqEight/>
+        <FacebookSection />        
+
         <NewsletterThree />               
       </main>
       <FooterThree />

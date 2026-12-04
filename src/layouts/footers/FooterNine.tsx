@@ -21,7 +21,7 @@ export default function FooterNine() {
                   <div className="col-lg-6">
                     <div className="it-newsletter-input-box">
                       <form className="input-wrap p-relative" > 
-                        <input type="email" placeholder="Enter your Email Address" />
+                        <input type="email" placeholder="Enter your email address" />
                         <button type="submit" className="it-btn-yellow">
                           <span>
                             <span className="text-1">subscribe</span>

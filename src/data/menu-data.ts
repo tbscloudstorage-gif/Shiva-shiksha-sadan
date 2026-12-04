@@ -41,30 +41,7 @@ interface DataType {
 }
 
 const menu_data: DataType[] = [
-  {
-    id: 1,
-    title: "Home",
-    link: "/",
-    // img_dropdown: true,
-    // sub_menus: [
-    //         { link: "/", title: "University", demo_img: home_3 },
-
-    //   { link: "/education", title: "General Education", demo_img: home_1 },
-    //   { link: "/online-courses", title: "Online Courses", demo_img: home_2 },
-    //   { link: "/kindergarten", title: "Kindergarten", demo_img: home_4 },
-    //   { link: "/language-academy", title: "Language Academy", demo_img: home_5 },
-    //   { link: "/cookup-academy", title: "CookUp Academy", demo_img: home_6 },
-    //   { link: "/books-shop", title: "Books Shop", demo_img: home_7 },
-    //   { link: "/music-platform", title: "Music Platform", demo_img: home_8 },
-    //   { link: "/quran-learning", title: "Quran Learning", demo_img: home_9 },
-    //   { link: "/instructor-showcase", title: "Instructor’s Showcase", demo_img: home_10 },
-    //   { link: "/gym-training", title: "Gym Training", demo_img: home_11 },
-    //   { link: "/childcare", title: "ChildCare Service", demo_img: home_12 },
-    //   { link: "/fashion-design", title: "Fashion Designer", demo_img: home_13 },
-    //   { link: "/yoga-instructor", title: "Yoga Instructor", demo_img: home_14 },
-    //   { link: "#", title: "Coming Soon", demo_img: home_8 },
-    // ],
-  },
+  
 
   {
     id: 2,

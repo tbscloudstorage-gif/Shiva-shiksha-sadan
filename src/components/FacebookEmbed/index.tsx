@@ -23,8 +23,7 @@ const FacebookFeed: React.FC = () => {
     <section
       style={{
         width: "100%",
-        padding: "40px 20px",
-        backgroundColor: "#f8faf9",
+       
         boxSizing: "border-box",
       }}
     >
@@ -35,24 +34,8 @@ const FacebookFeed: React.FC = () => {
           textAlign: "center",
         }}
       >
-        <h5 className="it-feature-title"
-          style={{
-            
-            marginBottom: "12px",
-          }}
-        >
-          Follow Us on Facebook
-        </h5>
+        
 
-        <p className="feature-notice-item "
-          style={{
-            
-            marginBottom: "30px",
-          }}
-        >
-          Stay connected with our latest school
-          activities, events and achievements.
-        </p>
 
         {/* Facebook Page Embed */}
         <div

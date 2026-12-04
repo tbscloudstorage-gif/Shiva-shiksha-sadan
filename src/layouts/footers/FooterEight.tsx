@@ -92,7 +92,7 @@ export default function FooterEight() {
               <div className="row align-items-center">
                 <div className="col-lg-8 col-md-6">
                   <div className="it-copyright-left style-2 text-center text-md-start">
-                    <p className="mb-0">Copyright © {new Date().getFullYear()} <a href="#">Ordianit</a> All Rights Reserved</p>
+                    <p className="mb-0">Copyright  {new Date().getFullYear()} <a href="#">Ordianit</a> All Rights Reserved.</p>
                   </div>
                 </div>
                 <div className="col-lg-4 col-md-6">
