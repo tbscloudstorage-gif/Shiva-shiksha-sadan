@@ -3,7 +3,6 @@ import HeaderOne from "@/layouts/headers/HeaderOne";
 import Wrapper from "@/layouts/Wrapper";
 import AboutThree from "@/components/about/AboutThree";
 import BlogThree from "@/components/blog/BlogThree";
-import BrandThree from "@/components/brand/BrandThree";
 // import CampusThree from "@/components/campus/CampusThree";
 import BackToTop from "@/components/common/BackToTop";
 // import CourseThree from "@/components/course/CourseThree";
