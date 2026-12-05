@@ -154,7 +154,6 @@ const LifeAtShiva = () => {
                 active participation and healthy competition.
               </p>
             </div>
-            <span className="life-shiva-section-number">01</span>
           </div>
 
           <div className="life-shiva-feature-image">
@@ -251,7 +250,7 @@ const LifeAtShiva = () => {
                 and express individuality.
               </p>
             </div>
-            <span className="life-shiva-section-number">02</span>
+          
           </div>
 
           <div className="life-shiva-card-grid life-shiva-club-grid">

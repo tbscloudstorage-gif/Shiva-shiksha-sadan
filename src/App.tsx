@@ -111,7 +111,7 @@ const router = createBrowserRouter([
     { path: "/academics", element: <Academics /> },
     { path: "/e-shivanjali", element: <Magazines /> },
     { path: "/our-alumni", element: <Alumni /> },
-    { path: "/media-coverage", element: <MediaCoverage /> },
+    { path: "/shiva-in-news", element: <MediaCoverage /> },
     { path: "/assessment-promotion", element: <AssessmentPromotion /> },
   { path: "/social-&-emotional-learning", element: <SEL /> },
 
@@ -138,7 +138,7 @@ const router = createBrowserRouter([
 
   { path: "/team", element: <Team /> },
   { path: "/careers", element: <CareerDetails /> },
-  { path: "/upcoming-event", element: <EventGrid /> },
+  { path: "/celebrations", element: <EventGrid /> },
   { path: "/event-list", element: <EventList /> },
   { path: "/event-details", element: <EventDetails /> },
     { path: "/pre-primary", element: <Kindergarten /> },

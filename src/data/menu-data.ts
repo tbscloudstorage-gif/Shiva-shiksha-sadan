@@ -41,30 +41,107 @@ interface DataType {
 }
 
 const menu_data: DataType[] = [
-  
-
-  {
+   {
+    id: 1,
+    title: "Home",
+    link: "/",
+    has_dropdown: false,
+  },
+{
     id: 2,
-    title: "About",
+    title: "About Us",
     link: "#",
     has_dropdown: true,
     sub_menus: [
-      { link: "/about-school", title: "About School" },
-      { link: "/principal-message", title: "Principal's Message" },
-      { link: "/our-philosophy", title: "Our Philosophy" },
-      { link: "/our-faculty", title: "Our Faculty" },
-      { link: "/awards-&-honors", title: "Awards & Honors" },
-      { link: "/our-alumni", title: "Our Alumni" },
-         { link: "/life-at-shiva", title: "Life at Shiva" },
+ { link: "/life-at-shiva", title: "Life at Shiva" },
       { link: "/tedx", title: "TEDx" },
 
 
-      { link: "/social-&-emotional-learning", title: "Social & Emotional Learning" },
-            { link: "/train-the-trainers", title: "Train The Trainer" },
+    { link: "/principal-message", title: "Principal's Message" },
+      { link: "/our-philosophy", title: "Our Philosophy" },
+      { link: "/our-faculty", title: "Our Faculty" },
+       { link: "/our-alumni", title: "Our Alumni" },
+                  { link: "/train-the-trainers", title: "Train The Trainer" },
+
+      
+
+
+    
           
 
 
-      { link: "/mandatory-public-disclosure", title: "Mandatory Public Disclosure" },
+      // { link: "/mandatory-public-disclosure", title: "Mandatory Public Disclosure" },
+
+    ],
+    // mega_menus: [
+    //   {
+    //     title: "About",
+    //     menus: [
+    //       { link: "/about-us-v1", title: "About School" },
+    //       { link: "/about-us-v5", title: "Chairperson's Message" },
+    //       { link: "/about-us-v4", title: "Principal's Message" },
+    //       { link: "/about-us-v3", title: "Our Faculty" },
+    //       { link: "/about-us-v2", title: "Awards & Honors" },
+    //     ],
+    //   },
+    // {
+    //   title: "Inner Pages",
+    //   menus: [
+    //     { link: "/career", title: "Career" },
+    //     { link: "/career-details", title: "Career Details" },
+    //     { link: "/event-grid", title: "Event Grid" },
+    //     { link: "/event-list", title: "Event List" },
+    //     { link: "/event-details", title: "Event Details" },
+    //     { link: "/team-details", title: "Instructor Details" },
+    //   ],
+    // },
+    // {
+    //   title: "Inner Pages",
+    //   menus: [
+    //     { link: "/price", title: "Price" },
+    //     { link: "/faq", title: "Faq" },
+    //     { link: "/privacy-policy", title: "Privacy Policy" },
+    //     { link: "/404", title: "Error" },
+    //     { link: "/zoom-metting", title: "Zoom Metting" },
+    //     { link: "/sign-in", title: "Sign In" },
+    //   ],
+    // },
+    // {
+    //   title: "Shop Pages",
+    //   menus: [
+    //     { link: "/shop", title: "Shop" },
+    //     { link: "/shop-list", title: "Shop List" },
+    //     { link: "/shop-details", title: "Shop Details" },
+    //     { link: "/cart", title: "Cart" },
+    //     { link: "/checkout", title: "Checkout" },
+    //     { link: "/sign-up", title: "Sign Up" },
+    //   ],
+    // },
+    // ],
+  },
+
+  {
+    id: 2,
+    title: "Learn",
+    link: "#",
+    has_dropdown: true,
+    sub_menus: [
+           { link: "/academics", title: "Academics" },
+ { link: "/school-rules", title: "School Rules" },
+  { link: "/results", title: "Results" },
+   { link: "/pre-primary", title: "Pre-primary" },
+      
+    
+      // { link: "/our-alumni", title: "Our Alumni" },
+        
+      { link: "/guidelines-for-parents", title: " Guidelines For Parents" },
+       { link: "/code-of-conduct", title: " Code of Conduct" },
+        { link: "/undertaking", title: " Undertaking" },
+            // { link: "/train-the-trainers", title: "Train The Trainer" },
+          
+
+
+      // { link: "/mandatory-public-disclosure", title: "Mandatory Public Disclosure" },
 
     ],
     // mega_menus: [
@@ -116,13 +193,14 @@ const menu_data: DataType[] = [
 
   {
     id: 3,
-    title: "Events",
-    link: "#",
+    title: "Lead",
+    link: "/life-at-shiva",
     has_dropdown: true,
     sub_menus: [
-      { link: "/upcoming-event", title: "Upcoming Events" },
-      { link: "/e-shivanjali", title: "e-Shivanjali" },
-      { link: "/media-coverage", title: "Media Coverage" },
+       { title: "Clubs", link: "/life-at-shiva#clubs" },
+  { title: "Sports", link: "/life-at-shiva#sports" },
+      { link: "/social-&-emotional-learning", title: "Social & Emotional Learning" },
+  { title: "Instumental Music", link: "/life-at-shiva#instrumental-music" },
     ],
     // mega_menu: false,
     // mega_menus: [
@@ -166,19 +244,18 @@ const menu_data: DataType[] = [
   },
   {
     id: 4,
-    title: "Resources",
+    title: "Reflections",
     link: "",
     has_dropdown: true,
     sub_menus: [
-      { link: "/academics", title: "Academics" },
-      { link: "/school-rules", title: "School Rules" },
+     
      
 
-      // { link: "/List-of-books-stationery", title: "List of Books & Stationery" },
-      // { link: "/assessment-promotion", title: "Assessment & Promotion" },
-      { link: "/results", title: "Results" },
-      // { link: "/academic-calendar", title: "Academic Calendar" },
-      // { link: "/school-council", title: "Student Council" },
+        { link: "/celebrations", title: "Celebrations" },
+      { link: "/e-shivanjali", title: "e-Shivanjali" },
+         { link: "/gallery", title: "Gallery" },
+      { link: "/shiva-in-news", title: "Shiva in News" },
+         { link: "/awards-&-honors", title: "Awards & Honors" },
 
 
 
@@ -192,27 +269,13 @@ const menu_data: DataType[] = [
     has_dropdown: true,
     sub_menus: [
       { link: "/fee-structure", title: "Fee Structure" },
-      { link: "/transport-facility", title: "Transport Facility" },
+      // { link: "/transport-facility", title: "Transport Facility" },
       { link: "/faq", title: "FAQs" },
       { link: "/apply-now", title: "Apply Now" },
     ],
   },
-  {
-    id: 6,
-    title: "Gallery",
-    link: "/gallery",
-    has_dropdown: false,
-  },
-  {
-    id: 7,
-    title: "Pre-primary",
-    link: "/pre-primary",
-    has_dropdown: false,
-    // sub_menus: [
-    //   { link: "/contact-us", title: "Contact Us" },
-    //   { link: "/contact-me", title: "Contact Me" },
-    // ],
-  },
+ 
+  
 ];
 
 export default menu_data;
