@@ -32,33 +32,7 @@ export default function TeamSeven() {
             </div>
           </div>
           <div className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".3s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/11.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Satpal Antil</Link></h4>
-                  <span>SP, Gorakhpur(Batch 2004)</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/15.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Naveen Gulia
-</Link></h4>
-                  <span>(Batch - 2003)
- DEO Sonipat</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -71,33 +45,16 @@ export default function TeamSeven() {
               </div>
             </div>
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
-              <div className="it-team-3-item text-center mb-35">
-                <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/8.png" alt="" />
-                </div>
-                <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Nidhi Sehrawat
-</Link></h4>
-                  <span>
-(Batch - 2013)
-IAS</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
                   <img src="assets/img/faculty/10.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Pradeep Dahiya 
-</Link></h4>
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Pradeep Dahiya
+                  </Link></h4>
                   <span>IAS, DC Hisar (Batch-2013)
-</span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -105,17 +62,28 @@ IAS</span>
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/14.png" alt="" />
+                  <img src="assets/img/faculty/11.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Amit Jain
- </Link></h4>
-                  <span>(Batch - 1995) 
-IRS</span>
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Satpal Antil</Link></h4>
+                  <span>SP, Gorakhpur(Batch 2004)</span>
                 </div>
               </div>
             </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/faculty/13.png" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Kunal Aggarwal
+                  </Link></h4>
+                  <span>(Batch - 2011) IRS</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -123,24 +91,62 @@ IRS</span>
                 </div>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Ankur Raparia</Link></h4>
-                  <span> (Batch - 2011) 
-IFS</span>
+                  <span> (Batch - 2011)
+                    IFS</span>
+                </div>
+              </div>
+            </div>
+              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".3s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/faculty/14.png" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Amit Jain
+                  </Link></h4>
+                  <span>(Batch - 1995)
+                    IRS</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/faculty/8.png" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Nidhi Sehrawat
+                  </Link></h4>
+                  <span>
+                    (Batch - 2013)
+                    IAS</span>
                 </div>
               </div>
             </div>
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".9s">
+              data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
-                  <img src="assets/img/faculty/13.png" alt="" />
+                  <img src="assets/img/faculty/15.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Kunal Aggarwal 
-</Link></h4>
-                  <span>(Batch - 2011) IRS</span>
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Naveen Gulia
+                  </Link></h4>
+                  <span>(Batch - 2003)
+                    DEO Sonipat</span>
                 </div>
               </div>
             </div>
+           
+           
+          </div>
+          <div className="row">
+            
+          
+           
+          
           </div>
           <div className="row">
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
@@ -150,17 +156,17 @@ IFS</span>
                   <img src="assets/img/faculty/1.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Dr. Jyoti Dhiman       
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">       Dr. Jyoti Dhiman
 
- </Link></h4>
+                  </Link></h4>
                   <span>( Batch 2011-12)
- Anaesthesia
-Resident Doctor at 
-Dr S N Medical  Collge Jodhpur</span>
+                    Anaesthesia
+                    Resident Doctor at
+                    Dr S N Medical  Collge Jodhpur</span>
                 </div>
               </div>
             </div>
-           
+
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
@@ -170,16 +176,16 @@ Dr S N Medical  Collge Jodhpur</span>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">   Dr. Akanksha
 
-</Link></h4>
-                  <span>(Batch 2017-18) 
-Puruing MBBS 
- SHKM Govt. Medical Collge
-Nalhar, Nuh</span>
+                  </Link></h4>
+                  <span>(Batch 2017-18)
+                    Puruing MBBS
+                    SHKM Govt. Medical Collge
+                    Nalhar, Nuh</span>
                 </div>
               </div>
             </div>
 
- <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".5s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -188,7 +194,7 @@ Nalhar, Nuh</span>
                 <div className="it-team-3-content">
                   <h4 className="it-team-3-title"><Link className="border-line" to="#">Miss Tanvi</Link></h4>
                   <span>
-Working as Director, Consulting at Voiant Group (Canada)</span>
+                    Working as Director, Consulting at Voiant Group (Canada)</span>
                 </div>
               </div>
             </div>            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
@@ -198,12 +204,12 @@ Working as Director, Consulting at Voiant Group (Canada)</span>
                   <img src="assets/img/faculty/17.png" alt="" />
                 </div>
                 <div className="it-team-3-content">
-                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Dr. Soumya    
-</Link></h4>
-                  <span>( Batch 2019-20)   
-Pursuing MBBS
- Rama medical college
-  Kanpur</span>
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">      Dr. Soumya
+                  </Link></h4>
+                  <span>( Batch 2019-20)
+                    Pursuing MBBS
+                    Rama medical college
+                    Kanpur</span>
                 </div>
               </div>
             </div>

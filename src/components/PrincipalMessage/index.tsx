@@ -113,7 +113,7 @@ export default function AboutEight() {
                     individual, ready to make a meaningful
                     contribution to society. <br/>
                      <strong >
-                      Mrs. Veenu Sharma <br/> Principal of Shiva Shiksha Sadan
+                      Ms.Veenu Sharma 
                     </strong>
                   </p>
                    

@@ -23112,6 +23112,38 @@ font-size: 15px;
   scrollbar-width: none;
   overflow-wrap: anywhere;
 }
+/* Slider fade effect css starts */
+/* Disable the theme’s entrance effects on the existing elements. */
+.it-slider-area .hero-three-fade-left .it-slider-content,
+.it-slider-area .hero-three-fade-left .it-slider-title,
+.it-slider-area .hero-three-fade-left .it-slider-content-text,
+.it-slider-area .hero-three-fade-left .it-slider-content-text > p,
+.it-slider-area .hero-three-fade-left .it-slider-btn {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* Swiper adds this class to the current slide. */
+
+
+.it-slider-area .swiper-slide-active .hero-three-fade-left {
+  animation: heroThreeFadeDown 900ms ease-out both;
+}
+
+@keyframes heroThreeFadeDown {
+  from {
+    transform: translateY(-28px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* Slider fade effect css ends */
 
 .it-course-style-2 .it-course-meta > span {
   min-width: 0;

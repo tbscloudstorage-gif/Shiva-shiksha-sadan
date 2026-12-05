@@ -3,7 +3,7 @@
 const objectives = [
   {
     icon: "♧",
-    title: "Conflict Management",
+    title: "Global Pedagogies",
     color: "pink",
   },
   {
@@ -55,23 +55,11 @@ const engagementImages = [
 
 const trainers = [
   {
-    name: "Training with Dr. Denys P. Leighton",
-    description:
-      "The Communication Enrichment Programme was a specialised Teachers' Programme led by Dr. Denys P. Leighton, the Dean of India's School of Language and Literature, and his team. This initiative was dedicated to enhancing the communication skills of our educators. By equipping teachers with improved communication techniques, it fosters a more engaging and interactive learning environment for our students. The programme was poised to enhance teaching effectiveness, boost student confidence and provide a comprehensive education that extends beyond knowledge transfer.",
+  
     images: ["td-1.png", "td-2.png", "td-3.png"],
   },
   {
-    name: "Training with Mr. Mukesh Kumar",
-    description: "An informative session on unlocking teachers' potential and going beyond the curriculum, led by Mr. Mukesh Kumar.",
-    bullets: [
-      "An overview of Sundar School, empowering citizens to track mobile connections.",
-      "Cyber safety tips, including insights into browsing and email security.",
-      "Introduction to WhatsApp tools and websites.",
-      "A glimpse into managing Google timelines and online privacy.",
-      "On-the-spot group activities, creating blogs on various topics.",
-      "Impressive reviews of Digital Diaries.",
-      "Learning to pause YouTube videos at specific points to make impactful presentations.",
-    ],
+  
     images: [
       "tm-1.png",
       "tm-2.png",
@@ -82,9 +70,7 @@ const trainers = [
     ],
   },
   {
-    name: "Training with Mr. Rajesh Aggarwal",
-    description:
-      "A Hindi learning session was led by the recognised motivational leader and personal branding coach, Mr. Rajesh Aggarwal. He inspired and motivated the teachers through methodical learning. His sessions covered communication, confidence building and effective teaching practices. The programme encouraged teachers to bring innovative approaches to their classrooms and make learning more engaging for students.",
+   
     images: [
       "tr-1.png",
       "tr-2.png",
@@ -189,20 +175,11 @@ const TrainTheTrainers = () => {
 
         {/* Trainer Sections */}
         {trainers.map((trainer, index) => (
-          <section className="ttt-trainer-section" key={trainer.name}>
-            <h4 className="it-section-title text-center">{trainer.name}</h4>
+          <section className="ttt-trainer-section pt-0" >
 
-            <p className="ttt-section-intro">
-              {trainer.description}
-            </p>
+           
 
-            {trainer.bullets && (
-              <ul className="ttt-trainer-list">
-                {trainer.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-            )}
+           
 
             <PhotoGallery
               images={trainer.images}

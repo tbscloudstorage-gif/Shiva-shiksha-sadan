@@ -117,10 +117,10 @@ export default function HeaderOne() {
                   >
                     <span>
                       <span className="text-1 text-white">
-                        Connect With Us
+                        Contact Us
                       </span>
                       <span className="text-2 text-white">
-                        Connect With Us
+                       Contact Us
                       </span>
                     </span>
 

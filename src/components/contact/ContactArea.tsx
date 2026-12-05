@@ -13,6 +13,12 @@ export default function ContactArea() {
                 <h5 className="it-details-title">Connect With Shiva Shiksha Sadan <br /> Today</h5>
                 <p className="mb-20">Have questions about admissions, academics, activities, or school life? Our team at Shiva Shiksha Sadan is here to assist you and help you take the next step toward your child’s bright future.
 </p>
+<p className="mb-20  " style={{fontSize:"18px" , fontWeight
+  :"700"
+ }}>  Helpline Number for Pre-primary: <br/>
+
+ <a href="tel:+919253590701"  style={{fontSize:"18px" , fontWeight
+  :"700"}}> +91 9253590701</a></p>
                 <div className="it-contact-list mt-25 mb-40">
               
                   <ul>

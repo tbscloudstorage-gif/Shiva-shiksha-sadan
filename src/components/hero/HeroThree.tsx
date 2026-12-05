@@ -195,6 +195,8 @@ export default function HeroThree() {
                   <div className="container">
                     <div className="row">
                       <div className="col-xxl-7 col-xl-8 col-lg-9">
+                        <div className="hero-three-fade-left">
+
                         <div className="it-slider-content">
 
                           <h1 className="it-slider-title">
@@ -242,6 +244,7 @@ export default function HeroThree() {
                             </div>
                           </div>
 
+                        </div>
                         </div>
                       </div>
                     </div>

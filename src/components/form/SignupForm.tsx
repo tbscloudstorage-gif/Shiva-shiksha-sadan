@@ -64,13 +64,18 @@ export default function SignupForm() {
                     Admissions Open for 2027–28
                   </span>
                   <h4 className="it-section-title">Admissions Open at Shiva Shiksha Sadan</h4>
-                  <p className="mt-4">Shiva Shiksha Sadan welcomes students to be part of a legacy of excellence and holistic education. With an advanced global educational approach, we focus on developing academic skills, creativity, confidence and overall personality. Our innovative teaching methods combine international learning practices with experiential education. We provide opportunities in literacy, numeracy, coding, robotics, cultural activities, theatre and sports. Give your child the right foundation for a bright and successful future.</p>
+                  <p className="mt-4">Shiva Shiksha Sadan welcomes students to be part of a legacy of educational excellence. Our approach combines international teaching practices with hands-on learning to build academic skills, creativity and confidence. Students explore literacy, numeracy, coding, robotics, cultural activities, theatre and sports.</p>
                   <h6  style={{marginTop:"30px" , marginBottom
                     :"30px"
                   }}>Admissions Available For:
                   </h6>
-                  <p><strong>Pre-primary:</strong> Children aged 3–4 years.</p>
+                  <p><strong>Pre-Primary (Boys and Girls) </strong>: Children aged 3–4 years.</p>
                   <p><strong>Class 11 (Girls Only)</strong>: Students from other CBSE schools with 75% or above in Pre-Board examinations.</p>
+                                  <h6  style={{marginTop:"30px" , marginBottom
+                    :"30px"
+                  }}>Pre-primary Admission Forms Available from 26 December 2026 at 9:00 AM</h6>
+
+                  <p>Parents of children aged 3–4 years can collect the application form from the <strong> Junior School Head’s Office.</strong></p>
                   <h6 style={{marginTop:"30px" , marginBottom
                     :"30px"
                   }}>Our Educational Highlights:
