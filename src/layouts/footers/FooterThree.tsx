@@ -19,32 +19,26 @@ export default function FooterThree() {
                     <h4 className="it-footer-widget-title">About </h4>
                     <div className="it-footer-widget-menu">
                       <ul>
-                        <li><a href="/about-school">About School</a></li>
+                        <li><a href="/life-at-shiva">Life at Shiva
+</a></li>
+   <li><a href="/tedx">TEDx
+
+</a></li>
                         <li><a href="/principal-message" style={{textWrap : "nowrap"}}>Principal's Message
 
                         </a></li>
                         <li><a href="/our-philosophy">Our Philosophy</a></li>
                         <li><a href="/our-faculty">Our Faculty</a></li>
 
-                        <li><a href="/awards-&-honors">Awards & Honors
-                        </a></li>
+                    
                         <li><a href="/our-alumni">Our Alumni
                         </a></li>
-                        <li><a href="/life-at-shiva">Life at Shiva
-                        </a></li>
-                        <li><a href="/tedx">TEDx
-
-                        </a></li>
-                        <li><a href="/social-&-emotional-learning">Social & Emotional Learning
-
-                        </a></li>
+                     
                         <li><a href="/train-the-trainers">Train The Trainer
 
                         </a></li>
 
-                        <li><a href="/mandatory-public-disclosure">Mandatory Public Disclosure
-
-                        </a></li>
+                        
                       </ul>
                     </div>
                   </div>
@@ -53,7 +47,7 @@ export default function FooterThree() {
                 <div className=" mb-50 wow itfadeUp" data-wow-duration=".9s"
                   data-wow-delay=".5s">
                   <div className="it-footer-widget it-footer-col-1-2">
-                    <h4 className="it-footer-widget-title">Resources</h4>
+                    <h4 className="it-footer-widget-title">Learn</h4>
                     <div className="it-footer-widget-menu">
                       <ul>
                         <li><a href="/academics">Academics</a></li>
@@ -61,7 +55,15 @@ export default function FooterThree() {
                         <li><a href="/school-rules">School Rules</a></li>
                         {/* <li><a href="/List-of-books-stationery">List of Books & Stationery</a></li> */}
 
-                        {/* <li><a href="results">Results</a></li> */}
+                        <li><a href="/results">Results</a></li>
+                          <li><a href="/pre-primary">Pre-primary
+</a></li>
+                            <li><a href="/guidelines-for-parents" style={{textWrap : "nowrap"}}>Guidelines For Parents
+</a></li>
+                              <li><a href="/code-of-conduct">Code of Conduct
+</a></li>
+                                <li><a href="/undertaking">Undertaking
+</a></li>
                         {/* <li><a href="academic-calendar">Academic Calendar</a></li> */}
                         {/* <li><a href="school-council">Student Council</a></li> */}
 
@@ -86,13 +88,37 @@ export default function FooterThree() {
                 <div className=" mb-50 wow itfadeUp" data-wow-duration=".9s"
                   data-wow-delay=".5s">
                   <div className="it-footer-widget it-footer-col-1-2">
-                    <h4 className="it-footer-widget-title">Events</h4>
+                    <h4 className="it-footer-widget-title">Lead</h4>
                     <div className="it-footer-widget-menu">
                       <ul>
-                        <li><a href="/upcoming-event">Upcoming Events</a></li>
-                        <li><a href="/editorial">e-Shivanjali</a></li>
-                        <li><a href="/media-coverage">Media Coverage</a></li>
+                        <li><a href="/life-at-shiva#clubs">Clubs</a></li>
+                        <li><a href="/life-at-shiva#sports">Sports</a></li>
+                        <li><a href="/social-&-emotional-learning"  style={{textWrap : "nowrap"}}>Social & Emotional Learning</a></li>
+                                                <li><a href="/life-at-shiva#instrumental-music">Instumental Music</a></li>
 
+
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div className=" mb-50 wow itfadeUp" data-wow-duration=".9s"
+                  data-wow-delay=".5s">
+                  <div className="it-footer-widget it-footer-col-1-2">
+                    <h4 className="it-footer-widget-title">Reflections</h4>
+                    <div className="it-footer-widget-menu">
+                      <ul>
+                        <li><a href="/celebrations">Celebrations
+</a></li>
+                        <li><a href="/e-shivanjali">E-Shivanjali
+</a></li>
+                        <li><a href="/gallery">Gallery
+</a></li>
+                        <li><a href="/shiva-in-news">Shiva in News
+
+</a></li>
+ <li><a href="/awards-&-honors">Awards & Honors
+
+</a></li>
                       </ul>
                     </div>
                   </div>
@@ -104,25 +130,13 @@ export default function FooterThree() {
                     <div className="it-footer-widget-menu">
                       <ul>
                         <li><a href="/fee-structure">Fee Structure</a></li>
-                        <li><a href="/transport-facility">Transport Facility</a></li>
-                        <li><a href="/faq">FAQs</a></li>
+                        <li><a href="/faq">Faq</a></li>
                         <li><a href="/apply-now">Apply Now</a></li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-                <div className=" mb-50 wow itfadeUp" data-wow-duration=".9s"
-                  data-wow-delay=".5s">
-                  <div className="it-footer-widget it-footer-col-1-2">
-                    <h4 className="it-footer-widget-title">More</h4>
-                    <div className="it-footer-widget-menu">
-                      <ul>
                         <li><a href="/contact-us">Contact</a></li>
                         <li><a href="/careers">Careers</a></li>
-                        <li><a href="/code-of-conduct">Code of Conduct</a></li>
-                        <li><a href="/undertaking">Undertaking</a></li>
+                       
 
-                        <li><a href="/guidelines-for-parents" style={{textWrap : "nowrap"}}> Guidelines For Parents </a></li>
+                       
                       </ul>
                     </div>
                     <h4 className="it-footer-widget-title " style={{ marginTop: "30px" }}>Follow Us On</h4>

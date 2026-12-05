@@ -13,7 +13,7 @@ export default function EventGrid() {
     <Wrapper>
       <HeaderOne />
       <main>
-        <Breadcrumb title="Media Coverage" subtitle="Media Coverage" breadcrumb_img="/assets/img/breadcrumb/media-brdcmb.png" />
+        <Breadcrumb title="Shiva in News" subtitle="Shiva in News" breadcrumb_img="/assets/img/breadcrumb/media-brdcmb.png" />
         <Main/>
         <NewsletterThree style_2={true} />
       </main>
