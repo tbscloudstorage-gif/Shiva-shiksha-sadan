@@ -20,7 +20,7 @@ export default function AboutFour() {
                   <img className="border-img" src="assets/img/shape/border.png" alt="" />
                 </div>
                 <div className="it-about-3-thumb style-1 border-radius-20">
-                                    <img src="assets/img/about/banner-pre-primary.JPG" alt="" />
+                                    <img src="assets/img/about/primary-bannerr.jpg" alt="" />
 
                 </div>
                 <div className="it-about-3-thumb style-2 border-radius-20">

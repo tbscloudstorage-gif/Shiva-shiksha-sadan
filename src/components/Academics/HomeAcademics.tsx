@@ -10,7 +10,7 @@ export default function HeroFive() {
       {/* <img className="it-hero-shape-6 d-none d-lg-block" src="assets/img/shape/hero-5-2.png" alt="" /> */}
       <img className="it-hero-shape-7 d-none d-xxl-block" src="assets/img/shape/hero-5-3.png" alt="" />
       <div className="container">
-         <div className="row align-items-center">
+         <div className="row align-items-center d-flex justify-content-center">
             <div className="col-xl-6 col-lg-6">
                <div className="it-hero-content">
                   <h1 className="it-section-title wow itfadeUp" data-wow-duration=".9s"
@@ -40,9 +40,9 @@ In the middle School, hands-on robotics and AI develop problem-solving, teamwork
                   </div>
                </div>
             </div>
-            <div className="col-xl-6 col-lg-6">
+            <div className="col-xl-6 col-lg-6 ">
                <div className="it-hero-thumb z-index-1" data-parallax='{"y": 60, "smoothness": 30}'>
-                  <img src="assets/img/about/academic.JPG" alt="" style={{height:"490px"}} />
+                  <img src="assets/img/about/academic-banner.jpeg" alt="" style={{height:"354px" }} />
                </div>
             </div>
          </div>

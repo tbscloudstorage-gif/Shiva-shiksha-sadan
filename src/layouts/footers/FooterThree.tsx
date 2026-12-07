@@ -16,13 +16,14 @@ export default function FooterThree() {
                 <div className=" mb-50 wow itfadeUp" data-wow-duration=".9s"
                   data-wow-delay=".5s">
                   <div className="it-footer-widget it-footer-col-1-2">
-                    <h4 className="it-footer-widget-title">About </h4>
+                    <h4 className="it-footer-widget-title">About Us </h4>
                     <div className="it-footer-widget-menu">
                       <ul>
                       
    <li><a href="/tedx">TEDx
 
 </a></li>
+     <li><a href="/about-school">About School</a></li>
                        
                         <li><a href="/our-philosophy">Our Philosophy</a></li>
                           <li><a href="/life-at-shiva">Life at Shiva
@@ -209,7 +210,7 @@ export default function FooterThree() {
             <img src="assets/img/whatsapp.svg" alt="WhatsApp" />
           </a>
           <a
-            href="https://www.google.com/maps/dir/?api=1&destination=Shiva%20Shiksha%20Sadan%20School%20Rd%2C%20Sonipat%2C%20Haryana%20131001"
+            href="https://www.google.com/maps/dir/?api=1&destination=28.9909189%2C77.0131892&waypoints=Shiva%20Shiksha%20Sadan%20Vali%20Gali%2C%20Vijay%20Nagar%2C%20Sonipat%2C%20Haryana&travelmode=driving"
             className="location-button"
             target="_blank"
             rel="noopener noreferrer"

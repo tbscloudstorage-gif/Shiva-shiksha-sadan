@@ -54,6 +54,8 @@ const menu_data: DataType[] = [
     has_dropdown: true,
     sub_menus: [
             { link: "/tedx", title: "TEDx" }, 
+                        { link: "/about-school", title: "About School" }, 
+
                   { link: "/our-philosophy", title: "Our Philosophy" },
 
 
