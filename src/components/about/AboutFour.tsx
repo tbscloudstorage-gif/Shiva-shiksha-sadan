@@ -33,7 +33,7 @@ export default function AboutFour() {
               <div className="it-about-right">
                 <div className="it-about-section-title-box mb-25">
                   <span className="it-section-subtitle-2">About Us</span>
-                  <h4 className="it-section-title">An Exclusive Curriculum for Early Years and AI Learning  
+                  <h4 className="it-section-title">An Exclusive Happiness Curriculum for Early Years 
                     <span className="z-index-1">
                    <span className="it-title-shape">
                         <svg width="198" height="18" viewBox="0 0 198 18" fill="none" xmlns="http://www.w3.org/2000/svg">

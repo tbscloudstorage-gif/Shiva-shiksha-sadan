@@ -8,6 +8,73 @@ export default function EventGridArea() {
       <section className="it-event-area it-event-inner-style z-index-1 pt-130 pb-130">
         <div className="container">
           <div className="row gx-35">
+              <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".5s">
+              <div className="it-event-item mb-35">
+                <div className="it-event-thumb border-radius-20 mb-35 p-relative">
+                  <img className="w-100" src="assets/img/event/52.JPG" alt="" />
+                </div>
+                <div className="it-event-content">
+                  <h5 className="it-event-title mb-20">
+                    <Link className="border-line" to="#">BEYOND: The 52nd Foundation Day
+                    </Link>
+                  </h5>
+                  <div className="it-event-meta mb-25">
+
+                    <span className="" style={{ paddingLeft: "0px" }}>
+
+                      A memorable celebration marking 52 years of educational excellence, honouring our journey, achievements, and the shared vision that continues to shape our future.
+                    </span>
+                  </div>
+                  <div className="it-event-btn">
+                    <Link to="#" className="it-btn-yellow w-100">
+                      <span>
+                        <span className="text-1">View More</span>
+                        <span className="text-2">View More</span>
+                      </span>
+                      <i>
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http:#www.w3.org/2000/svg">
+                          <path d="M14.6364 8.24235C14.9879 7.89088 14.9879 7.32103 14.6364 6.96956L8.90883 1.242C8.55736 0.890524 7.98751 0.890524 7.63604 1.242C7.28457 1.59347 7.28457 2.16332 7.63604 2.51479L12.7272 7.60596L7.63604 12.6971C7.28457 13.0486 7.28457 13.6184 7.63604 13.9699C7.98751 14.3214 8.55736 14.3214 8.90883 13.9699L14.6364 8.24235ZM0 7.60596V8.50596H14V7.60596V6.70596H0V7.60596Z" fill="currentcolor" />
+                        </svg>
+                      </i>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".5s">
+              <div className="it-event-item mb-35">
+                <div className="it-event-thumb border-radius-20 mb-35 p-relative">
+                  <img className="w-100" src="assets/img/event/tedx.jpeg" alt="" />
+                </div>
+                <div className="it-event-content">
+                  <h5 className="it-event-title mb-20">
+                    <Link className="border-line" to="#">TEDx: Ideas Worth Spreading</Link>
+                  </h5>
+                  <div className="it-event-meta mb-25">
+
+                    <span style={{ paddingLeft: "0px" }}>
+
+                      An inspiring event that brings together powerful ideas, diverse perspectives, and young voices to spark curiosity, creativity, and meaningful conversations.
+                    </span>
+                  </div>
+                  <div className="it-event-btn">
+                    <Link to="#" className="it-btn-yellow w-100">
+                      <span>
+                        <span className="text-1">View More</span>
+                        <span className="text-2">View More</span>
+                      </span>
+                      <i>
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http:#www.w3.org/2000/svg">
+                          <path d="M14.6364 8.24235C14.9879 7.89088 14.9879 7.32103 14.6364 6.96956L8.90883 1.242C8.55736 0.890524 7.98751 0.890524 7.63604 1.242C7.28457 1.59347 7.28457 2.16332 7.63604 2.51479L12.7272 7.60596L7.63604 12.6971C7.28457 13.0486 7.28457 13.6184 7.63604 13.9699C7.98751 14.3214 8.55736 14.3214 8.90883 13.9699L14.6364 8.24235ZM0 7.60596V8.50596H14V7.60596V6.70596H0V7.60596Z" fill="currentcolor" />
+                        </svg>
+                      </i>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
             <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-event-item mb-35">
@@ -42,39 +109,8 @@ export default function EventGridArea() {
                 </div>
               </div>
             </div>
-            <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-event-item mb-35">
-                <div className="it-event-thumb border-radius-20 mb-35 p-relative">
-                  <img className="w-100" src="assets/img/event/tedx.jpeg" alt="" />
-                </div>
-                <div className="it-event-content">
-                  <h5 className="it-event-title mb-20">
-                    <Link className="border-line" to="#">TEDx: Ideas Worth Spreading</Link>
-                  </h5>
-                  <div className="it-event-meta mb-25">
 
-                    <span style={{ paddingLeft: "0px" }}>
-
-                      An inspiring event that brings together powerful ideas, diverse perspectives, and young voices to spark curiosity, creativity, and meaningful conversations.
-                    </span>
-                  </div>
-                  <div className="it-event-btn">
-                    <Link to="#" className="it-btn-yellow w-100">
-                      <span>
-                        <span className="text-1">View More</span>
-                        <span className="text-2">View More</span>
-                      </span>
-                      <i>
-                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http:#www.w3.org/2000/svg">
-                          <path d="M14.6364 8.24235C14.9879 7.89088 14.9879 7.32103 14.6364 6.96956L8.90883 1.242C8.55736 0.890524 7.98751 0.890524 7.63604 1.242C7.28457 1.59347 7.28457 2.16332 7.63604 2.51479L12.7272 7.60596L7.63604 12.6971C7.28457 13.0486 7.28457 13.6184 7.63604 13.9699C7.98751 14.3214 8.55736 14.3214 8.90883 13.9699L14.6364 8.24235ZM0 7.60596V8.50596H14V7.60596V6.70596H0V7.60596Z" fill="currentcolor" />
-                        </svg>
-                      </i>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
+           
             <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".5s">
               <div className="it-event-item mb-35">
@@ -176,40 +212,7 @@ export default function EventGridArea() {
                 </div>
               </div>
             </div>
-            <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
-              data-wow-delay=".5s">
-              <div className="it-event-item mb-35">
-                <div className="it-event-thumb border-radius-20 mb-35 p-relative">
-                  <img className="w-100" src="assets/img/event/52.JPG" alt="" />
-                </div>
-                <div className="it-event-content">
-                  <h5 className="it-event-title mb-20">
-                    <Link className="border-line" to="#">BEYOND: The 52nd Foundation Day
-                    </Link>
-                  </h5>
-                  <div className="it-event-meta mb-25">
-
-                    <span className="" style={{ paddingLeft: "0px" }}>
-
-                      A memorable celebration marking 52 years of educational excellence, honouring our journey, achievements, and the shared vision that continues to shape our future.
-                    </span>
-                  </div>
-                  <div className="it-event-btn">
-                    <Link to="#" className="it-btn-yellow w-100">
-                      <span>
-                        <span className="text-1">View More</span>
-                        <span className="text-2">View More</span>
-                      </span>
-                      <i>
-                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http:#www.w3.org/2000/svg">
-                          <path d="M14.6364 8.24235C14.9879 7.89088 14.9879 7.32103 14.6364 6.96956L8.90883 1.242C8.55736 0.890524 7.98751 0.890524 7.63604 1.242C7.28457 1.59347 7.28457 2.16332 7.63604 2.51479L12.7272 7.60596L7.63604 12.6971C7.28457 13.0486 7.28457 13.6184 7.63604 13.9699C7.98751 14.3214 8.55736 14.3214 8.90883 13.9699L14.6364 8.24235ZM0 7.60596V8.50596H14V7.60596V6.70596H0V7.60596Z" fill="currentcolor" />
-                        </svg>
-                      </i>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
+          
             <div className="col-xl-4 col-lg-6 col-md-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-event-item mb-35">

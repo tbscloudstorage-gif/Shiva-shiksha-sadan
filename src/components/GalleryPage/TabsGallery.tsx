@@ -160,6 +160,36 @@ const galleryImages: GalleryImage[] = [
     image: "/assets/img/gallery/wof-6.jpeg",
     category: "Wall of Fame",
   },
+  {
+    id:31,
+    image: "/assets/img/about/gallery-23.jpeg",
+    category: "Pre-primary",
+  },
+   {
+    id:32,
+    image: "/assets/img/about/gallery-24.jpeg",
+    category: "Pre-primary",
+  },
+   {
+    id:33,
+    image: "/assets/img/about/gallery-25.jpeg",
+    category: "Pre-primary",
+  },
+  {
+    id:34,
+    image: "/assets/img/about/gallery-26.jpeg",
+    category: "Pre-primary",
+  },
+   {
+    id:35,
+    image: "/assets/img/about/gallery-27.jpeg",
+    category: "Pre-primary",
+  },
+    {
+    id:36,
+    image: "/assets/img/about/gallery-28.jpeg",
+    category: "Pre-primary",
+  },
 ];
 
 export default function Gallery() {

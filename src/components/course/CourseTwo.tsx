@@ -533,6 +533,37 @@ With robotics kits, they work together to design, build and program their own mo
                       </div>
                     </div>
                   </div>
+                    <div className="col-xl-6 col-lg-6 col-md-6">
+                    <div className="it-course-item mb-35">
+                      <div className="row gx-0">
+                        <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                          <div className="it-course-thumb z-index-1 border-radius-20">
+                            <a href="#"><img className="w-100" src="assets/img/about/jolly-phonics.jpg" alt="" style={{ height: "200px" }} /></a>
+
+                          </div>
+                        </div>
+                        <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
+                          <div className="it-course-content p-relative">
+                            <div className="d-flex justify-content-between align-items-center mb-20">
+
+                            </div>
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">44 Sounds with Jolly Phonics
+
+                            </Link></h5>
+
+                            <div className="it-course-meta d-flex justify-content-between">
+
+                              <span>
+
+                      Children learn 44 sounds to read and spell with confidence.
+Songs, stories and actions help them remember each sound.
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                   {/* <div className="col-xl-6 col-lg-6 col-md-6">
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">

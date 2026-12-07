@@ -19,16 +19,18 @@ export default function FooterThree() {
                     <h4 className="it-footer-widget-title">About </h4>
                     <div className="it-footer-widget-menu">
                       <ul>
-                        <li><a href="/life-at-shiva">Life at Shiva
-</a></li>
+                      
    <li><a href="/tedx">TEDx
 
 </a></li>
-                        <li><a href="/principal-message" style={{textWrap : "nowrap"}}>Principal's Message
+                       
+                        <li><a href="/our-philosophy">Our Philosophy</a></li>
+                          <li><a href="/life-at-shiva">Life at Shiva
+</a></li>
+ <li><a href="/principal-message" style={{textWrap : "nowrap"}}>Principal's Message
 
                         </a></li>
-                        <li><a href="/our-philosophy">Our Philosophy</a></li>
-                        <li><a href="/our-faculty">Our Faculty</a></li>
+                        {/* <li><a href="/our-faculty">Our Faculty</a></li> */}
 
                     
                         <li><a href="/our-alumni">Our Alumni
@@ -52,12 +54,14 @@ export default function FooterThree() {
                       <ul>
                         <li><a href="/academics">Academics</a></li>
 
-                        <li><a href="/school-rules">School Rules</a></li>
+                        
                         {/* <li><a href="/List-of-books-stationery">List of Books & Stationery</a></li> */}
 
-                        <li><a href="/results">Results</a></li>
+                       
                           <li><a href="/pre-primary">Pre-primary
 </a></li>
+ <li><a href="/results">Results</a></li>
+ <li><a href="/school-rules">School Rules</a></li>
                             <li><a href="/guidelines-for-parents" style={{textWrap : "nowrap"}}>Guidelines For Parents
 </a></li>
                               <li><a href="/code-of-conduct">Code of Conduct
@@ -94,7 +98,8 @@ export default function FooterThree() {
                         <li><a href="/life-at-shiva#clubs">Clubs</a></li>
                         <li><a href="/life-at-shiva#sports">Sports</a></li>
                         <li><a href="/social-&-emotional-learning"  style={{textWrap : "nowrap"}}>Social & Emotional Learning</a></li>
-                                                <li><a href="/life-at-shiva#instrumental-music">Instumental Music</a></li>
+                                                <li><a href="/life-at-shiva#extracurricular-at-shiva">Extracurricular at Shiva
+</a></li>
 
 
                       </ul>
@@ -132,7 +137,7 @@ export default function FooterThree() {
                         <li><a href="/fee-structure">Fee Structure</a></li>
                         <li><a href="/faq">Faq</a></li>
                         <li><a href="/apply-now">Apply Now</a></li>
-                        <li><a href="/contact-us">Contact</a></li>
+                        <li><a href="/contact-us">Contact Us</a></li>
                         <li><a href="/careers">Careers</a></li>
                        
 

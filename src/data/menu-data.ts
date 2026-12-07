@@ -53,14 +53,16 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
+            { link: "/tedx", title: "TEDx" }, 
+                  { link: "/our-philosophy", title: "Our Philosophy" },
+
+
  { link: "/life-at-shiva", title: "Life at Shiva" },
-      { link: "/tedx", title: "TEDx" },
 
 
-    { link: "/principal-message", title: "Principal's Message" },
-      { link: "/our-philosophy", title: "Our Philosophy" },
-      { link: "/our-faculty", title: "Our Faculty" },
-       { link: "/our-alumni", title: "Our Alumni" },
+    { link: "/principal-message", title: "Principal's Message" }, 
+      // { link: "/our-faculty", title: "Our Faculty" }, 
+       { link: "/our-alumni", title: "Our Alumni" }, 
                   { link: "/train-the-trainers", title: "Train The Trainer" },
 
       
@@ -126,17 +128,19 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
-           { link: "/academics", title: "Academics" },
- { link: "/school-rules", title: "School Rules" },
-  { link: "/results", title: "Results" },
-   { link: "/pre-primary", title: "Pre-primary" },
+           { link: "/academics", title: "Academics" }, 
+           { link: "/pre-primary", title: "Pre-primary" }, 
+  { link: "/results", title: "Results" }, 
+   { link: "/school-rules", title: "School Rules" }, 
+
+   
       
     
       // { link: "/our-alumni", title: "Our Alumni" },
         
       { link: "/guidelines-for-parents", title: " Guidelines For Parents" },
        { link: "/code-of-conduct", title: " Code of Conduct" },
-        { link: "/undertaking", title: " Undertaking" },
+        { link: "/undertaking", title: " Undertaking" }, 
             // { link: "/train-the-trainers", title: "Train The Trainer" },
           
 
@@ -200,7 +204,7 @@ const menu_data: DataType[] = [
        { title: "Clubs", link: "/life-at-shiva#clubs" },
   { title: "Sports", link: "/life-at-shiva#sports" },
       { link: "/social-&-emotional-learning", title: "Social & Emotional Learning" },
-  { title: "Instumental Music", link: "/life-at-shiva#instrumental-music" },
+  { title: "Extracurricular at Shiva", link: "/life-at-shiva#extracurricular-at-shiva" },
     ],
     // mega_menu: false,
     // mega_menus: [
