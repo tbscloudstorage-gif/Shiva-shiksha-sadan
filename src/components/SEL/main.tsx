@@ -64,7 +64,7 @@ const communityActivities = [
   {
     title: "Bhagwat",
     category: "Learning Through Wisdom",
-    image: "/assets/img/about/kalash.JPG",
+    image: "/assets/img/about/bagwat-image.jpeg",
     description:
       "Bhagwat sessions introduce students to timeless teachings and stories that encourage kindness, good conduct, compassion and thoughtful decision-making.",
     className: "bhagwat-card",
@@ -112,7 +112,7 @@ const culturalHighlights = [
   className: "kalash-highlight",
 },
 {
-  title: "Jain Mandir",
+  title: "Panchkalyanak",
   subtitle: "A Celebration of Peace & Spiritual Values",
   image: "/assets/img/about/jain-mandir.jpg",
   description:

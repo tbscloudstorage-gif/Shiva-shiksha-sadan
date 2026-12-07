@@ -13463,7 +13463,7 @@ font-size: 15px;
   text-align: end;
   position: absolute;
   right: 9.5%;
-  top: 18%;
+  top: 9.3%;
 }
 @media only screen and (min-width: 1600px) and (max-width: 1800px) {
   .it-hero-3-thumb-box.style-2 {
@@ -13478,7 +13478,7 @@ font-size: 15px;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
   .it-hero-3-thumb-box.style-2 {
-    right: 0;
+    right: -69px;
     transform: scale(0.7);
   }
 }

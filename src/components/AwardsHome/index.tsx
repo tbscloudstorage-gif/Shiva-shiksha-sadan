@@ -13,19 +13,19 @@ const awards = [
   },
   {
     image: "/assets/img/about/2.1.png",
-    title: "Best School in Haryana ",
+    title: "Shiva Shiksha Sadan, Sonipat, was ranked No. 1 in Holistic Education at the 2023 Education Excellence Summit in Rohtak, in the presence of Haryana Education Minister Shri Kanwar Pal Gujjar and former Haryana minister Shri Manish Grover.",
   },
   {
     image: "/assets/img/about/3.1.png",
-    title: "Best School Award 2024 By Education Today",
+    title: "Shiva Shiksha Sadan received the Best School Award 2024 from EducationToday magazine.",
   },
   {
     image: "/assets/img/about/4.1.png",
-    title: "School Excellence Award By Dainik Bhaskar Group",
+    title: "Shiva Shiksha Sadan received the School Excellence Award 2024 at a ceremony hosted by the Dainik Bhaskar Group.",
   },
   {
     image: "/assets/img/about/5.1.png",
-    title: "AAAA ranking in Foundational Years Pedagogical Practices",
+    title: "Shiva Shiksha Sadan’s Pre-Primary Happiness Curriculum earned an AAAA rating in the Best Practices for Foundational Years 2023 category.",
   },
   
 ];
