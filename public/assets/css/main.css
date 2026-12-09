@@ -262,6 +262,10 @@ body {
     .it-header-right-action {
         gap: 10px;
     }
+    .principal-message{
+      height:562px;
+
+    }
     .it-about-list-box {
       margin-bottom: 27px;
     }
@@ -274,6 +278,10 @@ body {
 
     .it-header-right-action {
         gap: 8px;
+    }
+       .principal-message{
+      height:562px;
+
     }
 }
 

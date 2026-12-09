@@ -28,12 +28,12 @@ export default function AboutEight() {
               <div className="it-about-left z-index-1">
                 <div className="row gx-0">
 
-                  <div className="col-lg-6 col-md-6">
+                  <div className="col-lg-12 col-md-6 principal-message" >
                     <div className="it-about-thumb style-1 z-index-1">
                       <img
                         src="assets/img/about/principal.png"
                         alt="Shiva Shiksha Sadan"
-                      />
+                      style={{height:"664px"}} />
                     </div>
 
                     <div className="it-about-experience-box mb-20 d-inline-flex align-items-center text-white">
@@ -45,14 +45,7 @@ export default function AboutEight() {
                     </div>
                   </div>
 
-                  <div className="col-lg-6 col-md-6">
-                    <div className="it-about-thumb style-2 z-index-1">
-                      <img
-                        src="assets/img/about/principalss.png"
-                        alt="Principal of Shiva Shiksha Sadan"
-                      />
-                    </div>
-                  </div>
+                
 
                 </div>
               </div>
@@ -67,20 +60,18 @@ export default function AboutEight() {
               <div className="it-about-right">
 
                 <div className="it-about-section-title-box mb-25">
-                  <span className="it-section-subtitle">
-                    Principal's Message
-                  </span>
+               
 
                   <h4 className="it-section-title">
-                    A Message from Our <br />
+                    A Message from the <br />
                     <span className="z-index-1">
-                      Principal
+                      Principal's Desk
                     </span>
                   </h4>
                 </div>
 
                 <div className="it-about-text">
-
+ <p style={{fontStyle:"italic"}}><strong >“Happy minds learn better, confident minds achieve more, and balanced minds succeed in life.”</strong></p>
                   <p className="mb-25">
                   
                     I believe that education is the foundation for
@@ -111,11 +102,17 @@ export default function AboutEight() {
                     is to ensure that every student grows into
                     a capable, confident, and compassionate
                     individual, ready to make a meaningful
-                    contribution to society. <br/>
+                    contribution to society.
+                    <br/> <br/>
+                     <p style={{fontStyle:"italic"}}><strong > At Shiva Shiksha Sadan, we believe in nurturing happy learners through the Happiness Curriculum and confident achievers through our Competitive Curriculum. Our aim is to create a balance between happiness, healthy competition and excellence, preparing every child to succeed in life</strong></p>
+
+                    <br/>
+                    <strong>Blessings!</strong> <br/>
                      <strong >
                       Ms.Veenu Sharma 
                     </strong>
                   </p>
+
                    
 
                 </div>

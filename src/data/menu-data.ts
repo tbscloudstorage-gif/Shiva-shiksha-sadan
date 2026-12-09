@@ -130,7 +130,7 @@ const menu_data: DataType[] = [
 
   {
     id: 2,
-    title: "Happy Minds",
+    title: "Happiness Curriculum",
     link: "#",
     has_dropdown: true,
     sub_menus: [
