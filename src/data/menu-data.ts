@@ -215,7 +215,7 @@ const menu_data: DataType[] = [
   
   {
     id: 4,
-    title: "Excellence",
+    title: "Competitive Curriculum",
     link: "",
     has_dropdown: true,
     sub_menus: [

@@ -11,7 +11,6 @@ import CountDownOne from "@/components/countdown/CountDownOne";
 // import TeamOne from "@/components/team/TeamOne";
 // import TestimonialOne from "@/components/testimonial/TestimonialOne";
 import HeaderOne from "@/layouts/headers/HeaderOne";
-import TestimonialThree from "@/components/testimonial/TestimonialThree";
 import FooterThree from "@/layouts/footers/FooterThree";
 
 
