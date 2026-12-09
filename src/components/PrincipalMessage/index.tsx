@@ -112,7 +112,7 @@ export default function AboutEight() {
                       Ms.Veenu Sharma 
                     </strong>
                   </p>
-
+                  <img src="assets/img/about/sign.png"  style={{height:"55px"}}/>
                    
 
                 </div>

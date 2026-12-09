@@ -52,10 +52,11 @@ export default function ourmotto() {
               data-wow-delay=".7s"
             >
               <div className="it-about-right">
+                  <span className="it-section-subtitle yellow-style">Misison & Vision</span>
 
                 <div className="it-about-section-title-box mb-25">
                
-<h4>Shiva Shiksha Sadan’s Mission Endeavours to:</h4>
+<h4>Mission</h4>
                 </div>
 
                <ul>

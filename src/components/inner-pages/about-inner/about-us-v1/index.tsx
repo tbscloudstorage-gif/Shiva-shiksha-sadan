@@ -26,7 +26,7 @@ export default function Aboutusv1() {
         <AboutOne />
         <CountDownOne />
         <ChooseFive style_2={true} />
-        <TestimonialThree  />
+        {/* <TestimonialThree  /> */}
         {/* <BrandOne style_2={true} /> */}
         {/* <TeamOne style_2={true}/> */}
         {/* <CtaFive /> */}
