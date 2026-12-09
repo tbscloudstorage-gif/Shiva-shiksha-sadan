@@ -29,41 +29,41 @@ export default function HeaderOne() {
                     }}
                   >
                     {/* Phone Number */}
-               
+
 
                     {/* Email */}
                     <li>
                       <div className="it-header-top-contact d-flex align-items-center">
                         <span>
                           <svg
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  xmlns="http://www.w3.org/2000/svg"
->
-  <path
-    d="M20 10C20 16 12 22 12 22S4 16 4 10C4 5.58172 7.58172 2 12 2C16.4183 2 20 5.58172 20 10Z"
-    stroke="#d41a2e"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-  />
-  <circle
-    cx="12"
-    cy="10"
-    r="3"
-    stroke="#d41a2e"
-    strokeWidth="2"
-  />
-</svg>
+                            width="18"
+                            height="18"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M20 10C20 16 12 22 12 22S4 16 4 10C4 5.58172 7.58172 2 12 2C16.4183 2 20 5.58172 20 10Z"
+                              stroke="#d41a2e"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                            <circle
+                              cx="12"
+                              cy="10"
+                              r="3"
+                              stroke="#d41a2e"
+                              strokeWidth="2"
+                            />
+                          </svg>
                         </span>
 
                         <a
                           className="border-line"
-                      href="https://www.google.com/maps/dir/?api=1&destination=28.9909189%2C77.0131892&waypoints=Shiva%20Shiksha%20Sadan%20Vali%20Gali%2C%20Vijay%20Nagar%2C%20Sonipat%2C%20Haryana&travelmode=driving"
+                          href="https://www.google.com/maps/dir/?api=1&destination=28.9909189%2C77.0131892&waypoints=Shiva%20Shiksha%20Sadan%20Vali%20Gali%2C%20Vijay%20Nagar%2C%20Sonipat%2C%20Haryana&travelmode=driving"
                         >
-                         Get Directions 
+                          Get Directions
                         </a>
                       </div>
                     </li>
@@ -78,15 +78,14 @@ export default function HeaderOne() {
         {/* Main Header */}
         <div
           id="header-sticky"
-          className={`it-header-area it-header-ptb p-relative ${
-            sticky ? "header-sticky" : ""
-          }`}
+          className={`it-header-area it-header-ptb p-relative ${sticky ? "header-sticky" : ""
+            }`}
         >
           <div className="container-fluid">
             <div className="row align-items-center">
 
               {/* Logo */}
-              <div className="col-xxl-3 col-xl-3 col-lg-4 col-md-5 col-6">
+              <div className="col-xxl-2 col-xl-2 col-lg-4 col-md-5 col-6">
                 <div className="it-header-logo">
                   <Link to="/">
                     <img
@@ -98,7 +97,7 @@ export default function HeaderOne() {
               </div>
 
               {/* Desktop Navigation */}
-              <div className="col-xxl-5 col-xl-6 d-none d-xl-block">
+              <div className="col-xxl-7 col-xl-8 d-none d-xl-block">
                 <div className="it-header-menu it-header-dropdown">
                   <nav className="it-menu-content">
                     <Navmenu />
@@ -107,7 +106,7 @@ export default function HeaderOne() {
               </div>
 
               {/* Right Actions */}
-              <div className="col-xxl-4 col-xl-3 col-lg-8 col-md-7 col-6 d-flex justify-content-end">
+              <div className="col-xxl-3 col-xl-2 col-lg-8 col-md-7 col-6 d-flex justify-content-end">
                 <div className="it-header-right-action d-flex justify-content-end align-items-center">
 
                   {/* Connect With Us Button */}
@@ -120,7 +119,7 @@ export default function HeaderOne() {
                         Contact Us
                       </span>
                       <span className="text-2 text-white">
-                       Contact Us
+                        Contact Us
                       </span>
                     </span>
 
