@@ -79,6 +79,7 @@ import CoursesDetailsv3 from "@/components/inner-pages/courses/courses-details-v
 import CoursesDetailsv4 from "@/components/inner-pages/courses/courses-details-v4";
 import Missionss from "@/components/Missions/index"
 // import Vision from "@/components/Vision/index"
+import HappinessCurriculum from "@/components/HappinessCurriculum/index"
 import GalleryPage from "@/components/GalleryPage/index.tsx";
 import FeeStructure from "@/components/FeeStructure/index.tsx";
 import OurFaculty from "@/components/OurFaculty/index.tsx";
@@ -136,6 +137,7 @@ function RootLayout() {
 const routes = [
   { path: "/", element: <University /> },
   { path: "/results", element: <Results /> },
+  { path: "/happiness-curriculum", element: <HappinessCurriculum /> },
 
   { path: "/online-courses", element: <OnlineCourses /> },
   { path: "/education", element: <GeneralEducation /> },

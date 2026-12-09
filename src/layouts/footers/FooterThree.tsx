@@ -51,7 +51,7 @@ const footerColumns: FooterGroup[][] = [
   ],
   [
     {
-      title: "Wellbeing",
+      title: "Happiness Curriculum",
       items: [
         ["Overview", "/"],
         ["Reduced Cognitive Load"],
