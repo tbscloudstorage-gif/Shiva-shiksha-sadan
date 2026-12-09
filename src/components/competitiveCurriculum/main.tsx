@@ -11,92 +11,125 @@ export default function Main() {
                     </div>
                     <h2 className="text-center">Preparing Minds, Empowering Future Leaders
                     </h2>
-                    <p>Preparing Minds, Empowering Future Leaders
+                    <p>
 
-                        “Education must not merely prepare children for the future; it must empower them to shape it.”
+                       <strong>“Education must not merely prepare children for the future; it must empower them to shape it.” </strong><br/>
 
                         At Shiva Shiksha Sadan, our vision of nurturing global leaders rests on an educational philosophy that seamlessly blends academic rigour, technological prowess, human values and holistic development.
+</p>
+<br/><br/>
+         
+    <section className="sss-pillars" aria-labelledby="sss-pillars-intro">
+      <div className="sss-pillars__inner">
+        <div className="sss-pillars__intro">
+          <h2 className="text-center"> Rigour, technology and values, together.
+                    </h2>
+          
+          <p className="" style={{fontSize:"16px"}}>
+            We nurture global leaders through strong academics, future-ready
+            skills, sound values and care for every child.
+          </p>
+        </div>
 
-                        Our academic framework draws strength from <strong>result-oriented resources such as R.D. Sharma for Mathematics</strong>, sharpening analytical thinking, reasoning, problem-solving and application, while <strong>Lakhmir Singh for Science</strong> strengthens conceptual understanding. English pedagogy, enriched through plays, effectively nurtures the four LSRW skills.<br /> <br />
+        <ul className="sss-pillars__tags" aria-label="Programme highlights">
+          <li>R.D. Sharma · Lakhmir Singh</li>
+          <li>Robotics Kits from Denmark</li>
+          <li>Computational Thinking</li>
+          <li>Ideation, Discovery, Design, Development & Innovation</li>
+          <li>AI · Music · Painting</li>
+          <li>Board Exam Revision</li>
+          <li>Support Beyond Class XII</li>
+        </ul>
 
-                        Computational Thinking empowers learners to interpret data, recognise patterns and reason logically across disciplines. Our conviction is simple: <strong>Before robots overpower the human brain, let us prepare humans to overpower robots!</strong> Advanced Robotics, with specialised kits procured from Denmark, gives wings to technological imagination.
+        <h2 className="sss-pillars__heading">Six pillars</h2>
 
-                        Well-equipped Science laboratories, hands-on experiments and fully furnished Kaushal Bodh and Kaushal Vikas facilities make experiential learning meaningful. Ethics and discipline are ingrained in everyday conduct, from orderly campus movement to respectful interactions. Mental health and well-being remain integral to our approach.
+        <div className="sss-pillars__grid">
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Academic Excellence</h3>
+            <ul>
+              <li>R.D. Sharma: reasoning, problem-solving, application</li>
+              <li>Lakhmir Singh: conceptual clarity</li>
+              <li>English through plays: LSRW skills</li>
+            </ul>
+          </article>
 
-                        Spiritual grounding finds expression through the school temple, Shloka Gayan before festivals and the tradition of touching teachers' feet. Skill education encompassing AI, music and painting reflects our liberal, multidisciplinary outlook.
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Future-Ready Skills</h3>
+            <ul>
+              <li>Computational thinking: data, patterns, logic</li>
+              <li>Robotics with kits from Denmark</li>
+              <li>AI, music and painting</li>
+            </ul>
+          </article>
 
-                        Meticulously planned, rigorous revision programmes for Classes X and XII, continuous assessment and prompt identification of learning gaps ensure personalised academic support.<br /> <br />
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Experiential Learning</h3>
+            <ul>
+              <li>Science labs and hands-on experiments</li>
+              <li>Kaushal Bodh and Kaushal Vikas facilities</li>
+            </ul>
+          </article>
 
-                        At the heart of this ecosystem lies an enduring teacher–child bond. <strong>We do not nurture someone else's child; we embrace every learner as our own.</strong> Our hand-holding extends beyond Class XII, supporting higher education and future aspirations.
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Values &amp; Well-being</h3>
+            <ul>
+              <li>Ethics and discipline in daily conduct</li>
+              <li>Focus on mental health</li>
+              <li>Multidisciplinary outlook</li>
+            </ul>
+          </article>
 
-                        <br /><strong>Once a Shivian, Always a Shivian!</strong></p>
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Spiritual Grounding</h3>
+            <ul>
+              <li>The school temple</li>
+              <li>Shloka Gayan before festivals</li>
+              <li>The tradition of touching teachers’ feet</li>
+            </ul>
+          </article>
+
+          <article className="sss-pillars__card">
+            <h3 className="mb-3">Personalised Support</h3>
+            <ul>
+              <li>Rigorous revision for Classes X and XII</li>
+              <li>Continuous assessment</li>
+              <li>Early detection of learning gaps</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  
 
 
                 </div>
             </section>
 {/* <!-- funfact-area-start --> */}
-      <section className="it-funfact-area theme-bg z-index-1">
-        <div className="container">
-          <div className="row">
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6">
-              <div className="it-funfact-item style-1 d-flex align-items-center">
-                <div className="it-funfact-icon">
-                  <span>
-                  <img src="/assets/img/about/social-sciences-icon.png" />
-                  </span>
-                </div>
-                <div className="it-funfact-content">
-                  <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="1090">
-                  </i></h6>
-                  <span>Social Sciences </span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6">
-              <div className="it-funfact-item style-2 d-flex align-items-center">
-                <div className="it-funfact-icon">
-                  <span>
-                   <img src="/assets/img/about/sciences-icon.png" />
-                  </span>
-                </div>
-                <div className="it-funfact-content">
-                  <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="120">
-                  </i></h6>
-                  <span>Sciences</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6">
-              <div className="it-funfact-item style-3 d-flex align-items-center">
-                <div className="it-funfact-icon">
-                  <span>
-                  <img src="/assets/img/about/mathematics-icon.png" />
-                  </span>
-                </div>
-                <div className="it-funfact-content">
-                  <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="120">
-                  </i></h6>
-                  <span>Mathematics</span>
-                </div>
-              </div>
-            </div>
-            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6">
-              <div className="it-funfact-item style-4 d-flex align-items-center">
-                <div className="it-funfact-icon">
-                  <span>
-                  <img src="/assets/img/about/information-technology-icon.png" />
-                  </span>
-                </div>
-                <div className="it-funfact-content">
-                  <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="6000">
-                  </i></h6>
-                  <span>Information <br/> Technology</span>
-                </div>
-              </div>
-            </div>
-          </div>
+
+
+    <section className="sss-bond" aria-labelledby="sss-bond-heading">
+      <div className="sss-bond__inner">
+        <div className="sss-bond__copy">
+          <p className="sss-bond__label">A Bond for Life</p>
+
+          <h2 id="sss-bond-heading">
+            We do not nurture someone else's child; we embrace every learner as
+            our own.
+          </h2>
+
+          <p className="sss-bond__description">
+            Our guidance continues beyond Class XII.
+          </p>
         </div>
-      </section>
+
+        <p className="sss-bond__quote">
+          Once a Shivian,
+          <br />
+          Always a Shivian!
+        </p>
+      </div>
+    </section>
+ 
       {/* <!-- funfact-area-end --> */}
             {/* Text left, image right on tablet and desktop */}
             <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50" id="Mathematics with RD Sharma
