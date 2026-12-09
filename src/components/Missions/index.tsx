@@ -11,7 +11,7 @@ export default function ourmotto() {
       <Breadcrumb
         title="Mission & Vision"
         subtitle="Mission & Vision"
-        breadcrumb_img="/assets/img/about/motto.png"
+        breadcrumb_img="/assets/img/about/mission-brd.png"
       />
 
       {/* About Area Start */}

@@ -78,7 +78,7 @@ import CoursesDetailsv2 from "@/components/inner-pages/courses/courses-details-v
 import CoursesDetailsv3 from "@/components/inner-pages/courses/courses-details-v3";
 import CoursesDetailsv4 from "@/components/inner-pages/courses/courses-details-v4";
 import Missionss from "@/components/Missions/index"
-import Vision from "@/components/Vision/index"
+// import Vision from "@/components/Vision/index"
 import GalleryPage from "@/components/GalleryPage/index.tsx";
 import FeeStructure from "@/components/FeeStructure/index.tsx";
 import OurFaculty from "@/components/OurFaculty/index.tsx";

@@ -48,7 +48,7 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
-          { link: "/principal-message", title: "Overview" }, 
+          { link: "/about-school", title: "Overview" }, 
     { link: "/our-motto", title: "Motto" }, 
     { link: "/mission-&-vision", title: "Mission" }, 
         { link: "/mission-&-vision", title: "Vision" }, 
