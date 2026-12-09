@@ -1,5 +1,5 @@
 // import FooterFour from "@/layouts/footers/FooterFour";
-import HeaderThree from "@/layouts/headers/HeaderThree";
+// import HeaderThree from "@/layouts/headers/HeaderThree";
 import Wrapper from "@/layouts/Wrapper";
 import AboutFour from "@/components/about/AboutFour";
 import ActivitiesFour from "@/components/activities/ActivitiesFour";
