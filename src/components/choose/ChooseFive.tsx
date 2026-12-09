@@ -122,7 +122,7 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
               {/* About Area Start */}
       <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-10 pb-10" style={{background:"transparent"}}>
         <div className="container">
-          <div className="row align-items-center">
+          <div className="row align-items-center pt-80">
 
             {/* Left Image Section */}
             <div
@@ -190,7 +190,7 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
       </section>
       {/* About Area End */}
               {/* About Area Start */}
-      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-30 pb-10" style={{background:"transparent"}}>
+      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-50" style={{background:"transparent"}}>
         <div className="container">
           <div className="row align-items-center">
 
@@ -227,7 +227,6 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
               data-wow-delay=".7s"
             >
               <div className="it-about-right">
-                  <span className="it-section-subtitle yellow-style">Misison & Vision</span>
 
                 <div className="it-about-section-title-box mb-25">
                
@@ -255,9 +254,9 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
       {/* About Area End */}
       
       {/* About Area Start */}
-      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-30 pb-60" style={{background:"transparent"}}>
+      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-80 pb-60" style={{background:"transparent"}}>
         <div className="container">
-          <div className="row align-items-center">
+          <div className="row align-items-start">
 
             {/* Left Image Section */}
             <div
@@ -343,11 +342,12 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
 
                     <br/>
                     <strong>Blessings!</strong> <br/>
+                                      <img src="assets/img/about/sign.png"  style={{height:"55px"}}/> <br/>
+
                      <strong >
                       Ms.Veenu Sharma 
                     </strong>
                   </p>
-                  <img src="assets/img/about/sign.png"  style={{height:"55px"}}/>
                    
 
                 </div>

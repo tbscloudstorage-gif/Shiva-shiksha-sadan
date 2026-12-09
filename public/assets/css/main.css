@@ -274,7 +274,9 @@ body {
 
 /* Small mobile */
 @media (max-width: 575px) {
-    
+    #overviewcompetitiveurriculum{
+      flex-direction: column-reverse;
+    }
 
     .it-header-right-action {
         gap: 8px;

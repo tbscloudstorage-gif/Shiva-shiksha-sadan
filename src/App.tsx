@@ -5,7 +5,7 @@ import {
   RouterProvider,
   useLocation,
 } from "react-router-dom";
-
+import CompetitiveCurriculum from "./components/competitiveCurriculum/index"
 import GeneralEducation from "@/components/homes/general-education";
 import OnlineCourses from "@/components/homes/online-courses";
 import University from "@/components/homes/university";
@@ -138,6 +138,7 @@ const routes = [
   { path: "/", element: <University /> },
   { path: "/results", element: <Results /> },
   { path: "/happiness-curriculum", element: <HappinessCurriculum /> },
+  { path: "/competitive-curriculum", element: <CompetitiveCurriculum /> },
 
   { path: "/online-courses", element: <OnlineCourses /> },
   { path: "/education", element: <GeneralEducation /> },
