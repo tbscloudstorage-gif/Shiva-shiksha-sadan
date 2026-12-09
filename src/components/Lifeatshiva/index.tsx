@@ -4,7 +4,8 @@ import FooterThree from "@/layouts/footers/FooterThree";
 import HeaderOne from "@/layouts/headers/HeaderOne";
 import Main from "@/components/Lifeatshiva/main"
 import Breadcrumb from "../breadcrumb/Breadcrumb";
-export default function index() {
+export default function index() { 
+
   return (
     <div>
         <HeaderOne/>            
@@ -13,6 +14,7 @@ export default function index() {
        <Main/>
         <FooterThree/>
         {/* gg */}
+        {/* kkk */}
     </div>
   )
 }
