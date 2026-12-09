@@ -314,7 +314,7 @@ const menu_data: DataType[] = [
     sub_menus: [
           { link: "/tedx", title: "TEDx" }, 
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/", title: "Infrastructure" },
+      //  { link: "/", title: "Infrastructure" },
       { link: "/results", title: " CBSE Results" },
       { link: "/", title: " Competitive Exam Results" },
       // { link: "/transport-facility", title: "Transport Facility" },
@@ -322,7 +322,7 @@ const menu_data: DataType[] = [
       { link: "/", title: " Inter-School Competitions" },
         { link: "/celebrations", title: "Celebrations" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/our-faculty", title: "  Faculty" },
+      //  { link: "/our-faculty", title: "  Faculty" },
       { link: "/our-alumni", title: " Alumni" },
       { link: "/e-shivanjali", title: "  E-Shivanjali" },
       // { link: "/transport-facility", title: "Transport Facility" },
@@ -343,6 +343,8 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
+            { link: "/why-choose-us", title: "Why Choose Us" },
+
       { link: "/fee-structure", title: "Fee Structure" },
       // { link: "/transport-facility", title: "Transport Facility" },
        { link: "/apply-now", title: "Apply Now" },
@@ -356,6 +358,8 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
+            { link: "/contact-us", title: "Contact Us" },
+
       { link: "/careers", title: "Career" },
       // { link: "/transport-facility", title: "Transport Facility" },
        { link: "/", title: "Campus Tour Request" },

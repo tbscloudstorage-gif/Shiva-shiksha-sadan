@@ -10,12 +10,13 @@ export default function ContactArea() {
           <div className="row">
             <div className="col-lg-6 order-1 order-lg-0">
               <div className="it-contact-3-left mt-10">
-                <h5 className="it-details-title">Connect With Shiva Shiksha Sadan <br /> Today</h5>
-                <p className="mb-20">Have questions about admissions, academics, activities, or school life? Our team at Shiva Shiksha Sadan is here to assist you and help you take the next step toward your child’s bright future.
+                <h5 className="it-details-title">Connect With Shiva Shiksha Sadan </h5>
+                <p className="mb-20">We would love to hear from you! For admissions, early years programs, or faculty & other work opportunities, reach out to us.
+
 </p>
 <p className="mb-20  " style={{fontSize:"18px" , fontWeight
   :"700"
- }}>  Helpline Number for Pre-primary: <br/>
+ }}>  Helpline Number for Pre-primary Only:
 
  <a href="tel:+919253590701"  style={{fontSize:"18px" , fontWeight
   :"700"}}> +91 9253590701</a></p>
@@ -46,7 +47,7 @@ India
                       </span>
                       <a href="tel:0130-2242451
 ">
-0130-2242451 / 2253385
+0130-2242451 /0130-2253385
                       </a>
                     </li>
                     <li>

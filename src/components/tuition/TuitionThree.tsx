@@ -42,14 +42,14 @@ export default function TuitionThree() {
                 {/* <h5 className="it-tuition-title-sm">Middle & Secondary School
 </h5> */}
                 <div className="it-tuition-list-box mb-35">
-                  <span>Classes IV–VIII</span>
+                  <span>PP1</span>
                   <ul>
                     <li>
                       <span>
                         <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                           <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
                         </svg>
-Monthly Composite Fee: ₹4,400</span>
+Monthly Composite Fee: ₹4,900</span>
                     </li>
                     <li>
                       <span>
@@ -63,7 +63,7 @@ Monthly Composite Fee: ₹4,400</span>
                         <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                           <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
                         </svg>
-                        One Time Registration Fee: ₹10000                      </span>
+                        One Time Registration Fee: ₹10,000                      </span>
                     </li>
                       <li>
                       <span>
@@ -72,43 +72,15 @@ Monthly Composite Fee: ₹4,400</span>
                         </svg>
                        Application Fee: ₹1,500                    </span>
                     </li>
-                    <span>Grand Total: ₹30,900</span>
+                    <span>Grand Total: ₹31,400</span>
                   </ul>
+                  <div className=" mb-5 pt-6 " style={{border: "1px solid white",  padding:"12px" , marginTop:"40px", borderRadius:"12px"}}>
+                    <p className="text-white " style={{fontWeight:"600"}}>PP1 Admission Helpline Number:</p>
+                 <p className="text-white" style={{fontWeight:"600"}}>+91-9253590701</p>
+                  </div>
+                 
                 </div>
-                <div className="it-tuition-list-box">
-                  <span>Secondary Classes (IX–X)</span>
-                 <ul>
-                    <li>
-                      <span>
-                        <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
-                        </svg>
-Monthly Composite Fee : ₹4,700</span>
-                    </li>
-                    <li>
-                      <span>
-                        <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
-                        </svg>
-                        New Admission Fee: ₹15,000                      </span>
-                    </li>
-                      <li>
-                      <span>
-                        <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
-                        </svg>
-                        One Time Registration Fee: ₹10,000                      </span>
-                    </li>
-                      <li>
-                      <span>
-                        <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path fillRule="evenodd" clipRule="evenodd" d="M5.71195 16.5762C5.58634 16.5762 5.48163 16.4905 5.43976 16.3834C5.41885 16.3406 3.618 11.5862 0.833023 9.7873C0.288584 9.44465 -0.130124 9.08056 0.0373593 8.26673C0.204843 7.47435 0.728376 7.02461 1.67062 6.81044C3.34575 6.44635 5.14655 9.10194 5.81666 10.1942C8.16184 6.70341 12.8523 1.22086 19.6786 0.578388C20.0079 0.538906 20.1297 1.03815 19.8252 1.17804C19.7205 1.22086 9.96258 5.78255 6.00505 16.4049C5.94227 16.5119 5.83756 16.5762 5.71195 16.5762Z" fill="currentcolor" />
-                        </svg>
-                        Application Fee: ₹1,500                      </span>
-                    </li>
-                    <span>Grand Total : ₹31,200</span>
-                  </ul>
-                </div>
+                
               </div>
             </div>
             <div className="col-xl-4 col-lg-6 col-md-6 mb-50 wow itfadeRight" data-wow-duration=".9s"
@@ -116,7 +88,7 @@ Monthly Composite Fee : ₹4,700</span>
               <div className="it-tuition-item">
                 {/* <h5 className="it-tuition-title-sm">Senior Secondary Programmes</h5> */}
                 <div className="it-tuition-list-box mb-35">
-                  <span>Classes XI–XII (Commerce)</span>
+                  <span>Classes XI (Commerce)</span>
                   <ul>
                     <li>
                       <span>
@@ -150,7 +122,7 @@ Monthly Composite Fee : ₹6,000                 </span>
                   </ul>
                 </div>
                 <div className="it-tuition-list-box">
-                  <span>Classes XI–XII (Science)</span>
+                  <span>Classes XI (Science)</span>
                   <ul>
                     <li>
                       <span>

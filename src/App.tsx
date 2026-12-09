@@ -182,7 +182,7 @@ const routes = [
   { path: "/celebrations", element: <EventGrid /> },
   { path: "/event-list", element: <EventList /> },
   { path: "/event-details", element: <EventDetails /> },
-  { path: "/pre-primary", element: <Kindergarten /> },
+  { path: "/why-choose-us", element: <Kindergarten /> },
   { path: "/school-council", element: <StudentCouncil /> },
   { path: "/academic-calendar", element: <AcademicCalender /> },
   { path: "/List-of-books-stationery", element: <BooksStationery /> },

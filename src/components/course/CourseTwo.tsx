@@ -67,7 +67,7 @@ export default function CourseTwo() {
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -76,7 +76,7 @@ export default function CourseTwo() {
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="" to="/">From Hands-on Learning to Mathematical Thinking
+                            <h5 className="it-course-title mb-20"><Link className="" to="/happiness-curriculum">From Hands-on Learning to Mathematical Thinking
 </Link></h5>
                             <div className="it-course-rating mb-10">
 
@@ -129,7 +129,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/course/2-2.png" alt="" /></a>
+                            <a href="/competitive-curriculum"><img className="w-100" src="assets/img/course/2-2.png" alt="" /></a>
 
                           </div>
                         </div>
@@ -138,7 +138,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Mathematics with R.D. Sharma
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/competitive-curriculum">Mathematics with R.D. Sharma
 
 
                             </Link></h5>
@@ -158,7 +158,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }}/></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }}/></a>
 
                           </div>
                         </div>
@@ -167,7 +167,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Little Hands, Meaningful Discoveries
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">Little Hands, Meaningful Discoveries
 </Link></h5>
                             <div className="it-course-rating mb-10">
 
@@ -225,7 +225,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/course/2-3.png" alt="" /></a>
+                            <a href="/competitive-curriculum"><img className="w-100" src="assets/img/course/2-3.png" alt="" /></a>
 
                           </div>
                         </div>
@@ -235,7 +235,7 @@ With robotics kits, they work together to design, build and program their own mo
 
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Science with Lakhmir Singh</Link></h5>
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/competitive-curriculum">Science with Lakhmir Singh</Link></h5>
                             <div className="it-course-rating mb-10">
 
                             </div>
@@ -256,7 +256,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/about/english-club.png" alt="" /></a>
+                            <a href="/competitive-curriculum"><img className="w-100" src="assets/img/about/english-club.png" alt="" /></a>
 
                           </div>
                         </div>
@@ -266,7 +266,7 @@ With robotics kits, they work together to design, build and program their own mo
 
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Building Confidence Through English Theatre</Link></h5>
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/competitive-curriculum">Building Confidence Through English Theatre</Link></h5>
                             <div className="it-course-rating mb-10">
 
                             </div>
@@ -288,7 +288,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/about/it-lab.JPG" alt="" /></a>
+                            <a href="/competitive-curriculum"><img className="w-100" src="assets/img/about/it-lab.JPG" alt="" /></a>
 
                           </div>
                         </div>
@@ -298,7 +298,7 @@ With robotics kits, they work together to design, build and program their own mo
 
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">IT Labs & Robotics <br/>Kits</Link></h5>
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/competitive-curriculum">IT Labs & Robotics <br/>Kits</Link></h5>
                             <div className="it-course-rating mb-10">
 
                             </div>
@@ -325,7 +325,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -334,7 +334,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">From Hands-on Learning to Mathematical Thinking
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">From Hands-on Learning to Mathematical Thinking
                             </Link></h5>
 
                             <div className="it-course-meta d-flex justify-content-between">
@@ -415,7 +415,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-4.jpeg" alt=""  style={{ height: "200px" }}/></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-4.jpeg" alt=""  style={{ height: "200px" }}/></a>
 
                           </div>
                         </div>
@@ -424,7 +424,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Growing Through Movement and Play
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">Growing Through Movement and Play
                             </Link></h5>
 
                             <div className="it-course-meta d-flex justify-content-between">
@@ -445,7 +445,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-5.jpeg" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-5.jpeg" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -454,7 +454,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">When Stories Find Their Voice
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">When Stories Find Their Voice
 
                             </Link></h5>
 
@@ -475,7 +475,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/about/interactive-class.JPG" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/about/interactive-class.JPG" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -484,7 +484,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">English Beyond the Classroom
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">English Beyond the Classroom
 
                             </Link></h5>
                             <div className="it-course-rating mb-10">
@@ -508,7 +508,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/campus/HC-6.jpeg" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/campus/HC-6.jpeg" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -517,7 +517,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Where Happiness Becomes Part of Learning
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">Where Happiness Becomes Part of Learning
 
                             </Link></h5>
 
@@ -538,7 +538,7 @@ With robotics kits, they work together to design, build and program their own mo
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="w-100" src="assets/img/about/jolly-phonics.jpg" alt="" style={{ height: "200px" }} /></a>
+                            <a href="/happiness-curriculum"><img className="w-100" src="assets/img/about/jolly-phonics.jpg" alt="" style={{ height: "200px" }} /></a>
 
                           </div>
                         </div>
@@ -547,7 +547,7 @@ With robotics kits, they work together to design, build and program their own mo
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">44 Sounds with Jolly Phonics
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/happiness-curriculum">44 Sounds with Jolly Phonics
 
                             </Link></h5>
 
