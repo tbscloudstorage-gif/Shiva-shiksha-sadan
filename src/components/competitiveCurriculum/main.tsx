@@ -66,7 +66,7 @@ export default function Main() {
             <h3 className="mb-3">Experiential Learning</h3>
             <ul>
               <li>Science labs and hands-on experiments</li>
-              <li>Kaushal Bodh and Kaushal Vikas facilities</li>
+              <li>Ideation, Discovery, Design, Development & Innovation</li>
             </ul>
           </article>
 
