@@ -49,7 +49,7 @@ const menu_data: DataType[] = [
     has_dropdown: true,
     sub_menus: [
           { link: "/principal-message", title: "Overview" }, 
-    { link: "/principal-message", title: "Motto" }, 
+    { link: "/our-motto", title: "Motto" }, 
     { link: "/principal-message", title: "Mission" }, 
         { link: "/principal-message", title: "Vision" }, 
 
@@ -134,7 +134,7 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
-      { link: "/", title: "Overview" },
+      { link: "/about-school", title: "Overview" },
        { link: "/", title: "Reduced Cognitive Load" },
               { link: "/", title: "Numeracy with CPA" },
                { link: "/", title: "Kaizen Socia-Emotional Learning" },

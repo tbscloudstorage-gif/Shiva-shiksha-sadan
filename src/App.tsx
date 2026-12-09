@@ -100,7 +100,7 @@ import PrinicipalMessage from "@/components/PrincipalMessage/index";
 import SchoolRules from "./components/SchoolRules/index";
 import Results from "@/components/Result/index";
 import FacebookEmbed from "./components/FacebookEmbed";
-
+import Motto from "./components/motto/index"
 function ScrollToSection() {
   const { hash, key } = useLocation();
 
@@ -200,6 +200,7 @@ const routes = [
 
   { path: "/principal-message", element: <PrinicipalMessage /> },
   { path: "/campusthree", element: <CampusThree /> },
+  { path: "/our-motto", element: <Motto /> },
 
   { path: "/our-faculty", element: <OurFaculty /> },
   { path: "/price", element: <Price /> },
