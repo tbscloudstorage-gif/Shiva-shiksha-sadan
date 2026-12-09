@@ -139,10 +139,12 @@ const menu_data: DataType[] = [
               { link: "/happiness-curriculum#cpa", title: "Numeracy with CPA" },
                { link: "/happiness-curriculum#Social-emotional-learning", title: "Kaizen Socia-Emotional Learning" },
                  { link: "/happiness-curriculum#rooted-indian-values", title: "Rooted Indian Values" },
-                   { link: "/", title: "Gross & Fine Motor Skills" },
-                     { link: "/", title: "Maria Montessari Apparatuses" },
-                       { link: "/", title: "Finnish Experimental Learning" },
-                                              { link: "/", title: "Specialised Sports" },
+                   { link: "/happiness-curriculum#gross&finemotor", title: "Gross & Fine Motor Skills" },
+                     { link: "/happiness-curriculum#mariamontessari", title: "Maria Montessari Apparatuses" },
+                                            { link: "/happiness-curriculum#reggioemilia", title: "Reggio Emilia Invitation Stations" },
+
+                       { link: "/happiness-curriculum#Finnishexperiimentallearnning", title: "Finnish Experimental Learning" },
+                                              { link: "/happiness-curriculum#specialisedsport", title: "Specialised Sports" },
 
 
   //          { link: "/academics", title: "Academics" }, 

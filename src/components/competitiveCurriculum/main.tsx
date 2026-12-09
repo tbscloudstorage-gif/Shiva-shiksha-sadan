@@ -247,7 +247,7 @@ export default function Main() {
             <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50" id="skilleducation">
                 <div className="col-12 col-md-6">
                     <img
-                        src="/images/classroom.jpg"
+                        src="/assets/img/about/skillart.jpeg"
                         alt="Students working together in a classroom"
                         className="img-fluid w-100 rounded"
                     />
@@ -286,7 +286,7 @@ Recognizing that modern global exigencies demand versatile competencies, the ins
                 </div>
 
                 <div className="col-12 col-md-6 order-md-1">
-                    <h2>Rigorous Revision Classes | Tailoring Preparation, Transforming Performance! 
+                    <h2>Rigorous Revision Classes | Tailoring Preparation! 
 
                     </h2>
                     <p className="mb-0">
