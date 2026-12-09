@@ -77,7 +77,8 @@ import CoursesDetailsv1 from "@/components/inner-pages/courses/courses-details-v
 import CoursesDetailsv2 from "@/components/inner-pages/courses/courses-details-v2";
 import CoursesDetailsv3 from "@/components/inner-pages/courses/courses-details-v3";
 import CoursesDetailsv4 from "@/components/inner-pages/courses/courses-details-v4";
-
+import Missionss from "@/components/Missions/index"
+import Vision from "@/components/Vision/index"
 import GalleryPage from "@/components/GalleryPage/index.tsx";
 import FeeStructure from "@/components/FeeStructure/index.tsx";
 import OurFaculty from "@/components/OurFaculty/index.tsx";
@@ -201,6 +202,10 @@ const routes = [
   { path: "/principal-message", element: <PrinicipalMessage /> },
   { path: "/campusthree", element: <CampusThree /> },
   { path: "/our-motto", element: <Motto /> },
+    { path: "/mission-&-vision", element: <Missionss /> },
+
+
+
 
   { path: "/our-faculty", element: <OurFaculty /> },
   { path: "/price", element: <Price /> },

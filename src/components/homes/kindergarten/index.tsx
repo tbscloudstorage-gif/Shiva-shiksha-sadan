@@ -15,11 +15,12 @@ import NewsletterFour from "@/components/newsletter/NewsletterFour";
 // import TeamFour from "@/components/team/TeamFour";
 
 import FooterThree from "@/layouts/footers/FooterThree";
+import HeaderOne from "@/layouts/headers/HeaderOne";
 
 export default function Kindergarten() {
   return (
     <Wrapper>
-      <HeaderThree />
+      <HeaderOne />
       <main>
         <HeroFour />
         <AboutFour />

@@ -50,8 +50,8 @@ const menu_data: DataType[] = [
     sub_menus: [
           { link: "/principal-message", title: "Overview" }, 
     { link: "/our-motto", title: "Motto" }, 
-    { link: "/principal-message", title: "Mission" }, 
-        { link: "/principal-message", title: "Vision" }, 
+    { link: "/mission-&-vision", title: "Mission" }, 
+        { link: "/mission-&-vision", title: "Vision" }, 
 
 
 
