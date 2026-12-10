@@ -263,10 +263,12 @@ section.it-choose-2-area.z-index-1.pb-95.pt-130 {
 section.it-about-area.fix.p-relative.pt-130.pb-130 {
     padding-bottom: 56px;
 }
+
     .it-header-right-action {
         gap: 12px;
     }
 }
+
 
 /* Mobile */
 @media (max-width: 767px) {
@@ -281,6 +283,12 @@ section.it-about-area.fix.p-relative.pt-130.pb-130 {
       margin-bottom: 27px;
     }
 
+  }
+  @media (min-width:2300px) and (max-width:2510px){
+    .it-hero-3-thumb-box.style-1 {
+    position: absolute;
+    bottom: 36%;
+    }
   }
 
 /* Small mobile */

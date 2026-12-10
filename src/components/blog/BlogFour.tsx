@@ -60,7 +60,7 @@ export default function BlogFour() {
                           </clipPath>
                         </defs>
                       </svg>
-                      Jan, 8, 2025
+                      Jan, 8, 2026
                     </span>
                     <span>
                       <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -110,7 +110,7 @@ export default function BlogFour() {
                           </clipPath>
                         </defs>
                       </svg>
-                      Sept, 08, 2024
+                     Sept, 08, 2026
                     </span>
                     <span>
                       <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -159,7 +159,7 @@ Admin                    </span>
                           </clipPath>
                         </defs>
                       </svg>
-                      Oct, 23, 2025
+                      Oct, 23, 2026
                     </span>
                     <span>
                       <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
