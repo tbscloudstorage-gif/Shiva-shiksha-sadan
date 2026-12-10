@@ -1,9 +1,11 @@
 import Count from "@/components/common/Count";
 // import { Link } from 'react-router-dom'
+import Videopopupp  from "@/components/Videopopupp/index"
 
 export default function menu() {
   return (
     <div>
+      <Videopopupp/>
       {/* <!-- about-area-start --> */}
       <section className="it-about-area fix p-relative pt-130 pb-30" id="happiness-overview">
         <img className="it-about-shape-2" src="assets/img/shape/about-1-2.png" alt="" />

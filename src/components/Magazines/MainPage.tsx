@@ -49,6 +49,48 @@ export default function MainPage({
             Open PDF
           </a>
         </div>
+        <div className="d-flex justify-content-center gap-3 mt-4">
+           <a
+            href= "https://www.flipsnack.com/eshivanjali/e-shivanjali.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="it-btn-yellow"
+          >
+           View 2020 Magazine
+          </a>
+           <a
+            href= "https://online.anyflip.com/cxjag/lsox/mobile/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="it-btn-yellow"
+          >
+           View 2021 Magazine
+          </a>
+           <a
+            href= "https://online.anyflip.com/gfunp/wsfv/mobile/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="it-btn-yellow"
+          >
+           View 2022 Magazine
+          </a>
+           <a
+            href= "https://heyzine.com/flip-book/dbc6037b95.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="it-btn-yellow"
+          >
+           View 2023 Magazine
+          </a>
+           <a
+            href={pdfPath}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="it-btn-yellow"
+          >
+           View 2024 Magazine
+          </a>
+        </div>
 
       </div>
     </section>

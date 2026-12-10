@@ -12,7 +12,7 @@ export default function Main() {
                         </div>
                         <h2 className="text-center">Preparing Minds, Empowering Future Leaders
                         </h2>
-                        <p>
+                        <p className="text-center">
 
                             <strong>“Education must not merely prepare children for the future; it must empower them to shape it.” </strong><br />
 
@@ -22,27 +22,11 @@ export default function Main() {
 
                         <section className="sss-pillars" aria-labelledby="sss-pillars-intro">
                             <div className="sss-pillars__inner">
-                                <div className="sss-pillars__intro">
-                                    <h2 className="text-center"> Rigour, technology and values, together.
-                                    </h2>
+                               
 
-                                    <p className="" style={{ fontSize: "16px" }}>
-                                        We nurture global leaders through strong academics, future-ready
-                                        skills, sound values and care for every child.
-                                    </p>
-                                </div>
+                            
 
-                                <ul className="sss-pillars__tags" aria-label="Programme highlights">
-                                    <li>R.D. Sharma · Lakhmir Singh</li>
-                                    <li>Robotics Kits from Denmark</li>
-                                    <li>Computational Thinking</li>
-
-                                    <li>AI · Music · Painting</li>
-                                    <li>Board Exam Revision</li>
-                                    <li>Support Beyond Class XII</li>
-                                </ul>
-
-                                <h2 className="sss-pillars__heading">Six pillars</h2>
+                                <h2 className="sss-pillars__heading text-center mt-4">Six Pillars</h2>
 
                                 <div className="sss-pillars__grid">
                                     <article className="sss-pillars__card">
