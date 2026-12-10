@@ -390,6 +390,9 @@ body {
   margin-inline: auto;
   border-radius: 8px;
 }
+.it-testimonial-3-play-icon a[href="/alumni"] svg {
+  rotate: 316deg;
+}
 
 .sss-bond .sss-bond__quote {
   margin: 0;
@@ -33468,6 +33471,13 @@ textarea::placeholder {
   .it-metting-area .it-details-title {
     font-size: 24px;
   }
+  .sss-pillars__heading {
+   
+    margin-top: 29px;
+  }
+  ul.sss-pillars__tags {
+    display: none;
+  }
 }
 .it-metting-area .it-course-sidebar .course-info ul li {
   padding-left: 0;
@@ -33582,6 +33592,13 @@ textarea::placeholder {
 @media only screen and (min-width: 576px) and (max-width: 767px) {
   .it-career-price {
     margin-bottom: 0;
+  }
+  .sss-pillars__heading {
+   
+    margin-top: 29px;
+  }
+  ul.sss-pillars__tags {
+    display: none;
   }
 }
 .it-career-meta {

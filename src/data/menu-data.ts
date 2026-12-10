@@ -65,7 +65,7 @@ const menu_data: DataType[] = [
       //  { link: "/life-at-shiva", title: "Life at Shiva" },
 
 
-      { link: "/principal-message", title: "From the Principal's Desk" },
+      { link: "/form-the-principal-desk", title: "From the Principal's Desk" },
 
       // { link: "/our-faculty", title: "Our Faculty" }, 
       //  { link: "/our-alumni", title: "Our Alumni" }, 
@@ -130,7 +130,7 @@ const menu_data: DataType[] = [
 
   {
     id: 2,
-    title: "Happiness Curriculum",
+    title: "Happiness \n Curriculum",
     link: "/happiness-curriculum",
     has_dropdown: true,
     sub_menus: [
@@ -217,7 +217,7 @@ const menu_data: DataType[] = [
 
   {
     id: 4,
-    title: "Competitive Curriculum",
+    title: " Competitive \n Curriculum",
     link: "/competitive-curriculum",
     has_dropdown: true,
     sub_menus: [
@@ -230,8 +230,8 @@ const menu_data: DataType[] = [
       { link: "/competitive-curriculum#ethicsanddiscipline", title: "Ethics and Discipline" },
       { link: "/competitive-curriculum#mentalhealth", title: "Mental Health & Well-Being" },
       { link: "/competitive-curriculum#skilleducation", title: "Skill Education" },
-      { link: "/rigorousrevisioncleass", title: "Rigorous Revision Classes" },
-      { link: "/careerquest", title: "Career Quest" },
+      { link: "/competitive-curriculum#rigorousrevisioncleass", title: "Rigorous Revision Classes" },
+      { link: "/competitive-curriculum#careerquest", title: "Career Quest" },
       { link: "/competitive-curriculum#computationthinking", title: "Computational Thinking" },
 
 
@@ -263,7 +263,7 @@ const menu_data: DataType[] = [
       { title: "Community Service", link: "/life-at-shiva#extracurricular-at-shiva" },
 
       { title: "Spiritual Harmony", link: "/life-at-shiva#extracurricular-at-shiva" },
-      { title: "Train the Trainers", link: "/train-the-tainers" },
+      { title: "Train the Trainers", link: "/train-the-trainers" },
 
 
     ],

@@ -13,7 +13,7 @@ export default function Navmenu() {
             item.img_dropdown || item.mega_menu ? "p-static" : ""
           }`}
         >
-          <Link to={item.link}>{item.title}</Link>
+          <Link  to={item.link} style={{ whiteSpace: "pre-line" }}>{item.title}</Link>
 
           {/* Image Dropdown */}
           {item.img_dropdown && item.sub_menus && (

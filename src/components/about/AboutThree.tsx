@@ -46,7 +46,7 @@ export default function AboutThree() {
                   </div>
                 </div> */}
                 <img className="it-about-2-shape-1 d-none d-xl-block" src="assets/img/shape/about-3-1.png" alt="" />
-                <img className="it-about-2-shape-2 d-none d-xl-block" src="assets/img/shape/about-3-2.png" alt="" />
+                {/* <img className="it-about-2-shape-2 d-none d-xl-block" src="assets/img/shape/about-3-2.png" alt="" /> */}
               </div>
             </div>
             <div className="col-xl-6 col-lg-6 wow itfadeRight" data-wow-duration=".9s"

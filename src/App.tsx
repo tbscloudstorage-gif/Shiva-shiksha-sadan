@@ -202,7 +202,7 @@ const routes = [
   },
   { path: "/life-at-shiva", element: <Lifeatshiva /> },
 
-  { path: "/principal-message", element: <PrinicipalMessage /> },
+  { path: "/form-the-principal-desk", element: <PrinicipalMessage /> },
   { path: "/campusthree", element: <CampusThree /> },
   { path: "/our-motto", element: <Motto /> },
     { path: "/mission-&-vision", element: <Missionss /> },
