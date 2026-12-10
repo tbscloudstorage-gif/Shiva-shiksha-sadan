@@ -42,40 +42,40 @@ interface DataType {
 
 const menu_data: DataType[] = [
 
-{
+  {
     id: 2,
     title: "About Us",
     link: "#",
     has_dropdown: true,
     sub_menus: [
-          { link: "/about-school", title: "Overview" }, 
-    { link: "/our-motto", title: "Motto" }, 
-    { link: "/mission-&-vision", title: "Mission" }, 
-        { link: "/mission-&-vision", title: "Vision" }, 
+      { link: "/about-school", title: "Overview" },
+      { link: "/our-motto", title: "Motto" },
+      { link: "/mission-&-vision", title: "Mission" },
+      { link: "/mission-&-vision", title: "Vision" },
 
 
 
 
-//             { link: "/tedx", title: "TEDx" }, 
-//                         { link: "/about-school", title: "About School" }, 
+      //             { link: "/tedx", title: "TEDx" }, 
+      //                         { link: "/about-school", title: "About School" }, 
 
-//                   { link: "/our-philosophy", title: "Our Philosophy" },
-
-
-//  { link: "/life-at-shiva", title: "Life at Shiva" },
+      //                   { link: "/our-philosophy", title: "Our Philosophy" },
 
 
-       { link: "/principal-message", title: "From the Principal's Desk" }, 
- 
+      //  { link: "/life-at-shiva", title: "Life at Shiva" },
+
+
+      { link: "/principal-message", title: "From the Principal's Desk" },
+
       // { link: "/our-faculty", title: "Our Faculty" }, 
       //  { link: "/our-alumni", title: "Our Alumni" }, 
       //             { link: "/train-the-trainers", title: "Train The Trainer" },
 
-      
 
 
-    
-          
+
+
+
 
 
       // { link: "/mandatory-public-disclosure", title: "Mandatory Public Disclosure" },
@@ -135,33 +135,33 @@ const menu_data: DataType[] = [
     has_dropdown: true,
     sub_menus: [
       { link: "/happiness-curriculum#happiness-overview", title: "Overview" },
-       { link: "/happiness-curriculum#reduced-cognitive-load", title: "Reduced Cognitive Load" },
-              { link: "/happiness-curriculum#cpa", title: "Numeracy with CPA" },
-               { link: "/happiness-curriculum#Social-emotional-learning", title: "Kaizen Socia-Emotional Learning" },
-                 { link: "/happiness-curriculum#rooted-indian-values", title: "Rooted Indian Values" },
-                   { link: "/happiness-curriculum#gross&finemotor", title: "Gross & Fine Motor Skills" },
-                     { link: "/happiness-curriculum#mariamontessari", title: "Maria Montessari Apparatuses" },
-                                            { link: "/happiness-curriculum#reggioemilia", title: "Reggio Emilia Invitation Stations" },
+      { link: "/happiness-curriculum#reduced-cognitive-load", title: "Reduced Cognitive Load" },
+      { link: "/happiness-curriculum#cpa", title: "Numeracy with CPA" },
+      { link: "/happiness-curriculum#Social-emotional-learning", title: "Kaizen Socia-Emotional Learning" },
+      { link: "/happiness-curriculum#rooted-indian-values", title: "Rooted Indian Values" },
+      { link: "/happiness-curriculum#gross&finemotor", title: "Gross & Fine Motor Skills" },
+      { link: "/happiness-curriculum#mariamontessari", title: "Maria Montessari Apparatuses" },
+      { link: "/happiness-curriculum#reggioemilia", title: "Reggio Emilia Invitation Stations" },
 
-                       { link: "/happiness-curriculum#Finnishexperiimentallearnning", title: "Finnish Experimental Learning" },
-                                              { link: "/happiness-curriculum#specialisedsport", title: "Specialised Sports" },
+      { link: "/happiness-curriculum#Finnishexperiimentallearnning", title: "Finnish Experimental Learning" },
+      { link: "/happiness-curriculum#specialisedsport", title: "Specialised Sports" },
 
 
-  //          { link: "/academics", title: "Academics" }, 
-  //          { link: "/pre-primary", title: "Pre-primary" }, 
-  // { link: "/results", title: "Results" }, 
-  //  { link: "/school-rules", title: "School Rules" }, 
+      //          { link: "/academics", title: "Academics" }, 
+      //          { link: "/pre-primary", title: "Pre-primary" }, 
+      // { link: "/results", title: "Results" }, 
+      //  { link: "/school-rules", title: "School Rules" }, 
 
-   
-      
-    
+
+
+
       // { link: "/our-alumni", title: "Our Alumni" },
-        
+
       // { link: "/guidelines-for-parents", title: " Guidelines For Parents" },
       //  { link: "/code-of-conduct", title: " Code of Conduct" },
       //   { link: "/undertaking", title: " Undertaking" }, 
-            // { link: "/train-the-trainers", title: "Train The Trainer" },
-          
+      // { link: "/train-the-trainers", title: "Train The Trainer" },
+
 
 
       // { link: "/mandatory-public-disclosure", title: "Mandatory Public Disclosure" },
@@ -214,27 +214,28 @@ const menu_data: DataType[] = [
     // ],
   },
 
-  
+
   {
     id: 4,
     title: "Competitive Curriculum",
     link: "/competitive-curriculum",
     has_dropdown: true,
     sub_menus: [
-                            { link: "/competitive-curriculum#overviewcompetitivecurriculum", title: "Overview" },
-                                 { link: "/competitive-curriculum#mathematics-with-rd-sharma", title: "Mathematics with RD Sharma" },
-                                      { link: "/competitive-curriculum#science-with-lakhmir-singh", title: "Science with Lakhmir Singh" },
-                                           { link: "/competitive-curriculum#mathematics-with-rd-sharma", title: "English Theatre" },
-                                                { link: "/competitive-curriculum#computationthinking", title: "Computational Thinking" },
-                                                     { link: "/competitive-curriculum#advancedrobotickits", title: "Advanced Robotic Kits" },
-                                                          { link: "/competitive-curriculum#experimentallearning", title: "Experiential Learning" },
-                                                               { link: "/competitive-curriculum#ethicsanddiscipline", title: "Ethics and Discipline" },
-                                                                    { link: "/competitive-curriculum#mentalhealth", title: "Mental Health & Well-Being" },
-                                                                         { link: "/competitive-curriculum#skilleducation", title: "Skill Education" },
-                                                                          { link: "/rigorousrevisioncleass", title: "Rigorous Revision Classes" },
-                                                                           { link: "/careerquest", title: "Career Quest" },
+      { link: "/competitive-curriculum#overviewcompetitivecurriculum", title: "Overview" },
+      { link: "/competitive-curriculum#mathematics-with-rd-sharma", title: "Mathematics with RD Sharma" },
+      { link: "/competitive-curriculum#science-with-lakhmir-singh", title: "Science with Lakhmir Singh" },
+      { link: "/competitive-curriculum#englishtheatre", title: "English Theatre" },
+      { link: "/competitive-curriculum#advancedrobotickits", title: "Advanced Robotic Kits" },
+      { link: "/competitive-curriculum#experimentallearning", title: "Experiential Learning" },
+      { link: "/competitive-curriculum#ethicsanddiscipline", title: "Ethics and Discipline" },
+      { link: "/competitive-curriculum#mentalhealth", title: "Mental Health & Well-Being" },
+      { link: "/competitive-curriculum#skilleducation", title: "Skill Education" },
+      { link: "/rigorousrevisioncleass", title: "Rigorous Revision Classes" },
+      { link: "/careerquest", title: "Career Quest" },
+      { link: "/competitive-curriculum#computationthinking", title: "Computational Thinking" },
 
-     
+
+
 
       //   { link: "/celebrations", title: "Celebrations" },
       // { link: "/e-shivanjali", title: "e-Shivanjali" },
@@ -252,17 +253,17 @@ const menu_data: DataType[] = [
     link: "/life-at-shiva",
     has_dropdown: true,
     sub_menus: [
-        { title: "Sports", link: "/life-at-shiva#sports" },
-  { title: "Performing Arts", link: "/life-at-shiva#sports" },
+      { title: "Sports", link: "/life-at-shiva#sports" },
+      { title: "Performing Arts", link: "/life-at-shiva#sports" },
 
-       { title: "Clubs", link: "/life-at-shiva#clubs" },
+      { title: "Clubs", link: "/life-at-shiva#clubs" },
       { link: "/muns", title: "MUNs" },
-    { title: "Communication Enrichment", link: "/life-at-shiva#extracurricular-at-shiva" },
+      { title: "Communication Enrichment", link: "/life-at-shiva#extracurricular-at-shiva" },
 
       { title: "Community Service", link: "/life-at-shiva#extracurricular-at-shiva" },
 
-        { title: "Spiritual Harmony", link: "/life-at-shiva#extracurricular-at-shiva" },
-                { title: "Train the Trainers", link: "/train-the-tainers" },
+      { title: "Spiritual Harmony", link: "/life-at-shiva#extracurricular-at-shiva" },
+      { title: "Train the Trainers", link: "/train-the-tainers" },
 
 
     ],
@@ -306,35 +307,35 @@ const menu_data: DataType[] = [
     //   },
     // ],
   },
-{
+  {
     id: 4,
     title: "Showcase",
     link: "#",
     has_dropdown: true,
     sub_menus: [
-          { link: "/tedx", title: "TEDx" }, 
+      { link: "/tedx", title: "TEDx" },
       // { link: "/transport-facility", title: "Transport Facility" },
       //  { link: "/", title: "Infrastructure" },
       { link: "/results", title: " CBSE Results" },
       { link: "/", title: " Competitive Exam Results" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/", title: " Sports Achievements" },
+      { link: "/", title: " Sports Achievements" },
       { link: "/", title: " Inter-School Competitions" },
-        { link: "/celebrations", title: "Celebrations" },
+      { link: "/celebrations", title: "Celebrations" },
       // { link: "/transport-facility", title: "Transport Facility" },
       //  { link: "/our-faculty", title: "  Faculty" },
       { link: "/our-alumni", title: " Alumni" },
       { link: "/e-shivanjali", title: "  E-Shivanjali" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/", title: " School Awards" },
+      { link: "/", title: " School Awards" },
       { link: "/shiva-in-news", title: " Shiva in News" },
       { link: "/", title: " Testimonials" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "", title: " Hall of Visitors" },
+      { link: "", title: " Hall of Visitors" },
       { link: "/gallery", title: " Gallery" },
-            { link: "/", title: " Social Media" },
+      { link: "/", title: " Social Media" },
 
-     
+
     ],
   },
   {
@@ -343,13 +344,13 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
-            { link: "/why-choose-us", title: "Why Choose Us" },
+      { link: "/why-choose-us", title: "Why Choose Us" },
 
       { link: "/fee-structure", title: "Fee Structure" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/apply-now", title: "Apply Now" },
+      { link: "/apply-now", title: "Apply Now" },
       { link: "/faq", title: "FAQs" },
-     
+
     ],
   },
   {
@@ -358,16 +359,16 @@ const menu_data: DataType[] = [
     link: "#",
     has_dropdown: true,
     sub_menus: [
-            { link: "/contact-us", title: "Contact Us" },
+      { link: "/contact-us", title: "Contact Us" },
 
       { link: "/careers", title: "Career" },
       // { link: "/transport-facility", title: "Transport Facility" },
-       { link: "/", title: "Campus Tour Request" },
+      { link: "/", title: "Campus Tour Request" },
       { link: "/", title: "Meeting Request" },
-     
+
     ],
   },
-  
+
 ];
 
 export default menu_data;

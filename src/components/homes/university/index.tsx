@@ -5,6 +5,7 @@ import AboutThree from "@/components/about/AboutThree";
 import BlogThree from "@/components/blog/BlogThree";
 // import CampusThree from "@/components/campus/CampusThree";
 import BackToTop from "@/components/common/BackToTop";
+import Popup from "@/components/popup/index"
 // import CourseThree from "@/components/course/CourseThree";
 import CtaThree from "@/components/cta/CtaThree";
 import CampusThree from "@/components/campus/CampusThree";
@@ -30,7 +31,7 @@ export default function University() {
         <AboutThree />
         <CourseTwo />
                
-        
+        <Popup/>
 
         <AwardsHome />
         {/* <FeaturesTwelve/>

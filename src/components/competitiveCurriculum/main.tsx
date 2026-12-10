@@ -169,13 +169,11 @@ export default function Main() {
                     </p>
                 </div>
             </section>
-
-            {/* Text left, image right on tablet and desktop */}
-            <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50" id="computationthinking
-">
+   {/* Text left, image right on tablet and desktop */}
+            <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50">
                 <div className="col-12 col-md-6 order-md-2">
                     <img
-                        src="/assets/img/about/SSS-Classroom.png"
+                        src="/assets/img/about/SSS-Stage-Performance.png"
                         alt="Students playing sports on the school grounds"
                         className="img-fluid w-100 rounded"
                         loading="lazy"
@@ -183,18 +181,16 @@ export default function Main() {
                 </div>
 
                 <div className="col-12 col-md-6 order-md-1">
-                    <h2>Computational Thinking
+                    <h2>English Theatre
                     </h2>
                     <p className="mb-0">
-                        Stop merely navigating the future—start authoring its source code.
-                        Shiva Shiksha Sadan is dismantling obsolete educational paradigms to forge a digitally sovereign ecosystem for tomorrow’s pioneers.
-                        <br /> We refuse to relegate Artificial Intelligence, Robotics, and Cloud Computing to the margins as mere electives; they form the foundational bedrock of our pedagogy. By immersing themselves in algorithms, machine learning, autonomous systems, data science, and the Internet of Things (IoT), students transcend the role of passive consumers to emerge as audacious architects of innovation.
-                        <br /> Here, technology is never an afterthought—it is the quintessential catalyst that hyper-personalises learning while cultivating deep computational fluency, boundless ingenuity, and unassailable confidence.
-                        We are not simply equipping students to endure the future. We are placing the instruments of creation directly into their hands so they can engineer it.
+                 <strong>  "Tell me and I forget, teach me and I may remember, involve me and I learn." — Benjamin Franklin </strong><br/>
 
+Believing in the power of experiential learning, we transform English into a living art through dramas, skits, plays and our annual English Fiesta. These engaging experiences strengthen all four language skills—Listening, Speaking, Reading and Writing—while nurturing fluency, articulation and stage confidence. Students also create original scripts, bringing their imagination and perspectives to life. Monthly thought-provoking performances encourage mass participation, fostering teamwork, creativity, ethical awareness and aesthetic sensibility. By blending language with theatre, we create confident communicators, imaginative storytellers and expressive performers who learn not merely to speak English, but to live it.
                     </p>
                 </div>
             </section>
+           
             {/* Image left, text right */}
             <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50"  id="advancedrobotickits">
                 <div className="col-12 col-md-6">
@@ -346,14 +342,12 @@ Recognizing that modern global exigencies demand versatile competencies, the ins
 We believe education extends beyond classrooms, preparing students to embrace the opportunities and challenges of tomorrow. Through Career Quest, we guide learners in exploring diverse career pathways, discovering their potential and making informed choices. Our flagship Career Counselling Carnival brings together representatives from leading universities, eminent professionals and career experts, offering first-hand insights into conventional careers, emerging professions, interdisciplinary opportunities and liberal studies. These meaningful interactions broaden perspectives and align aspirations with individual interests and aptitudes. Our endeavour is to empower students with clarity, confidence and direction, transforming aspirations into purposeful journeys and preparing them to shape their own futures.                    </p>
                 </div>
             </section>
-
-            {/* done */}
-
-            {/* Text left, image right on tablet and desktop */}
-            <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50">
+ {/* Text left, image right on tablet and desktop */}
+            <section className="row align-items-center g-4 mb-5 mt-5 pt-50 pb-50" id="computationthinking
+">
                 <div className="col-12 col-md-6 order-md-2">
                     <img
-                        src="/assets/img/about/SSS-Stage-Performance.png"
+                        src="/assets/img/about/SSS-Classroom.png"
                         alt="Students playing sports on the school grounds"
                         className="img-fluid w-100 rounded"
                         loading="lazy"
@@ -361,15 +355,21 @@ We believe education extends beyond classrooms, preparing students to embrace th
                 </div>
 
                 <div className="col-12 col-md-6 order-md-1">
-                    <h2>English Theatre
+                    <h2>Computational Thinking
                     </h2>
                     <p className="mb-0">
-                 <strong>  "Tell me and I forget, teach me and I may remember, involve me and I learn." — Benjamin Franklin </strong><br/>
+                        Stop merely navigating the future—start authoring its source code.
+                        Shiva Shiksha Sadan is dismantling obsolete educational paradigms to forge a digitally sovereign ecosystem for tomorrow’s pioneers.
+                        <br /> We refuse to relegate Artificial Intelligence, Robotics, and Cloud Computing to the margins as mere electives; they form the foundational bedrock of our pedagogy. By immersing themselves in algorithms, machine learning, autonomous systems, data science, and the Internet of Things (IoT), students transcend the role of passive consumers to emerge as audacious architects of innovation.
+                        <br /> Here, technology is never an afterthought—it is the quintessential catalyst that hyper-personalises learning while cultivating deep computational fluency, boundless ingenuity, and unassailable confidence.
+                        We are not simply equipping students to endure the future. We are placing the instruments of creation directly into their hands so they can engineer it.
 
-Believing in the power of experiential learning, we transform English into a living art through dramas, skits, plays and our annual English Fiesta. These engaging experiences strengthen all four language skills—Listening, Speaking, Reading and Writing—while nurturing fluency, articulation and stage confidence. Students also create original scripts, bringing their imagination and perspectives to life. Monthly thought-provoking performances encourage mass participation, fostering teamwork, creativity, ethical awareness and aesthetic sensibility. By blending language with theatre, we create confident communicators, imaginative storytellers and expressive performers who learn not merely to speak English, but to live it.
                     </p>
                 </div>
             </section>
+            {/* done */}
+
+         
             
         </main>
     );
