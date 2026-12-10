@@ -186,7 +186,7 @@ const LifeAtShiva = () => {
       </section>
 
       {/* SHIVA HOSPITAL */}
-      <section className="life-shiva-hospital" id="hospital" style={{paddingTop:"0px"}}>
+      <section className="life-shiva-hospital" id="healthcare" style={{paddingTop:"0px"}}>
         <div className="life-shiva-container">
           <div className="life-shiva-hospital-grid">
             <div className="life-shiva-hospital-image">

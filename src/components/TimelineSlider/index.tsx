@@ -6,19 +6,19 @@ const slides = [
     title: " TEDx Events & Inspiring Talks",
     image: "/assets/img/about/rr.png",
      mobileImage : "/assets/img/about/banner-3-mobile.png",
-    link: "/",
+    link: "/tedx",
   },
   {
     title: "Teacher's Awards & Recognition",
     image: "/assets/img/about/banner-awards.png",
     mobileImage : "/assets/img/about/banner-1-mobile.png",
-    link: "/",
+    link: "/awards-&-honors",
   },
   {
     title: "Student Achievements & Honours",
     image: "/assets/img/about/ach.png",
      mobileImage : "/assets/img/about/banner-2-mobile.png",
-    link: "/",
+    link: "/awards-&-honors",
   },
   // {
   //   title: "School Awards & Accolades",

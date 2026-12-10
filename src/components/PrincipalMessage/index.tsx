@@ -108,7 +108,7 @@ export default function AboutEight() {
 
                     <br/>
                     <strong>Blessings!</strong> <br/>
-                                      <img src="assets/img/about/sign.png"  style={{height:"55px"}}/>
+                                      <img src="assets/img/about/sign.png"  style={{height:"55px"}}/> <br/>
 
                      <strong >
                       Ms.Veenu Sharma 

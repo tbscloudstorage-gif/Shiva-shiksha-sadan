@@ -29,7 +29,7 @@ export default function CampusThree() {
             <div className="col-xl-4 col-lg-4 col-md-6 mb-35 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-campus-item p-relative">
-                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva">Sports</Link></h4>
+                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva#sports">Sports</Link></h4>
                 <div className="it-campus-thumb">
                   <img src="assets/img/gallery/sports-home.JPG" alt="" />
                 </div>
@@ -45,7 +45,7 @@ export default function CampusThree() {
             <div className="col-xl-4 col-lg-4 col-md-6 mb-35 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".5s">
               <div className="it-campus-item p-relative">
-                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva">Healthcare
+                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva#healthcare">Healthcare
                 </Link></h4>
                 <div className="it-campus-thumb">
                   <img src="assets/img/about/hospital.JPG" alt="" />
@@ -62,10 +62,10 @@ export default function CampusThree() {
             <div className="col-xl-4 col-lg-4 col-md-6 mb-35 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-campus-item p-relative">
-                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva">Learning
+                <h4 className="it-campus-title"><Link className="border-line" to="/life-at-shiva#clubs">Clubs
                 </Link></h4>
                 <div className="it-campus-thumb">
-                  <img src="assets/img/about/learning.JPG" alt="" />
+                  <img src="assets/img/about/about-4-2.jpg" alt="" />
                 </div>
                 <div className="it-campus-arrow">
                   <Link to="/life-at-shiva">

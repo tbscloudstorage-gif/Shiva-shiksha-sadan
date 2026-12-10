@@ -131,7 +131,7 @@ export default function AwardsSlider() {
                         {String(index + 1).padStart(2, "0")}.
                       </span> */}
 
-                      <h3 className="awards-title">
+                      <h3 className="awards-title "  style={{ whiteSpace: "pre-line" }}>
                         {award.title}
                       </h3>
 

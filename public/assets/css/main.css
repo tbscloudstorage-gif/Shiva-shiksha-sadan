@@ -251,7 +251,18 @@ body {
     .it-header-logo img {
         max-width: 100%;
     }
-
+section#cpa {
+    padding-top: 72px;
+}
+section#reduced-cognitive-load {
+    padding-bottom: 60px;
+}
+section.it-choose-2-area.z-index-1.pb-95.pt-130 {
+    padding-top: 70px;
+}
+section.it-about-area.fix.p-relative.pt-130.pb-130 {
+    padding-bottom: 56px;
+}
     .it-header-right-action {
         gap: 12px;
     }
@@ -390,8 +401,9 @@ body {
   margin-inline: auto;
   border-radius: 8px;
 }
-.it-testimonial-3-play-icon a[href="/alumni"] svg {
-  rotate: 316deg;
+.it-testimonial-3-play-icon .pulse-theme svg {
+  transform: rotate(-45deg);
+  transform-origin: center;
 }
 
 .sss-bond .sss-bond__quote {

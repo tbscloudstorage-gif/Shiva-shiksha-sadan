@@ -5,7 +5,7 @@ export default function menu() {
   return (
     <div>
       {/* <!-- about-area-start --> */}
-      <section className="it-about-area fix p-relative pt-130 pb-130" id="happiness-overview">
+      <section className="it-about-area fix p-relative pt-130 pb-30" id="happiness-overview">
         <img className="it-about-shape-2" src="assets/img/shape/about-1-2.png" alt="" />
         <div className="container">
           <div className="row align-items-center">
@@ -107,7 +107,7 @@ export default function menu() {
                     </div>
                   </div>
                 </div>
-                <Link to="/academics" className="it-btn-yellow theme-bg">
+                {/* <Link to="/academics" className="it-btn-yellow theme-bg">
                   <span>
                     <span className="text-1">Explore Our Academics </span>
                     <span className="text-2">Explore Our Academics</span>
@@ -117,7 +117,7 @@ export default function menu() {
                       <path d="M15.0544 8.1364C15.4058 7.78492 15.4058 7.21508 15.0544 6.8636L9.3268 1.13604C8.97533 0.784567 8.40548 0.784567 8.05401 1.13604C7.70254 1.48751 7.70254 2.05736 8.05401 2.40883L13.1452 7.5L8.05401 12.5912C7.70254 12.9426 7.70254 13.5125 8.05401 13.864C8.40548 14.2154 8.97533 14.2154 9.3268 13.864L15.0544 8.1364ZM0.417969 7.5V8.4H14.418V7.5V6.6H0.417969V7.5Z" fill="currentcolor" />
                     </svg>
                   </i>
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>
@@ -126,7 +126,7 @@ export default function menu() {
       {/* <!-- about-area-end --> */}
 
       {/* <!-- about-area-start --> */}
-      <section className="it-about-area fix p-relative pt-130 pb-130" id="reduced-cognitive-load">
+      <section className="it-about-area fix p-relative pt-60 pb-30" id="reduced-cognitive-load">
         <img className="it-about-shape-2" src="assets/img/shape/about-1-2.png" alt="" />
         <div className="container">
           <div className="row align-items-center">
@@ -187,7 +187,7 @@ export default function menu() {
                   </p>
                 </div>
 
-                <Link to="/academics" className="it-btn-yellow theme-bg">
+                {/* <Link to="/academics" className="it-btn-yellow theme-bg">
                   <span>
                     <span className="text-1">Explore Our Academics </span>
                     <span className="text-2">Explore Our Academics</span>
@@ -197,7 +197,7 @@ export default function menu() {
                       <path d="M15.0544 8.1364C15.4058 7.78492 15.4058 7.21508 15.0544 6.8636L9.3268 1.13604C8.97533 0.784567 8.40548 0.784567 8.05401 1.13604C7.70254 1.48751 7.70254 2.05736 8.05401 2.40883L13.1452 7.5L8.05401 12.5912C7.70254 12.9426 7.70254 13.5125 8.05401 13.864C8.40548 14.2154 8.97533 14.2154 9.3268 13.864L15.0544 8.1364ZM0.417969 7.5V8.4H14.418V7.5V6.6H0.417969V7.5Z" fill="currentcolor" />
                     </svg>
                   </i>
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>
@@ -274,7 +274,7 @@ export default function menu() {
         <div className="container">
 
           {/* About Area Start */}
-          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-80 pb-10" style={{ background: "transparent" }} id="cpa">
+          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-10" style={{ background: "transparent" }} id="cpa">
             <div className="container">
               <div className="row align-items-center">
 
@@ -330,7 +330,7 @@ export default function menu() {
           </section>
           {/* About Area End */}
           {/* About Area Start */}
-          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-80 pb-10" style={{ background: "transparent" }} id="Social-emotional-learning">
+          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-10" style={{ background: "transparent" }} id="Social-emotional-learning">
             <div className="container">
               <div className="row align-items-center">
                 {/* Right Content Section */}
@@ -386,7 +386,7 @@ export default function menu() {
           </section>
           {/* About Area End */}
           {/* <!-- about-area-start --> */}
-          <section className="it-about-area fix p-relative pt-130 pb-130 " id="rooted-indian-values">
+          <section className="it-about-area fix p-relative pt-130 pb-30 " id="rooted-indian-values">
             {/* <img className="it-about-shape-2" src="assets/img/shape/about-1-2.png" alt="" /> */}
             <div className="container">
               <div className="row align-items-center">
@@ -439,7 +439,7 @@ export default function menu() {
                       </p>
                     </div>
 
-                    <Link to="/academics" className="it-btn-yellow theme-bg">
+                    {/* <Link to="/academics" className="it-btn-yellow theme-bg">
                       <span>
                         <span className="text-1">Explore Our Academics </span>
                         <span className="text-2">Explore Our Academics</span>
@@ -449,7 +449,7 @@ export default function menu() {
                           <path d="M15.0544 8.1364C15.4058 7.78492 15.4058 7.21508 15.0544 6.8636L9.3268 1.13604C8.97533 0.784567 8.40548 0.784567 8.05401 1.13604C7.70254 1.48751 7.70254 2.05736 8.05401 2.40883L13.1452 7.5L8.05401 12.5912C7.70254 12.9426 7.70254 13.5125 8.05401 13.864C8.40548 14.2154 8.97533 14.2154 9.3268 13.864L15.0544 8.1364ZM0.417969 7.5V8.4H14.418V7.5V6.6H0.417969V7.5Z" fill="currentcolor" />
                         </svg>
                       </i>
-                    </Link>
+                    </Link> */}
                   </div>
                 </div>
               </div>
@@ -457,7 +457,7 @@ export default function menu() {
           </section>
           {/* <!-- about-area-end --> */}
           {/* About Area Start */}
-          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-10 pb-10" style={{ background: "transparent" }} id="gross&finemotor">
+          <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-10" style={{ background: "transparent" }} id="gross&finemotor">
             <div className="container">
               <div className="row align-items-center">
 
