@@ -916,6 +916,13 @@ input[type=color] {
   .gx-35 {
     --bs-gutter-x: 30px;
   }
+ .magazine-section.d-flex.justify-content-center.gap-3.mt-4 {
+    flex-wrap: wrap;
+    padding-top:0px;
+ }
+ img.pointer-events.w-100.student-img.mobile-res {
+    height: auto !important;
+ }
 }
 
 .gx-40 {

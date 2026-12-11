@@ -49,7 +49,7 @@ export default function MainPage({
             Open PDF
           </a>
         </div>
-        <div className="d-flex justify-content-center gap-3 mt-4">
+        <div className="magazine-section d-flex justify-content-center gap-3 mt-4">
            <a
             href= "https://www.flipsnack.com/eshivanjali/e-shivanjali.html"
             target="_blank"
