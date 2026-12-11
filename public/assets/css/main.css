@@ -318,6 +318,41 @@ section.it-about-area.fix.p-relative.pt-130.pb-130 {
     .it-header-right-action {
         gap: 10px;
     }
+    section#Social-emotional-learning {
+    padding-top: 50px;
+}
+section#rooted-indian-values {
+    padding-top: 42px;
+}
+section#gross\&finemotor {
+    padding-top: 0px;
+}
+section#mariamontessari {
+    padding-top: 60px;
+    padding-bottom: 0px;
+}
+
+section#reggioemilia {
+    padding-top: 0px;
+}
+section#Finnishexperiimentallearnning {
+    padding-bottom: 0px;
+    padding-top: 74px;
+}
+section#specialisedsport {
+    padding-top: 0px;
+}
+#maria-mobile{
+  flex-direction: column-reverse;
+}
+.mobile-res{
+  height:auto;
+}
+
+  
+    #principalMessage , #mottoA, #missionA{
+      flex-direction: column-reverse;
+    }
     .principal-message{
       height:562px;
 
@@ -342,6 +377,13 @@ section.it-about-area.fix.p-relative.pt-130.pb-130 {
     #overviewcompetitiveurriculum{
       flex-direction: column-reverse;
     }
+    .padding-section {
+    padding-top: 10px !important;
+}
+img.principal-about{
+  height:420px;
+  padding-bottom:20px;
+}
 
     .it-header-right-action {
         gap: 8px;

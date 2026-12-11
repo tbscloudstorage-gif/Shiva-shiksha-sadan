@@ -66,10 +66,13 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                          
+  <a href="/happiness-curriculum">
                           <div className="z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100 student-img" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
+                          <img className="pointer-events w-100 student-img mobile-res"  src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -99,10 +102,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -128,10 +133,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/course/2-2.png" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/course/2-2.png" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -157,10 +164,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }} /></a>
+                           <img className="pointer-events w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -193,10 +202,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/course/2-2.png" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/course/2-2.png" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -224,10 +235,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                             <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/course/2-3.png" alt="" /></a>
+                         <img className="pointer-events w-100" src="assets/img/course/2-3.png" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -255,10 +268,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/about/english-club.png" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/about/english-club.png" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -287,10 +302,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -324,10 +341,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                              <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100 student-img" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} /></a>
+                        <img className="pointer-events w-100 student-img mobile-res" src="assets/img/campus/HC-1.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -353,10 +372,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                               <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }} /></a>
+                       <img className="pointer-events w-100" src="assets/img/campus/HC-2.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -385,10 +406,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                             <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events pointer-events w-100" src="assets/img/campus/HC-3.jpeg" alt="" style={{ height: "200px" }} /></a>
+                         <img className="pointer-events pointer-events w-100" src="assets/img/campus/HC-3.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -414,10 +437,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/happiness-curriculum" >
                           <div className="z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum" ><img className=" pointer-events pointer-events w-100" src="assets/img/campus/HC-4.jpeg" alt="" style={{ height: "200px" }} /></a>
+                           <img className=" pointer-events pointer-events w-100" src="assets/img/campus/HC-4.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -444,10 +469,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                              <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/campus/HC-5.jpeg" alt="" style={{ height: "200px" }} /></a>
+                        <img className="pointer-events w-100" src="assets/img/campus/HC-5.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -474,10 +501,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/about/interactive-class.JPG" alt="" style={{ height: "200px" }} /></a>
+                           <img className="pointer-events w-100" src="assets/img/about/interactive-class.JPG" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -507,10 +536,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                            <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/campus/HC-6.jpeg" alt="" style={{ height: "200px" }} /></a>
+                          <img className="pointer-events w-100" src="assets/img/campus/HC-6.jpeg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -537,10 +568,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                            <a href="/happiness-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/happiness-curriculum"><img className="pointer-events w-100" src="assets/img/about/jolly-phonics.jpg" alt="" style={{ height: "200px" }} /></a>
+                          <img className="pointer-events w-100" src="assets/img/about/jolly-phonics.jpg" alt="" style={{ height: "200px" }} />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
@@ -600,17 +633,19 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="#"><img className="pointer-events w-100" src="assets/img/course/2-6.png" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/course/2-6.png" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">
                             <div className="d-flex justify-content-between align-items-center mb-20">
 
                             </div>
-                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/#">Academic Excellence & Student Development</Link></h5>
+                            <h5 className="it-course-title mb-20"><Link className="border-line" to="/competitive-curriculum">Academic Excellence & Student Development</Link></h5>
 
                             <div className="it-course-meta d-flex justify-content-between">
                               <span>
@@ -626,10 +661,12 @@ export default function CourseTwo() {
                     <div className="it-course-item mb-35">
                       <div className="row gx-0">
                         <div className="col-xl-5 col-lg-12 col-md-12 col-sm-5">
+                           <a href="/competitive-curriculum">
                           <div className="it-course-thumb z-index-1 border-radius-20">
-                            <a href="/competitive-curriculum"><img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" /></a>
+                           <img className="pointer-events w-100" src="assets/img/about/it-lab.JPG" alt="" />
 
                           </div>
+                          </a>
                         </div>
                         <div className="col-xl-7 col-lg-12 col-md-12 col-sm-7">
                           <div className="it-course-content p-relative">

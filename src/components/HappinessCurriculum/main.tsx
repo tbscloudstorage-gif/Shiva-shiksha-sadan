@@ -1,11 +1,11 @@
 import Count from "@/components/common/Count";
 // import { Link } from 'react-router-dom'
-import Videopopupp  from "@/components/Videopopupp/index"
+// import Videopopupp  from "@/components/Videopopupp/index"
 
 export default function menu() {
   return (
     <div>
-      <Videopopupp/>
+      {/* <Videopopupp/> */}
       {/* <!-- about-area-start --> */}
       <section className="it-about-area fix p-relative pt-130 pb-30" id="happiness-overview">
         <img className="it-about-shape-2" src="assets/img/shape/about-1-2.png" alt="" />
@@ -524,7 +524,7 @@ export default function menu() {
             {/* About Area Start */}
           <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-50"  style={{ background: "transparent" }} id="mariamontessari" >
             <div className="container">
-              <div className="row align-items-center">
+              <div className="row align-items-center" id="maria-mobile">
  {/* Right Content Section */}
                 <div
                   className="col-lg-6 order-1 order-lg-0 wow itfadeRight"
@@ -651,7 +651,7 @@ Through the Pink Tower, Brown Stair, Red Rods, Knobbed Cylinders, Colour Tablets
             {/* About Area Start */}
           <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-50"  style={{ background: "transparent" }} id="Finnishexperiimentallearnning" >
             <div className="container">
-              <div className="row align-items-center">
+              <div className="row align-items-center  " id="maria-mobile">
  {/* Right Content Section */}
                 <div
                   className="col-lg-6 order-1 order-lg-0 wow itfadeRight"
@@ -685,7 +685,7 @@ Through the Pink Tower, Brown Stair, Red Rods, Knobbed Cylinders, Colour Tablets
                   data-wow-delay=".5s"
                 >
                   <div className="it-about-left z-index-1">
-                    <div className="row gx-0">
+                    <div className="row gx-0" >
 
                       <div className="col-lg-12 col-md-6 principal-message" >
                         <div className="it-about-thumb style-1 z-index-1">

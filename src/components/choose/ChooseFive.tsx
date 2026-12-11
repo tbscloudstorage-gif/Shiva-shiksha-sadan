@@ -120,9 +120,9 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
             </div>
              {/* misison */}
               {/* About Area Start */}
-      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-10 pb-10" style={{background:"transparent"}}>
+      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-10 pb-10 padding-section" style={{background:"transparent"}}>
         <div className="container">
-          <div className="row align-items-center pt-80">
+          <div className="row align-items-center pt-80" id="mottoA">
 
             {/* Left Image Section */}
             <div
@@ -136,7 +136,7 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
                   <div className="col-lg-12 col-md-6 principal-message" >
                     <div className="it-about-thumb style-1 z-index-1">
                       <img
-                        src="assets/img/about/motto-side-image.jpeg"
+                        src="assets/img/about/motto-side-image.jpeg" className="principal-about"
                         alt="Shiva Shiksha Sadan"
                       style={{height:"550px" , borderRadius:"14px"}} />
                     </div>
@@ -190,9 +190,9 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
       </section>
       {/* About Area End */}
               {/* About Area Start */}
-      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-50" style={{background:"transparent"}}>
+      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-60 pb-50 padding-section" style={{background:"transparent"}}>
         <div className="container">
-          <div className="row align-items-center">
+          <div className="row align-items-center" id="missionA">
 
             {/* Left Image Section */}
             <div
@@ -207,7 +207,7 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
                     <div className="it-about-thumb style-1 z-index-1">
                       <img
                         src="assets/img/about/mission.png"
-                        alt="Shiva Shiksha Sadan"
+                        alt="Shiva Shiksha Sadan" className="principal-about"
                       style={{height:"550px" , borderRadius:"14px"}} />
                     </div>
 
@@ -254,9 +254,9 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
       {/* About Area End */}
       
       {/* About Area Start */}
-      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-80 pb-60" style={{background:"transparent"}}>
+      <section className="it-about-area it-about-style-3 z-index-1 gray-bg pt-80 pb-60 padding-section" style={{background:"transparent"}}>
         <div className="container">
-          <div className="row align-items-start">
+          <div className="row align-items-start" id="principalMessage">
 
             {/* Left Image Section */}
             <div
@@ -281,7 +281,7 @@ export default function ChooseFive({ style_2  }: ChooseFiveProps) {
                 </div>
                       <img
                         src="assets/img/about/principal-about.png"
-                        alt="Shiva Shiksha Sadan"
+                        alt="Shiva Shiksha Sadan" className="principal-about"
                       style={{height:"600px" , borderRadius:"14px"}} />
                     </div>
 

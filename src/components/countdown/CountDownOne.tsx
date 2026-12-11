@@ -20,9 +20,9 @@ export default function CountDownOne() {
                   </div>
                   <div className="it-funfact-content">
                      <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="1090">
-                      <Count number={4000} text="+" />
+                      <Count number={50} text="+" />
                       </i></h6>
-                     <span>Students </span>
+                     <span>Years of <br/> Excellence </span>
                   </div>
                </div>
             </div>
@@ -86,9 +86,9 @@ export default function CountDownOne() {
                   </div>
                   <div className="it-funfact-content">
                      <h6 className="it-funfact-number"><i className="purecounter" data-purecounter-duration="1" data-purecounter-end="6000">
-                      <Count number={2000} text="+" />
+                      <Count number={4000} text="+" />
                       </i></h6>
-                     <span>Total Students <br/> Enrolled</span>
+                     <span> Students </span>
                   </div>
                </div>
             </div>
