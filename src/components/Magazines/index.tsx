@@ -10,11 +10,13 @@ export default function index() {
         <HeaderOne/>            
             <Breadcrumb title="e-Shivanjali" subtitle="e-Shivanjali" breadcrumb_img="/assets/img/breadcrumb/editorial.png" />
         
-        <MainPage   pdfUrl="/assets/Magazine.pdf"
+        <MainPage   pdfUrl="/assets/magazine.pdf"
   coverImage="/assets/img/academics.JPG"
   title="e-Shivanjali"  />
         <FooterThree/>
         {/* gg */}
+        {/* gg */}
+          {/* gg */}
     </div>
   )
 }
