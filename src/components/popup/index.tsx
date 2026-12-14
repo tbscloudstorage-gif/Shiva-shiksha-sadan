@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Popup from "reactjs-popup";
+import {Link} from "react-router-dom"
 import "reactjs-popup/dist/index.css";
 
 const popupBanner = `${import.meta.env.BASE_URL}assets/img/about/popup-banner.jpeg`;
@@ -30,11 +31,11 @@ export default function Home() {
     </button>
   </div>
 
-  <img
+ <Link to="/happiness-curriculum"> <img
     src={popupBanner}
     alt="Shiva Shiksha Sadan Class PP-I admissions announcement for 2027–28"
     className="sss-home-popup__image"
-  />
+  /></Link> 
 </div>
       </Popup>
 
