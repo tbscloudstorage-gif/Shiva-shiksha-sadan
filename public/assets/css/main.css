@@ -8720,9 +8720,11 @@ input[type=radio] {
     height: 30px;
     width: 30px;
   }
+
+
 }
 .it-contact-3-area .it-contact-social a:not(:last-child) {
-  margin-right: 35px;
+  margin-right: 15px;
 }
 .it-contact-3-area .it-contact-social a:hover {
   color: var(--it-theme-1);
