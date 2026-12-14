@@ -65,14 +65,14 @@ India
                 <span>Social Media</span>
                 <div className="it-contact-social">
                   <a href="https://www.facebook.com/shivashikshasadansnp">
-                   <img width="48" height="48" src="https://img.icons8.com/color/48/facebook-new.png" alt="facebook-new"/>
+                   <img width="38" height="38" src="https://img.icons8.com/color/48/facebook-new.png" alt="facebook-new"/>
                   </a>
                 
                   <a href="https://www.instagram.com/shiva.shiksha.sadan/">
-                   <img width="48" height="48" src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="instagram-new--v1"/>
+                   <img width="38" height="38" src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="instagram-new--v1"/>
                   </a>
                   <a href="https://www.youtube.com/@shivavirtualeducation">
-                   <img width="48" height="48" src="https://img.icons8.com/color/48/youtube-play.png" alt="youtube-play"/>
+                   <img width="38" height="38" src="https://img.icons8.com/color/48/youtube-play.png" alt="youtube-play"/>
                   </a>
                 </div>
               </div>
