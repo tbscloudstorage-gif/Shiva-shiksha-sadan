@@ -14,7 +14,7 @@ export default function Home() {
         open={isPopupOpen}
         onClose={() => setIsPopupOpen(false)}
         modal
-        lockScroll
+        lockScroll={false}
         closeOnDocumentClick
         closeOnEscape
         className="sss-home-popup"
