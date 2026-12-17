@@ -43,7 +43,7 @@ export default function SignupForm() {
                     <li className='mt-3 mb-2'>Volleyball, Badminton, Taekwondo, Yoga and Athletics.</li>
                     <li className='mt-3 mb-2'> Transport facilities available in selected areas.</li>
                   </ul>
-                  <p className="mt-4" style={{fontWeight:"700"}}>Helpline Number for Pre-primary : <a href="tel:+919253590701" >+91 9253590701</a>
+                  <p className="mt-4" style={{fontWeight:"700"}}>Pre-primary admissions helpline: <a href="tel:+919253590701" >+91 9253590701</a>
 
 
 

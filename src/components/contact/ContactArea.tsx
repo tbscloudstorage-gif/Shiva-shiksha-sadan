@@ -16,7 +16,7 @@ export default function ContactArea() {
 </p>
 <p className="mb-20  " style={{fontSize:"18px" , fontWeight
   :"700"
- }}>  Helpline Number for Pre-primary Only:
+ }}>  Pre-primary admissions helpline:
 
  <a href="tel:+919253590701"  style={{fontSize:"18px" , fontWeight
   :"700"}}> +91 9253590701</a></p>
