@@ -1,6 +1,7 @@
-import BreadcrumbBlogSidebar from "@/components/breadcrumb/BreadcrumbBlogSidebar";
 import FaqArea from "@/components/faq/FaqArea";
 import NewsletterThree from "@/components/newsletter/NewsletterThree";
+import Breadcrumb from "@/components/breadcrumb/Breadcrumb";
+
 import FooterThree from "@/layouts/footers/FooterThree";
 // import HeaderInner from "@/layouts/headers/HeaderInner";
 import Wrapper from "@/layouts/Wrapper";
@@ -12,7 +13,7 @@ export default function Faq() {
     <Wrapper>
       <HeaderOne />
       <main>
-        <BreadcrumbBlogSidebar title="FAQs" subtitle2="FAQs" style_3={true} />
+        <Breadcrumb title="FAQs" subtitle="FAQs" breadcrumb_img="/assets/img/about/brd-fee.jpeg" />
         <FaqArea />
         <NewsletterThree style_2={true} />
       </main>
