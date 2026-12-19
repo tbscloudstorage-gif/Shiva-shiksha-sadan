@@ -32,7 +32,7 @@ export default function TeamSeven() {
             </div>
           </div>
           <div className="row">
-             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -70,7 +70,7 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -83,7 +83,7 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".7s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -96,7 +96,7 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-              <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".3s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -110,7 +110,7 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -139,14 +139,14 @@ export default function TeamSeven() {
                 </div>
               </div>
             </div>
-           
-           
+
+
           </div>
           <div className="row">
-            
-          
-           
-          
+
+
+
+
           </div>
           <div className="row">
             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
@@ -197,7 +197,8 @@ export default function TeamSeven() {
                     Working as Director, Consulting at Voiant Group (Canada)</span>
                 </div>
               </div>
-            </div>            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+            </div>            
+            <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
               data-wow-delay=".9s">
               <div className="it-team-3-item text-center mb-35">
                 <div className="it-team-3-thumb">
@@ -210,6 +211,62 @@ export default function TeamSeven() {
                     Pursuing MBBS
                     Rama medical college
                     Kanpur</span>
+                </div>
+              </div>
+            </div>
+
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/Alumni/suryajeet.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Capt.Suryajeet
+                  </Link></h4>
+                  <span>( Batch 2010-11)
+                 Indian Army</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/Alumni/anish.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Anish
+                  </Link></h4>
+                  <span>( Batch 2010-11)
+                 Indian Army</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/Alumni/sdeet.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Capt.Ravi
+                  </Link></h4>
+                  <span>( Batch 2010-11)
+                 Indian Army</span>
+                </div>
+              </div>
+            </div>
+             <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow itfadeUp" data-wow-duration=".9s"
+              data-wow-delay=".9s">
+              <div className="it-team-3-item text-center mb-35">
+                <div className="it-team-3-thumb">
+                  <img src="assets/img/Alumni/garima.jpg" alt="" />
+                </div>
+                <div className="it-team-3-content">
+                  <h4 className="it-team-3-title"><Link className="border-line" to="#">Garima Dahiya
+                  </Link></h4>
+                  <span>Agricultural Scientist</span>
                 </div>
               </div>
             </div>

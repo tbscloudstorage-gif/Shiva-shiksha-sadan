@@ -47,9 +47,11 @@ import EventGrid from "@/components/inner-pages/event/event-grid";
 import EventList from "@/components/inner-pages/event/event-list";
 import EventDetails from "@/components/inner-pages/event/event-details";
 import StudentCouncil from "@/components/StudentCouncil/index";
+import Thankyou from "@/components/thankyou"
 import Price from "@/components/inner-pages/price";
 import Faq from "@/components/inner-pages/faq";
 import MediaCoverage from "@/components/MediaCoverage/index";
+import Sports from "@/components/sports/index"
 import PrivacyPolicy from "@/components/inner-pages/privacy-policy";
 import ZoomMetting from "@/components/inner-pages/zoom-metting";
 import Signin from "@/components/inner-pages/auth/sign-in";
@@ -139,13 +141,14 @@ const routes = [
   { path: "/results", element: <Results /> },
   { path: "/happiness-curriculum", element: <HappinessCurriculum /> },
   { path: "/competitive-curriculum", element: <CompetitiveCurriculum /> },
-
+{ path: "/sports-achievements", element: <Sports /> },
   { path: "/online-courses", element: <OnlineCourses /> },
   { path: "/education", element: <GeneralEducation /> },
   { path: "/fee-structure", element: <FeeStructure /> },
   { path: "/mandatory-public-disclosure", element: <MondatoryDisclosure /> },
   { path: "/tedx", element: <Tedxpage /> },
   { path: "/train-the-trainers", element: <TrainTheTrainer /> },
+  { path: "/thank-you", element: <Thankyou /> },
 
   { path: "/undertaking", element: <Undertaking /> },
   { path: "/code-of-conduct", element: <Codeofconduct /> },

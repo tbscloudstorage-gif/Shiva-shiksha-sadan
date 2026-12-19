@@ -6,30 +6,43 @@ import { useState } from "react";
 
 export default function ContactFormOne() {
     const [result, setResult] = useState("");
+    const [subject, setSubject] = useState("");
  const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
   event.preventDefault();
 
-  setResult("Sending....");
+  const form = event.currentTarget;
 
-  const formData = new FormData(event.currentTarget);
+  if (!subject || subject.trim() === "Subject") {
+    setResult("Please select a subject");
+    return;
+  }
 
-  formData.append(
-    "access_key",
-    "2263fe21-46f8-4e2b-93af-f7406e5d8a64"
-  );
+  setResult("Sending...");
 
-  const response = await fetch("https://api.web3forms.com/submit", {
-    method: "POST",
-    body: formData,
-  });
+  const formData = new FormData(form);
 
-  const data = await response.json();
+  formData.set("access_key", "19619d88-a2af-43af-8877-fa79ea097158");
+  formData.set("Enquiry Subject", subject);
+  formData.set("subject", `New Website Enquiry - ${subject}`);
 
-  if (data.success) {
-    setResult("Form Submitted Successfully");
-    event.currentTarget.reset();
-  } else {
-    setResult("Error");
+  try {
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: formData,
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+      setResult("Form Submitted Successfully");
+      form.reset();
+      setSubject("");
+      window.location.href = "/thank-you";
+    } else {
+      setResult(data.message || "Something went wrong");
+    }
+  } catch (error) {
+    setResult("Unable to submit form. Please try again.");
   }
 };
 
@@ -37,7 +50,9 @@ export default function ContactFormOne() {
   //   e.preventDefault();
   //   console.log('Contact form submitted');
   // };
-  const selectHandler = (e: any) => { return e; };
+  const selectHandler = (e: any) => {
+  setSubject(e.text);
+};
 
   return (
     <>
@@ -47,20 +62,20 @@ export default function ContactFormOne() {
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
                 <label> Name</label>
-                <input  required type="text" placeholder="Name"   />
+                <input  required name="name" type="text" placeholder="Name"   />
               </div>
             </div>
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
                 <label>Email Address</label>
-                <input required type="email" placeholder="abc@gmail.com
+                <input required type="email" name="email" placeholder="abc@gmail.com
 " />
               </div>
             </div>
             <div className="col-md-6">
               <div className="it-signup-input mb-40">
                 <label>Phone</label>
-                <input  required type="text" placeholder="Phone" />
+                <input  required type="text" name="phonenumber" placeholder="Phone" />
               </div>
             </div>
             <div className="col-md-6">
@@ -84,7 +99,7 @@ export default function ContactFormOne() {
                     ]}
                     defaultCurrent={0}
                     onChange={selectHandler}
-                    name=""
+                    name="Subject"
                     placeholder="" />
          
                 </div>
@@ -94,7 +109,7 @@ export default function ContactFormOne() {
           <div className="col-12">
             <div className="it-signup-input mb-40">
               <label>Message</label>
-              <textarea  placeholder="Message"></textarea>
+              <textarea  name="message" placeholder="Message"></textarea>
             </div>
           </div>
           <div className="col-12">

@@ -319,7 +319,7 @@ const menu_data: DataType[] = [
       { link: "/results", title: " CBSE Results" },
       // { link: "/", title: " Competitive Exam Results" },
       // { link: "/transport-facility", title: "Transport Facility" },
-      // { link: "/", title: " Sports Achievements" },
+     { link: "/sports-achievements", title: " Sports Achievements" },
       // { link: "/", title: " Inter-School Competitions" },
       { link: "/celebrations", title: "Celebrations" },
       // { link: "/transport-facility", title: "Transport Facility" },
@@ -331,7 +331,7 @@ const menu_data: DataType[] = [
       { link: "/shiva-in-news", title: " Shiva in News" },
       { link: "/", title: " Testimonials" },
       // { link: "/transport-facility", title: "Transport Facility" },
-      { link: "", title: " Hall of Visitors" },
+      { link: "/", title: " Hall of Visitors" },
       { link: "/gallery", title: " Gallery" },
       { link: "/", title: " Social Media" },
 
